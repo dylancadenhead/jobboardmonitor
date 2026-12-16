@@ -469,6 +469,16 @@
   "title": "Enterprise Account Executive-Melbourne",
   "url": "https://jobs.ashbyhq.com/clickhouse/8642387a-86f4-417a-b0ff-070433c2d895"
  },
+ "ashby:clickhouse:87d1ccb6-a4e0-4f01-b2ff-2f15e540f589": {
+  "closed": null,
+  "company": "clickhouse",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "location": "South Korea (remote)",
+  "posted": "2026-12-16",
+  "title": "Commercial Account Executive (Korea)",
+  "url": "https://jobs.ashbyhq.com/clickhouse/87d1ccb6-a4e0-4f01-b2ff-2f15e540f589"
+ },
  "ashby:clickhouse:af586494-e4d1-48ed-b734-5b7f51902f04": {
   "closed": null,
   "company": "clickhouse",
@@ -890,7 +900,7 @@
   "url": "https://jobs.ashbyhq.com/forto/44d3a68d-0596-482e-84da-837647490a6b"
  },
  "ashby:forto:7286924c-5d23-4cb6-abcb-3fb55984d07c": {
-  "closed": null,
+  "closed": "2026-12-16",
   "company": "forto",
   "first_seen": "2026-11-11",
   "last_seen": "2026-12-16",
@@ -900,7 +910,7 @@
   "url": "https://jobs.ashbyhq.com/forto/7286924c-5d23-4cb6-abcb-3fb55984d07c"
  },
  "ashby:forto:780ba3bf-2bc2-40a0-a118-d89ab23f71f4": {
-  "closed": null,
+  "closed": "2026-12-16",
   "company": "forto",
   "first_seen": "2026-11-19",
   "last_seen": "2026-12-16",
@@ -910,7 +920,7 @@
   "url": "https://jobs.ashbyhq.com/forto/780ba3bf-2bc2-40a0-a118-d89ab23f71f4"
  },
  "ashby:forto:a1c3d951-fa3f-4cff-8fbc-c5e7156c3cce": {
-  "closed": null,
+  "closed": "2026-12-16",
   "company": "forto",
   "first_seen": "2026-10-21",
   "last_seen": "2026-12-16",
@@ -1046,7 +1056,7 @@
   "last_seen": "2026-12-16",
   "location": "Munich (remote)",
   "posted": "2026-10-07",
-  "title": "Strategic Account Executive, DACH",
+  "title": "Account Executive, DACH",
   "url": "https://jobs.ashbyhq.com/harvey/c34ee114-fd2d-4507-9888-711397e037bd"
  },
  "ashby:harvey:d417b205-a4f2-40f7-bbb4-9e032ea912fd": {
@@ -2228,6 +2238,16 @@
   "posted": "2026-11-17",
   "title": "Customer Success Manager - Perk Events (German Speaking) ",
   "url": "https://jobs.ashbyhq.com/Perk/22a1a730-275c-40c5-a77d-1915a5b24667"
+ },
+ "ashby:perk:2353c582-58a4-4497-9e0b-887ed4d20e10": {
+  "closed": null,
+  "company": "perk",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "location": "Barcelona (remote)",
+  "posted": "2026-12-16",
+  "title": "Enterprise Sales Associate - France",
+  "url": "https://jobs.ashbyhq.com/Perk/2353c582-58a4-4497-9e0b-887ed4d20e10"
  },
  "ashby:perk:25f3885e-1ef6-4c2b-9cd8-1f8cac316bcc": {
   "closed": null,
@@ -4020,7 +4040,7 @@
   "url": "https://job-boards.greenhouse.io/commvault/jobs/5454379008"
  },
  "greenhouse:commvault:5481254008": {
-  "closed": null,
+  "closed": "2026-12-16",
   "company": "commvault",
   "first_seen": "2026-11-17",
   "last_seen": "2026-12-16",
@@ -4360,7 +4380,7 @@
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8656210002"
  },
  "greenhouse:databricks:8700402002": {
-  "closed": null,
+  "closed": "2026-12-16",
   "company": "databricks",
   "first_seen": "2026-10-21",
   "last_seen": "2026-12-16",
@@ -5024,7 +5044,7 @@
   "company": "gitlab",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-16",
-  "location": "Remote, Spain",
+  "location": "Remote, France; Remote, Spain; Remote, United Kingdom",
   "posted": "2026-12-15",
   "title": "Strategic Account Executive - Spain",
   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8986627002"
@@ -5508,6 +5528,16 @@
   "posted": "2026-12-11",
   "title": "Senior Manager, Customer Success",
   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8472712"
+ },
+ "greenhouse:okta:8488176": {
+  "closed": null,
+  "company": "okta",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "location": "Massachusetts Remote",
+  "posted": "2026-12-16",
+  "title": "Strategic Account Executive",
+  "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8488176"
  },
  "greenhouse:onetrust:7874102": {
   "closed": "2026-10-28",
@@ -6520,7 +6550,7 @@
   "url": "https://www.rubrik.com/company/careers/departments/job.8382771?gh_jid=8382771"
  },
  "greenhouse:rubrik:8385519": {
-  "closed": null,
+  "closed": "2026-12-16",
   "company": "rubrik",
   "first_seen": "2026-11-14",
   "last_seen": "2026-12-16",
