@@ -1,4 +1,4 @@
-# Dropped on location 2026-12-14
+# Dropped on location 2026-12-16
 
 Title matched a sales style role but the location rule rejected it. Read these for near misses (for example a role that allows remote Spain).
 
@@ -16,8 +16,6 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://jobs.ashbyhq.com/1password/883a6d5f-95de-43fa-9fdc-b0608ed6a7a5
 - **6sense**: Enterprise Account Executive | United States, Remote | location: United States, Remote
   https://boards.greenhouse.io/6sense/jobs/8413785?gh_jid=8413785
-- **6sense**: Manager, Customer Success - UpMarket | United States, Remote | location: United States, Remote
-  https://boards.greenhouse.io/6sense/jobs/8352598?gh_jid=8352598
 - **6sense**: Sr. Customer Success Manager - Upmarket | United States, Remote | location: United States, Remote
   https://boards.greenhouse.io/6sense/jobs/8444320?gh_jid=8444320
 - **6sense**: Sr. Manager, Enterprise Analytics - G&A | India, Remote | location: India, Remote
@@ -30,8 +28,6 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://boards.greenhouse.io/6sense/jobs/8327136?gh_jid=8327136
 - **adyen**: Account Manager | Shanghai | location: Shanghai
   https://job-boards.greenhouse.io/adyen/jobs/5359280
-- **adyen**: Account Manager | São Paulo | location: São Paulo
-  https://job-boards.greenhouse.io/adyen/jobs/7095302
 - **adyen**: Account Manager | Amsterdam | location: Amsterdam
   https://job-boards.greenhouse.io/adyen/jobs/7436701
 - **adyen**: Account Manager  | Stockholm | location: Stockholm
@@ -48,22 +44,20 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://job-boards.greenhouse.io/adyen/jobs/6762275
 - **adyen**: Enterprise Account Manager | Paris | location: Paris
   https://job-boards.greenhouse.io/adyen/jobs/6918826
-- **adyen**: Enterprise Account Manager | Stockholm | location: Stockholm
-  https://job-boards.greenhouse.io/adyen/jobs/8145968
 - **adyen**: Enterprise Account Manager | Tokyo | location: Tokyo
   https://job-boards.greenhouse.io/adyen/jobs/8284254
+- **adyen**: Enterprise Account Manager | Stockholm | location: Stockholm
+  https://job-boards.greenhouse.io/adyen/jobs/8145968
+- **adyen**: Enterprise Account Manager, Adyen for Platforms  | New York | location: New York
+  https://job-boards.greenhouse.io/adyen/jobs/8444560
 - **adyen**: Enterprise Account Manager, Adyen for Platforms  | San Francisco | location: San Francisco
   https://job-boards.greenhouse.io/adyen/jobs/6762044
 - **adyen**: Enterprise Account Manager, Adyen for Platforms  | London | location: London
   https://job-boards.greenhouse.io/adyen/jobs/7342860
-- **adyen**: Enterprise Account Manager, Adyen for Platforms  | New York | location: New York
-  https://job-boards.greenhouse.io/adyen/jobs/8444560
 - **adyen**: Enterprise Business Development | São Paulo | location: São Paulo
   https://job-boards.greenhouse.io/adyen/jobs/8264733
 - **adyen**: Enterprise Sales Manager | Shanghai | location: Shanghai
   https://job-boards.greenhouse.io/adyen/jobs/7995074
-- **adyen**: Enterprise Sales Manager | Warsaw | location: Warsaw
-  https://job-boards.greenhouse.io/adyen/jobs/8190516
 - **adyen**: Sales Manager (Enterprise) | Tokyo | location: Tokyo
   https://job-boards.greenhouse.io/adyen/jobs/8080994
 - **adyen**: Scaled Partner Manager | New York; San Francisco | location: New York; San Francisco
@@ -72,10 +66,10 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://job-boards.greenhouse.io/adyen/jobs/8408480
 - **adyen**: Senior Account Executive, Services & Industries | New York | location: New York
   https://job-boards.greenhouse.io/adyen/jobs/8192010
-- **adyen**: Senior Enterprise Account Manager | San Francisco | location: San Francisco
-  https://job-boards.greenhouse.io/adyen/jobs/6761918
 - **adyen**: Senior Enterprise Account Manager | New York | location: New York
   https://job-boards.greenhouse.io/adyen/jobs/6761934
+- **adyen**: Senior Enterprise Account Manager | San Francisco | location: San Francisco
+  https://job-boards.greenhouse.io/adyen/jobs/6761918
 - **adyen**: Senior Enterprise Account Manager, Adyen for Platforms  | San Francisco | location: San Francisco
   https://job-boards.greenhouse.io/adyen/jobs/6762012
 - **adyen**: Team Lead - Enterprise Business Development LATAM | São Paulo | location: São Paulo
@@ -214,6 +208,8 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://jobs.ashbyhq.com/airwallex/314b1ba9-bbf1-4de4-8ba2-3a59b87e8bc2
 - **airwallex**: Director, Enterprise Risk  | UK - London | location: UK - London
   https://jobs.ashbyhq.com/airwallex/a50039d3-c401-4128-b554-aa9e4d0a66ad
+- **airwallex**: Director, Enterprise Risk  | US - New York (remote) | location: US - New York (remote)
+  https://jobs.ashbyhq.com/airwallex/9868e43a-2cc1-4a6c-8f99-a3af4092683b
 - **airwallex**: Director, Enterprise, France | FR - Paris | location: FR - Paris
   https://jobs.ashbyhq.com/airwallex/03869bd1-09f9-4cf9-93d3-46f134c31cae
 - **airwallex**: Director, Sales, Enterprise | US - New York; US - San Francisco (remote) | location: US - New York; US - San Francisco (remote)
@@ -228,7 +224,7 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://jobs.ashbyhq.com/airwallex/2c18484b-6cfd-4726-8055-2d90016028a6
 - **airwallex**: Growth Account Manager, EMEA | IN - Bangalore | location: IN - Bangalore
   https://jobs.ashbyhq.com/airwallex/2d880f6e-12bb-493e-8043-4ee5aec13e60
-- **airwallex**: Growth Account Manager, SME & Growth, AU | AU - Sydney | location: AU - Sydney
+- **airwallex**: Growth Account Manager, SME & Growth, AU | AU - Sydney; AU - Melbourne | location: AU - Sydney; AU - Melbourne
   https://jobs.ashbyhq.com/airwallex/9d1e9a2e-2632-42c0-bb6c-c97bde3bea11
 - **airwallex**: Manager, Enterprise Strategy & GTM, CN | SG - Singapore | location: SG - Singapore
   https://jobs.ashbyhq.com/airwallex/fb6a2666-9759-4d68-b19e-b7d4d864b2e2
@@ -268,8 +264,6 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://jobs.ashbyhq.com/airwallex/c8a7f1a8-88da-4108-9f22-14354e38faec
 - **alan**: Account Executive - Canada 🇨🇦 | Toronto, ON, Canada | location: Toronto, ON, Canada
   https://jobs.ashbyhq.com/alan/2176f845-de37-4ad6-a464-87a1cd3a3fb7
-- **alan**: Account Executive 🇨🇮  | Abidjan, Ivory Coast | location: Abidjan, Ivory Coast
-  https://jobs.ashbyhq.com/alan/ef6174f3-8bd2-4ddb-9eeb-f2b59ecedebd
 - **alan**: Account Executive 🇫🇷 (Public Sector) | Paris, France (remote) | location: Paris, France (remote)
   https://jobs.ashbyhq.com/alan/d01b3aff-6884-4b36-91f7-4ae8093ee077
 - **alan**: Account Executive 🇸🇳 / 🇨🇮 | Abidjan, Ivory Coast | location: Abidjan, Ivory Coast
@@ -290,14 +284,14 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://job-boards.greenhouse.io/algolia/jobs/6250185004
 - **algolia**: Enterprise Account Executive | Remote - Netherlands | location: Remote - Netherlands
   https://job-boards.greenhouse.io/algolia/jobs/6210873004
-- **algolia**: Enterprise Account Executive - Dutch Speaking | London, England | location: London, England
-  https://job-boards.greenhouse.io/algolia/jobs/6215631004
 - **algolia**: Enterprise Account Executive - Dutch Speaking | Paris, France | location: Paris, France
   https://job-boards.greenhouse.io/algolia/jobs/6215629004
-- **algolia**: Enterprise Account Executive, DACH | Remote - France | location: Remote - France
-  https://job-boards.greenhouse.io/algolia/jobs/6288718004
+- **algolia**: Enterprise Account Executive - Dutch Speaking | London, England | location: London, England
+  https://job-boards.greenhouse.io/algolia/jobs/6215631004
 - **algolia**: Enterprise Account Executive, DACH | Remote - United Kingdom | location: Remote - United Kingdom
   https://job-boards.greenhouse.io/algolia/jobs/6288719004
+- **algolia**: Enterprise Account Executive, DACH | Remote - France | location: Remote - France
+  https://job-boards.greenhouse.io/algolia/jobs/6288718004
 - **algolia**: Senior Partner Manager - Italy, Spain and The Netherlands | Paris, France | location: Paris, France
   https://job-boards.greenhouse.io/algolia/jobs/6200980004
 - **algolia**: Senior Partner Manager - Italy, Spain and The Netherlands | London, England | location: London, England
@@ -336,30 +330,24 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://job-boards.greenhouse.io/anaplan/jobs/8538802002
 - **anaplan**: Customer Success Business Partner (EPM / Enterprise Planning) | Singapore | location: Singapore
   https://job-boards.greenhouse.io/anaplan/jobs/8634024002
-- **anaplan**: Director of Partner Success - AMER | Minneapolis, United States | location: Minneapolis, United States
-  https://job-boards.greenhouse.io/anaplan/jobs/8772310002
 - **anaplan**: Director of Partner Success - AMER | New York City, United States | location: New York City, United States
   https://job-boards.greenhouse.io/anaplan/jobs/8780097002
+- **anaplan**: Director of Partner Success - AMER | Minneapolis, United States | location: Minneapolis, United States
+  https://job-boards.greenhouse.io/anaplan/jobs/8772310002
 - **anaplan**: Director of Partner Success - AMER | Miami, United States | location: Miami, United States
   https://job-boards.greenhouse.io/anaplan/jobs/8780100002
 - **anaplan**: Director, Customer Success, South East Asia | Singapore | location: Singapore
   https://job-boards.greenhouse.io/anaplan/jobs/8204210002
-- **anaplan**: Enterprise Account Executive | Dallas, United States | location: Dallas, United States
-  https://job-boards.greenhouse.io/anaplan/jobs/8980319002
-- **anaplan**: Enterprise Account Executive | Detroit, United States | location: Detroit, United States
-  https://job-boards.greenhouse.io/anaplan/jobs/8980320002
-- **anaplan**: Enterprise Account Executive | Los Angeles, United States | location: Los Angeles, United States
-  https://job-boards.greenhouse.io/anaplan/jobs/8924713002
-- **anaplan**: Enterprise Account Executive | San Francisco, United States | location: San Francisco, United States
-  https://job-boards.greenhouse.io/anaplan/jobs/8916534002
-- **anaplan**: Enterprise Account Executive | Miami, United States | location: Miami, United States
-  https://job-boards.greenhouse.io/anaplan/jobs/8916536002
 - **anaplan**: Enterprise Account Executive | London, United Kingdom | location: London, United Kingdom
   https://job-boards.greenhouse.io/anaplan/jobs/8893765002
+- **anaplan**: Enterprise Account Executive | Miami, United States | location: Miami, United States
+  https://job-boards.greenhouse.io/anaplan/jobs/8916536002
 - **anaplan**: Enterprise Account Executive | Perth, Australia | location: Perth, Australia
   https://job-boards.greenhouse.io/anaplan/jobs/8537052002
-- **anaplan**: Enterprise Account Executive | San Diego, United States | location: San Diego, United States
-  https://job-boards.greenhouse.io/anaplan/jobs/8924714002
+- **anaplan**: Enterprise Account Executive | Detroit, United States | location: Detroit, United States
+  https://job-boards.greenhouse.io/anaplan/jobs/8980320002
+- **anaplan**: Enterprise Account Executive | Dallas, United States | location: Dallas, United States
+  https://job-boards.greenhouse.io/anaplan/jobs/8980319002
 - **anaplan**: Enterprise Account Executive - (Field Sales - SaaS) | Manila, Philippines | location: Manila, Philippines
   https://job-boards.greenhouse.io/anaplan/jobs/8703617002
 - **anaplan**: Enterprise Account Executive - Financial Services | New York City, United States | location: New York City, United States
@@ -376,12 +364,12 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://job-boards.greenhouse.io/anaplan/jobs/7942355002
 - **anaplan**: Sr. Customer Success Business Partner | London, United Kingdom | location: London, United Kingdom
   https://job-boards.greenhouse.io/anaplan/jobs/8819345002
+- **anaplan**: Sr. Strategic Alliances Director, GSI | Reston, United States | location: Reston, United States
+  https://job-boards.greenhouse.io/anaplan/jobs/8950806002
 - **anaplan**: Sr. Strategic Alliances Director, GSI | Minneapolis, United States | location: Minneapolis, United States
   https://job-boards.greenhouse.io/anaplan/jobs/8949487002
 - **anaplan**: Sr. Strategic Alliances Director, GSI | New York City, United States | location: New York City, United States
   https://job-boards.greenhouse.io/anaplan/jobs/8950808002
-- **anaplan**: Sr. Strategic Alliances Director, GSI | Reston, United States | location: Reston, United States
-  https://job-boards.greenhouse.io/anaplan/jobs/8950806002
 - **anaplan**: Sr. Strategic Alliances Director, GSI | Miami, United States | location: Miami, United States
   https://job-boards.greenhouse.io/anaplan/jobs/8950799002
 - **anaplan**: Sr/Principal Customer Success Business Partner | Tokyo, Japan | location: Tokyo, Japan
@@ -392,10 +380,10 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://job-boards.greenhouse.io/anaplan/jobs/8346451002
 - **anaplan**: 大手直販営業 (Enterprise Account Executive) - Services | Tokyo, Japan | location: Tokyo, Japan
   https://job-boards.greenhouse.io/anaplan/jobs/8878191002
-- **anaplan**: 大手直販営業 (Enterprise Account Executive)- Manufacturing | Tokyo | location: Tokyo
-  https://job-boards.greenhouse.io/anaplan/jobs/8568192002
 - **anaplan**: 大手直販営業 (Enterprise Account Executive)- Manufacturing | Tokyo, Japan | location: Tokyo, Japan
   https://job-boards.greenhouse.io/anaplan/jobs/8878190002
+- **anaplan**: 大手直販営業 (Enterprise Account Executive)- Manufacturing | Tokyo | location: Tokyo
+  https://job-boards.greenhouse.io/anaplan/jobs/8568192002
 - **anthropic**:  Head of Customer Success, APAC  | Sydney, Australia | location: Sydney, Australia
   https://job-boards.greenhouse.io/anthropic/jobs/5424443008
 - **anthropic**: AI Outcomes Manager, Enterprise Tech | San Francisco, CA | New York City, NY | location: San Francisco, CA | New York City, NY
@@ -420,18 +408,18 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://job-boards.greenhouse.io/anthropic/jobs/5409008008
 - **anthropic**: Channel Partner Manager | Seoul, South Korea | location: Seoul, South Korea
   https://job-boards.greenhouse.io/anthropic/jobs/5391257008
-- **anthropic**: Channel Partner Manager, Public Sector | Washington, DC | location: Washington, DC
-  https://job-boards.greenhouse.io/anthropic/jobs/5441387008
 - **anthropic**: Channel Partner Manager, Public Sector | London, UK | location: London, UK
   https://job-boards.greenhouse.io/anthropic/jobs/5504163008
+- **anthropic**: Channel Partner Manager, Public Sector | Washington, DC | location: Washington, DC
+  https://job-boards.greenhouse.io/anthropic/jobs/5441387008
 - **anthropic**: Copywriter, Enterprise | San Francisco, CA | location: San Francisco, CA
   https://job-boards.greenhouse.io/anthropic/jobs/5503183008
-- **anthropic**: Customer Success Manager | Tokyo, Japan | location: Tokyo, Japan
-  https://job-boards.greenhouse.io/anthropic/jobs/5456491008
 - **anthropic**: Customer Success Manager | London, UK | location: London, UK
   https://job-boards.greenhouse.io/anthropic/jobs/5391102008
 - **anthropic**: Customer Success Manager | Seoul, South Korea | location: Seoul, South Korea
   https://job-boards.greenhouse.io/anthropic/jobs/5391112008
+- **anthropic**: Customer Success Manager | Tokyo, Japan | location: Tokyo, Japan
+  https://job-boards.greenhouse.io/anthropic/jobs/5456491008
 - **anthropic**: Customer Success Manager, Public Sector (National Security)  | Washington, DC | location: Washington, DC
   https://job-boards.greenhouse.io/anthropic/jobs/5427479008
 - **anthropic**: Customer Success Manager, Southern Europe | Paris, France | location: Paris, France
@@ -468,6 +456,8 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://job-boards.greenhouse.io/anthropic/jobs/5458689008
 - **anthropic**: Enterprise Account Executive, Public Sector Partners Sales | Washington, DC | location: Washington, DC
   https://job-boards.greenhouse.io/anthropic/jobs/5160180008
+- **anthropic**: Enterprise Account Executive, Tech | San Francisco, CA | New York City, NY | location: San Francisco, CA | New York City, NY
+  https://job-boards.greenhouse.io/anthropic/jobs/5504358008
 - **anthropic**: Enterprise Communications Specialist  | San Francisco, CA | location: San Francisco, CA
   https://job-boards.greenhouse.io/anthropic/jobs/5482209008
 - **anthropic**: GTM Strategy & Operations - Strategic Planning | New York City, NY; San Francisco, CA | New York City, NY | location: New York City, NY; San Francisco, CA | New York City, NY
@@ -510,6 +500,8 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://job-boards.greenhouse.io/anthropic/jobs/5501828008
 - **anthropic**: Manager, Strategic Account Executive, Semiconductors & High Tech | San Francisco, CA | New York City, NY | location: San Francisco, CA | New York City, NY
   https://job-boards.greenhouse.io/anthropic/jobs/5501827008
+- **anthropic**: Manager, Strategic Account Executive, Tech | New York City, NY; San Francisco, CA | location: New York City, NY; San Francisco, CA
+  https://job-boards.greenhouse.io/anthropic/jobs/5503976008
 - **anthropic**: Partner Account Manager, ANZ | Sydney, Australia | location: Sydney, Australia
   https://job-boards.greenhouse.io/anthropic/jobs/5475150008
 - **anthropic**: Partner Account Manager, Benelux/Nordics | London, UK | location: London, UK
@@ -558,18 +550,22 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://job-boards.greenhouse.io/anthropic/jobs/5498552008
 - **anthropic**: Strategic Account Executive, Semiconductors & High Tech | San Francisco, CA | New York City, NY | location: San Francisco, CA | New York City, NY
   https://job-boards.greenhouse.io/anthropic/jobs/5499955008
-- **anthropic**: Strategic Account Executive, Tech | Seattle, WA | location: Seattle, WA
-  https://job-boards.greenhouse.io/anthropic/jobs/5126008008
 - **anthropic**: Strategic Account Executive, Tech | San Francisco, CA | location: San Francisco, CA
   https://job-boards.greenhouse.io/anthropic/jobs/5138549008
+- **anthropic**: Strategic Account Executive, Tech | Seattle, WA | location: Seattle, WA
+  https://job-boards.greenhouse.io/anthropic/jobs/5126008008
 - **anthropic**: Strategic Account Executive, Telecommunications | San Francisco, CA | New York City, NY | location: San Francisco, CA | New York City, NY
   https://job-boards.greenhouse.io/anthropic/jobs/5498549008
 - **anthropic**: Strategic Business Development Lead  | San Francisco, CA | New York City, NY | Seattle, WA | location: San Francisco, CA | New York City, NY | Seattle, WA
   https://job-boards.greenhouse.io/anthropic/jobs/5441832008
+- **anthropic**: Strategic Business Development Lead, Cyber | New York City, NY; San Francisco, CA; Seattle, WA | location: New York City, NY; San Francisco, CA; Seattle, WA
+  https://job-boards.greenhouse.io/anthropic/jobs/5510787008
 - **anthropic**: Strategic Deals Lead, Compute & Infrastructure | San Francisco, CA | location: San Francisco, CA
   https://job-boards.greenhouse.io/anthropic/jobs/5418014008
 - **anthropic**: Strategic Growth Account Executive | San Francisco, CA | location: San Francisco, CA
   https://job-boards.greenhouse.io/anthropic/jobs/5133331008
+- **anthropic**: Strategic Operations Manager | San Francisco, CA | location: San Francisco, CA
+  https://job-boards.greenhouse.io/anthropic/jobs/5510744008
 - **anthropic**: Strategic Partner Development, Product Partnerships  | San Francisco, CA | New York City, NY | location: San Francisco, CA | New York City, NY
   https://job-boards.greenhouse.io/anthropic/jobs/5475830008
 - **anthropic**: Strategic Pursuits Lead - APAC  | Sydney, Australia | location: Sydney, Australia
@@ -578,16 +574,16 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://job-boards.greenhouse.io/anthropic/jobs/5426617008
 - **appian**: Account Executive | Melbourne, Australia | location: Melbourne, Australia
   https://job-boards.greenhouse.io/appian/jobs/8278280
-- **appian**: Account Executive | Paris, France | location: Paris, France
-  https://job-boards.greenhouse.io/appian/jobs/8281603
 - **appian**: Account Executive | London, United Kingdom | location: London, United Kingdom
   https://job-boards.greenhouse.io/appian/jobs/8030538
+- **appian**: Account Executive | Paris, France | location: Paris, France
+  https://job-boards.greenhouse.io/appian/jobs/8281603
+- **appian**: Account Executive - Broad Markets | McLean, Virginia | location: McLean, Virginia
+  https://job-boards.greenhouse.io/appian/jobs/8486524
 - **appian**: Account Executive - Defence | Canberra, Australia; Melbourne, Australia; Sydney, Australia | location: Canberra, Australia; Melbourne, Australia; Sydney, Australia
   https://job-boards.greenhouse.io/appian/jobs/8370932
 - **appian**: Account Executive - Financial Services | New York, New York | location: New York, New York
   https://job-boards.greenhouse.io/appian/jobs/8485270
-- **appian**: Account Executive - Insurance | London, United Kingdom | location: London, United Kingdom
-  https://job-boards.greenhouse.io/appian/jobs/8349911
 - **appian**: Account Executive - Local Government & Healthcare | Rome, Italy | location: Rome, Italy
   https://job-boards.greenhouse.io/appian/jobs/8402169
 - **appian**: Account Executive - Northern Europe | Amsterdam, Netherlands | location: Amsterdam, Netherlands
@@ -602,16 +598,14 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://job-boards.greenhouse.io/appian/jobs/8476871
 - **appian**: Enterprise Account Executive - 4th Estate | McLean, Virginia | location: McLean, Virginia
   https://job-boards.greenhouse.io/appian/jobs/8368319
-- **appian**: Enterprise Account Executive - Financial Services | Boston, Massachusetts; New York, New York; Philadelphia, Pennsylvania | location: Boston, Massachusetts; New York, New York; Philadelphia, Pen
-  https://job-boards.greenhouse.io/appian/jobs/8180829
 - **appian**: Enterprise Account Executive - Life Sciences | Philadelphia, Pennsylvania | location: Philadelphia, Pennsylvania
   https://job-boards.greenhouse.io/appian/jobs/8433248
-- **appian**: Enterprise Account Executive - State & Local Government | Nashville, Tennessee | location: Nashville, Tennessee
-  https://job-boards.greenhouse.io/appian/jobs/8438985
-- **appian**: Enterprise Account Executive - State & Local Government | McLean, Virginia | location: McLean, Virginia
-  https://job-boards.greenhouse.io/appian/jobs/8438883
 - **appian**: Enterprise Account Executive - State & Local Government | Richmond, Virginia | location: Richmond, Virginia
   https://job-boards.greenhouse.io/appian/jobs/8438987
+- **appian**: Enterprise Account Executive - State & Local Government | McLean, Virginia | location: McLean, Virginia
+  https://job-boards.greenhouse.io/appian/jobs/8438883
+- **appian**: Enterprise Account Executive - State & Local Government | Nashville, Tennessee | location: Nashville, Tennessee
+  https://job-boards.greenhouse.io/appian/jobs/8438985
 - **appian**: Enterprise Account Executive - State & Local Government | Baltimore, Maryland | location: Baltimore, Maryland
   https://job-boards.greenhouse.io/appian/jobs/8438986
 - **appian**: Enterprise Account Executive - US Army | McLean, Virginia | location: McLean, Virginia
@@ -626,8 +620,6 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://job-boards.greenhouse.io/appian/jobs/8074551
 - **appian**: Enterprise Platform Advisor (Public Sector) | McLean, Virginia | location: McLean, Virginia
   https://job-boards.greenhouse.io/appian/jobs/8261265
-- **appian**: Lead Strategist, Customer Success Strategy and Operations | McLean, Virginia | location: McLean, Virginia
-  https://job-boards.greenhouse.io/appian/jobs/8026088
 - **appian**: Learning Business Partner, Enterprise | McLean, Virginia | location: McLean, Virginia
   https://job-boards.greenhouse.io/appian/jobs/8477720
 - **appian**: Partner Sales Director | Dallas, Texas | location: Dallas, Texas
@@ -669,55 +661,55 @@ Title matched a sales style role but the location rule rejected it. Read these f
 - **braze**: Account Executive - Open Application | London | location: London
   https://job-boards.greenhouse.io/braze/jobs/8131983
 - **braze**: Account Executive, Emerging Enterprise | London | location: London
-  https://job-boards.greenhouse.io/braze/jobs/8170786
-- **braze**: Account Executive, Emerging Enterprise | London | location: London
   https://job-boards.greenhouse.io/braze/jobs/8469637
-- **braze**: Account Executive, Enterprise | London | location: London
-  https://job-boards.greenhouse.io/braze/jobs/8186090
-- **braze**: Account Executive, Enterprise | Chicago | location: Chicago
-  https://job-boards.greenhouse.io/braze/jobs/8079476
-- **braze**: Account Executive, Enterprise | San Francisco | location: San Francisco
-  https://job-boards.greenhouse.io/braze/jobs/8079453
-- **braze**: Account Executive, Enterprise | New York City | location: New York City
-  https://job-boards.greenhouse.io/braze/jobs/8072802
-- **braze**: Account Executive, Enterprise | Singapore | location: Singapore
-  https://job-boards.greenhouse.io/braze/jobs/8358094
+- **braze**: Account Executive, Emerging Enterprise | London | location: London
+  https://job-boards.greenhouse.io/braze/jobs/8170786
 - **braze**: Account Executive, Enterprise | Tokyo | location: Tokyo
   https://job-boards.greenhouse.io/braze/jobs/7984560
+- **braze**: Account Executive, Enterprise | Singapore | location: Singapore
+  https://job-boards.greenhouse.io/braze/jobs/8358094
+- **braze**: Account Executive, Enterprise | San Francisco | location: San Francisco
+  https://job-boards.greenhouse.io/braze/jobs/8079453
+- **braze**: Account Executive, Enterprise | London | location: London
+  https://job-boards.greenhouse.io/braze/jobs/8186090
 - **braze**: Account Executive, Enterprise | Austin | location: Austin
   https://job-boards.greenhouse.io/braze/jobs/8079491
+- **braze**: Account Executive, Enterprise | Chicago | location: Chicago
+  https://job-boards.greenhouse.io/braze/jobs/8079476
+- **braze**: Account Executive, Enterprise | New York City | location: New York City
+  https://job-boards.greenhouse.io/braze/jobs/8072802
 - **braze**: Account Executive, Enterprise (South Africa Market) | Paris | location: Paris
   https://job-boards.greenhouse.io/braze/jobs/8147280
-- **braze**: Account Executive, Enterprise - Financial Services | Sydney | location: Sydney
-  https://job-boards.greenhouse.io/braze/jobs/8284843
 - **braze**: Account Executive, Enterprise - Financial Services | Remote - Australia | location: Remote - Australia
   https://job-boards.greenhouse.io/braze/jobs/8415902
-- **braze**: Account Executive, Retail Scale | Chicago | location: Chicago
-  https://job-boards.greenhouse.io/braze/jobs/8075042
+- **braze**: Account Executive, Enterprise - Financial Services | Sydney | location: Sydney
+  https://job-boards.greenhouse.io/braze/jobs/8284843
 - **braze**: Account Executive, Retail Scale | San Francisco | location: San Francisco
   https://job-boards.greenhouse.io/braze/jobs/8097449
 - **braze**: Account Executive, Retail Scale | New York City | location: New York City
   https://job-boards.greenhouse.io/braze/jobs/8097447
+- **braze**: Account Executive, Retail Scale | Chicago | location: Chicago
+  https://job-boards.greenhouse.io/braze/jobs/8075042
 - **braze**: Account Executive, Scale | Paris | location: Paris
   https://job-boards.greenhouse.io/braze/jobs/8406179
 - **braze**: Account Executive, Scale (Thai Speaking) | Singapore | location: Singapore
   https://job-boards.greenhouse.io/braze/jobs/8079466
+- **braze**: Account Executive, Scale, Financial Services | Chicago | location: Chicago
+  https://job-boards.greenhouse.io/braze/jobs/8129299
+- **braze**: Account Executive, Scale, Financial Services | Austin | location: Austin
+  https://job-boards.greenhouse.io/braze/jobs/8128627
 - **braze**: Account Executive, Scale, Financial Services | San Francisco | location: San Francisco
   https://job-boards.greenhouse.io/braze/jobs/8129303
 - **braze**: Account Executive, Scale, Financial Services | New York City | location: New York City
   https://job-boards.greenhouse.io/braze/jobs/8129309
-- **braze**: Account Executive, Scale, Financial Services | Austin | location: Austin
-  https://job-boards.greenhouse.io/braze/jobs/8128627
-- **braze**: Account Executive, Scale, Financial Services | Chicago | location: Chicago
-  https://job-boards.greenhouse.io/braze/jobs/8129299
 - **braze**: Account Executive, Scale, MEGS | Austin | location: Austin
   https://job-boards.greenhouse.io/braze/jobs/8180530
 - **braze**: Account Executive, Scale, MEGS | Chicago | location: Chicago
   https://job-boards.greenhouse.io/braze/jobs/8157337
-- **braze**: Account Executive, Scale, MEGS | New York City | location: New York City
-  https://job-boards.greenhouse.io/braze/jobs/8180534
 - **braze**: Account Executive, Scale, MEGS | San Francisco | location: San Francisco
   https://job-boards.greenhouse.io/braze/jobs/8180540
+- **braze**: Account Executive, Scale, MEGS | New York City | location: New York City
+  https://job-boards.greenhouse.io/braze/jobs/8180534
 - **braze**: Account Executive, Strategic Enterprise | London | location: London
   https://job-boards.greenhouse.io/braze/jobs/8442870
 - **braze**: Account Manager, Emerging Enterprise | New York City | location: New York City
@@ -736,12 +728,10 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://job-boards.greenhouse.io/braze/jobs/8131845
 - **braze**: Account Manager, Strategic | Portland | location: Portland
   https://job-boards.greenhouse.io/braze/jobs/8448373
-- **braze**: Account Manager, Strategic | San Francisco | location: San Francisco
-  https://job-boards.greenhouse.io/braze/jobs/8439169
-- **braze**: Account Manager, Strategic | Washington, D.C. | location: Washington, D.C.
-  https://job-boards.greenhouse.io/braze/jobs/8439198
 - **braze**: Account Manager, Strategic | New York City | location: New York City
   https://job-boards.greenhouse.io/braze/jobs/8122074
+- **braze**: Account Manager, Strategic | San Francisco | location: San Francisco
+  https://job-boards.greenhouse.io/braze/jobs/8439169
 - **braze**: Account Manager, Strategic | Austin | location: Austin
   https://job-boards.greenhouse.io/braze/jobs/8439172
 - **braze**: Account Manager, Strategic | Chicago | location: Chicago
@@ -754,40 +744,42 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://job-boards.greenhouse.io/braze/jobs/8439188
 - **braze**: Account Manager, Strategic | Indianapolis | location: Indianapolis
   https://job-boards.greenhouse.io/braze/jobs/8439189
-- **braze**: Account Manager, Strategic | Seattle | location: Seattle
-  https://job-boards.greenhouse.io/braze/jobs/8439197
 - **braze**: Account Manager, Strategic | Los Angeles | location: Los Angeles
   https://job-boards.greenhouse.io/braze/jobs/8439193
+- **braze**: Account Manager, Strategic | Seattle | location: Seattle
+  https://job-boards.greenhouse.io/braze/jobs/8439197
+- **braze**: Account Manager, Strategic | Washington, D.C. | location: Washington, D.C.
+  https://job-boards.greenhouse.io/braze/jobs/8439198
 - **braze**: Customer Account Executive, Strategic Enterprise | Austin | location: Austin
-  https://job-boards.greenhouse.io/braze/jobs/8386157
+  https://job-boards.greenhouse.io/braze/jobs/8285481
 - **braze**: Customer Account Executive, Strategic Enterprise | Chicago | location: Chicago
   https://job-boards.greenhouse.io/braze/jobs/8407769
-- **braze**: Customer Account Executive, Strategic Enterprise | Chicago | location: Chicago
-  https://job-boards.greenhouse.io/braze/jobs/8146089
+- **braze**: Customer Account Executive, Strategic Enterprise | Austin | location: Austin
+  https://job-boards.greenhouse.io/braze/jobs/8386157
 - **braze**: Customer Account Executive, Strategic Enterprise | San Francisco | location: San Francisco
   https://job-boards.greenhouse.io/braze/jobs/8285499
 - **braze**: Customer Account Executive, Strategic Enterprise | New York City | location: New York City
   https://job-boards.greenhouse.io/braze/jobs/8285494
-- **braze**: Customer Account Executive, Strategic Enterprise | Austin | location: Austin
-  https://job-boards.greenhouse.io/braze/jobs/8285481
-- **braze**: Customer Success Platform Administrator | New York City | location: New York City
-  https://job-boards.greenhouse.io/braze/jobs/8324607
-- **braze**: Customer Success Platform Administrator | Austin | location: Austin
-  https://job-boards.greenhouse.io/braze/jobs/8324960
-- **braze**: Customer Success Platform Administrator | Chicago | location: Chicago
-  https://job-boards.greenhouse.io/braze/jobs/8324953
-- **braze**: Customer Success Platform Administrator | Toronto | location: Toronto
-  https://job-boards.greenhouse.io/braze/jobs/8324964
+- **braze**: Customer Account Executive, Strategic Enterprise | Chicago | location: Chicago
+  https://job-boards.greenhouse.io/braze/jobs/8146089
 - **braze**: Customer Success Platform Administrator | San Francisco | location: San Francisco
   https://job-boards.greenhouse.io/braze/jobs/8324950
+- **braze**: Customer Success Platform Administrator | Austin | location: Austin
+  https://job-boards.greenhouse.io/braze/jobs/8324960
+- **braze**: Customer Success Platform Administrator | Toronto | location: Toronto
+  https://job-boards.greenhouse.io/braze/jobs/8324964
+- **braze**: Customer Success Platform Administrator | New York City | location: New York City
+  https://job-boards.greenhouse.io/braze/jobs/8324607
+- **braze**: Customer Success Platform Administrator | Chicago | location: Chicago
+  https://job-boards.greenhouse.io/braze/jobs/8324953
+- **braze**: Director, Customer Success, Enterprise | San Francisco | location: San Francisco
+  https://job-boards.greenhouse.io/braze/jobs/8162066
 - **braze**: Director, Customer Success, Enterprise | Chicago | location: Chicago
   https://job-boards.greenhouse.io/braze/jobs/8164569
 - **braze**: Director, Customer Success, Enterprise | Austin | location: Austin
   https://job-boards.greenhouse.io/braze/jobs/8164560
 - **braze**: Director, Customer Success, Enterprise | New York City | location: New York City
   https://job-boards.greenhouse.io/braze/jobs/8164546
-- **braze**: Director, Customer Success, Enterprise | San Francisco | location: San Francisco
-  https://job-boards.greenhouse.io/braze/jobs/8162066
 - **braze**: Enterprise Account Executive | London | location: London
   https://job-boards.greenhouse.io/braze/jobs/8303847
 - **braze**: Enterprise Account Executive (Indonesia) | Jakarta | location: Jakarta
@@ -800,96 +792,98 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://job-boards.greenhouse.io/braze/jobs/8280791
 - **braze**: Partner Account Director - Delivery | São Paulo | location: São Paulo
   https://job-boards.greenhouse.io/braze/jobs/8286853
-- **braze**: Partner Account Director: Deloitte | Chicago | location: Chicago
-  https://job-boards.greenhouse.io/braze/jobs/8122381
-- **braze**: Partner Account Director: Deloitte | New York City | location: New York City
-  https://job-boards.greenhouse.io/braze/jobs/8110410
 - **braze**: Partner Account Director: Deloitte | Austin | location: Austin
   https://job-boards.greenhouse.io/braze/jobs/8122380
+- **braze**: Partner Account Director: Deloitte | New York City | location: New York City
+  https://job-boards.greenhouse.io/braze/jobs/8110410
+- **braze**: Partner Account Director: Deloitte | Chicago | location: Chicago
+  https://job-boards.greenhouse.io/braze/jobs/8122381
+- **braze**: Partner Sales Director, General Business Enterprise | Austin | location: Austin
+  https://job-boards.greenhouse.io/braze/jobs/8406808
+- **braze**: Partner Sales Director, General Business Enterprise | Chicago | location: Chicago
+  https://job-boards.greenhouse.io/braze/jobs/8402577
 - **braze**: Partner Sales Director, General Business Enterprise | New York City | location: New York City
   https://job-boards.greenhouse.io/braze/jobs/8406801
 - **braze**: Partner Sales Director, General Business Enterprise | San Francisco | location: San Francisco
   https://job-boards.greenhouse.io/braze/jobs/8406804
-- **braze**: Partner Sales Director, General Business Enterprise | Chicago | location: Chicago
-  https://job-boards.greenhouse.io/braze/jobs/8402577
-- **braze**: Partner Sales Director, General Business Enterprise | Austin | location: Austin
-  https://job-boards.greenhouse.io/braze/jobs/8406808
-- **braze**: Partner Sales Director, Industry | New York City | location: New York City
-  https://job-boards.greenhouse.io/braze/jobs/8402433
 - **braze**: Partner Sales Director, Industry | San Francisco | location: San Francisco
   https://job-boards.greenhouse.io/braze/jobs/8406496
-- **braze**: Partner Sales Director, Industry | Chicago | location: Chicago
-  https://job-boards.greenhouse.io/braze/jobs/8406499
+- **braze**: Partner Sales Director, Industry | New York City | location: New York City
+  https://job-boards.greenhouse.io/braze/jobs/8402433
 - **braze**: Partner Sales Director, Industry | Austin | location: Austin
   https://job-boards.greenhouse.io/braze/jobs/8406504
+- **braze**: Partner Sales Director, Industry | Chicago | location: Chicago
+  https://job-boards.greenhouse.io/braze/jobs/8406499
 - **braze**: Partner Sales Manager Singapore (South East Asia) | Singapore | location: Singapore
   https://job-boards.greenhouse.io/braze/jobs/8223954
-- **braze**: Partner Sales Manager, Venture Capital | New York City | location: New York City
-  https://job-boards.greenhouse.io/braze/jobs/8350782
-- **braze**: Partner Sales Manager, Venture Capital | Austin | location: Austin
-  https://job-boards.greenhouse.io/braze/jobs/8324642
-- **braze**: Partner Sales Manager, Venture Capital | San Francisco | location: San Francisco
-  https://job-boards.greenhouse.io/braze/jobs/8350801
 - **braze**: Partner Sales Manager, Venture Capital | Chicago | location: Chicago
   https://job-boards.greenhouse.io/braze/jobs/8350806
-- **braze**: Senior Account Executive, Emerging Enterprise | Chicago | location: Chicago
-  https://job-boards.greenhouse.io/braze/jobs/8069434
+- **braze**: Partner Sales Manager, Venture Capital | Austin | location: Austin
+  https://job-boards.greenhouse.io/braze/jobs/8324642
+- **braze**: Partner Sales Manager, Venture Capital | New York City | location: New York City
+  https://job-boards.greenhouse.io/braze/jobs/8350782
+- **braze**: Partner Sales Manager, Venture Capital | San Francisco | location: San Francisco
+  https://job-boards.greenhouse.io/braze/jobs/8350801
 - **braze**: Senior Account Executive, Emerging Enterprise | New York City | location: New York City
   https://job-boards.greenhouse.io/braze/jobs/8074838
-- **braze**: Senior Account Executive, Strategic Enterprise MEGS | New York City | location: New York City
-  https://job-boards.greenhouse.io/braze/jobs/8140005
-- **braze**: Senior Account Executive, Strategic Enterprise MEGS | San Francisco | location: San Francisco
-  https://job-boards.greenhouse.io/braze/jobs/8171465
-- **braze**: Senior Account Executive, Strategic Enterprise MEGS | Austin | location: Austin
-  https://job-boards.greenhouse.io/braze/jobs/8171470
+- **braze**: Senior Account Executive, Emerging Enterprise | Chicago | location: Chicago
+  https://job-boards.greenhouse.io/braze/jobs/8069434
 - **braze**: Senior Account Executive, Strategic Enterprise MEGS | Chicago | location: Chicago
   https://job-boards.greenhouse.io/braze/jobs/8171477
+- **braze**: Senior Account Executive, Strategic Enterprise MEGS | Austin | location: Austin
+  https://job-boards.greenhouse.io/braze/jobs/8171470
+- **braze**: Senior Account Executive, Strategic Enterprise MEGS | San Francisco | location: San Francisco
+  https://job-boards.greenhouse.io/braze/jobs/8171465
+- **braze**: Senior Account Executive, Strategic Enterprise MEGS | New York City | location: New York City
+  https://job-boards.greenhouse.io/braze/jobs/8140005
 - **braze**: Senior CSM, Media and Entertainment | Chicago | location: Chicago
   https://job-boards.greenhouse.io/braze/jobs/8315913
 - **braze**: Senior CSM, Media and Entertainment | New York City | location: New York City
   https://job-boards.greenhouse.io/braze/jobs/8315917
-- **braze**: Senior CSM, Media and Entertainment | San Francisco | location: San Francisco
-  https://job-boards.greenhouse.io/braze/jobs/8315921
 - **braze**: Senior CSM, Media and Entertainment | Austin | location: Austin
   https://job-boards.greenhouse.io/braze/jobs/8285443
-- **braze**: Senior Customer Success Manager | Chicago | location: Chicago
-  https://job-boards.greenhouse.io/braze/jobs/8142617
-- **braze**: Senior Customer Success Manager | Austin | location: Austin
-  https://job-boards.greenhouse.io/braze/jobs/8155119
+- **braze**: Senior CSM, Media and Entertainment | San Francisco | location: San Francisco
+  https://job-boards.greenhouse.io/braze/jobs/8315921
 - **braze**: Senior Customer Success Manager | London | location: London
   https://job-boards.greenhouse.io/braze/jobs/8195767
-- **braze**: Senior Customer Success Manager | San Francisco | location: San Francisco
-  https://job-boards.greenhouse.io/braze/jobs/8155118
+- **braze**: Senior Customer Success Manager | Chicago | location: Chicago
+  https://job-boards.greenhouse.io/braze/jobs/8142617
 - **braze**: Senior Customer Success Manager | New York City | location: New York City
   https://job-boards.greenhouse.io/braze/jobs/8155117
+- **braze**: Senior Customer Success Manager | San Francisco | location: San Francisco
+  https://job-boards.greenhouse.io/braze/jobs/8155118
+- **braze**: Senior Customer Success Manager | Austin | location: Austin
+  https://job-boards.greenhouse.io/braze/jobs/8155119
 - **braze**: Senior Customer Success Manager | Tokyo | location: Tokyo
   https://job-boards.greenhouse.io/braze/jobs/8327012
-- **braze**: Senior Customer Success Manager, Enterprise | Chicago | location: Chicago
-  https://job-boards.greenhouse.io/braze/jobs/8407572
-- **braze**: Senior Customer Success Manager, Enterprise | New York City | location: New York City
-  https://job-boards.greenhouse.io/braze/jobs/8394001
 - **braze**: Senior Customer Success Manager, Enterprise | San Francisco | location: San Francisco
   https://job-boards.greenhouse.io/braze/jobs/8407568
-- **braze**: Senior Customer Success Manager, Enterprise | Sydney | location: Sydney
-  https://job-boards.greenhouse.io/braze/jobs/8417915
+- **braze**: Senior Customer Success Manager, Enterprise | Chicago | location: Chicago
+  https://job-boards.greenhouse.io/braze/jobs/8407572
 - **braze**: Senior Customer Success Manager, Enterprise | Austin | location: Austin
   https://job-boards.greenhouse.io/braze/jobs/8407570
-- **braze**: Senior Partner Account Director - Technology Partnerships - AWS | Denver | location: Denver
-  https://job-boards.greenhouse.io/braze/jobs/8331540
-- **braze**: Senior Partner Account Director - Technology Partnerships - AWS | Chicago | location: Chicago
-  https://job-boards.greenhouse.io/braze/jobs/8145903
-- **braze**: Senior Partner Account Director - Technology Partnerships - AWS | New York City | location: New York City
-  https://job-boards.greenhouse.io/braze/jobs/8115092
+- **braze**: Senior Customer Success Manager, Enterprise | Sydney | location: Sydney
+  https://job-boards.greenhouse.io/braze/jobs/8417915
+- **braze**: Senior Customer Success Manager, Enterprise | New York City | location: New York City
+  https://job-boards.greenhouse.io/braze/jobs/8394001
 - **braze**: Senior Partner Account Director - Technology Partnerships - AWS | Austin | location: Austin
   https://job-boards.greenhouse.io/braze/jobs/8145911
 - **braze**: Senior Partner Account Director - Technology Partnerships - AWS | San Francisco | location: San Francisco
   https://job-boards.greenhouse.io/braze/jobs/8145908
+- **braze**: Senior Partner Account Director - Technology Partnerships - AWS | Chicago | location: Chicago
+  https://job-boards.greenhouse.io/braze/jobs/8145903
 - **braze**: Senior Partner Account Director - Technology Partnerships - AWS | Seattle | location: Seattle
   https://job-boards.greenhouse.io/braze/jobs/8329145
+- **braze**: Senior Partner Account Director - Technology Partnerships - AWS | Denver | location: Denver
+  https://job-boards.greenhouse.io/braze/jobs/8331540
+- **braze**: Senior Partner Account Director - Technology Partnerships - AWS | New York City | location: New York City
+  https://job-boards.greenhouse.io/braze/jobs/8115092
 - **braze**: Sr. Customer Account Executive, Mexico and Central America | Mexico City | location: Mexico City
   https://job-boards.greenhouse.io/braze/jobs/8365280
 - **braze**: Support Account Manager | Sydney | location: Sydney
   https://job-boards.greenhouse.io/braze/jobs/8438618
+- **brevo**: Account Executive - Ecommerce | Noida, Uttar Pradesh | location: Noida, Uttar Pradesh
+  https://jobs.lever.co/brevo/0a681206-1425-429a-91d3-a0c0669955ab
 - **brevo**: Account Executive Enterprise - French speaker | Paris, France | location: Paris, France
   https://jobs.lever.co/brevo/f43e76f4-b929-48c3-92c9-a20388022df4
 - **brevo**: Account Executive Pro - English & Italian speaker | Paris, France | location: Paris, France
@@ -950,24 +944,24 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://job-boards.greenhouse.io/celonis/jobs/7790947003?gh_jid=7790947003
 - **celonis**: Principal Enterprise Account Executive | Seoul, South Korea | location: Seoul, South Korea
   https://job-boards.greenhouse.io/celonis/jobs/8179618003?gh_jid=8179618003
+- **celonis**: Principal Enterprise Architect | Raleigh, US, North Carolina | location: Raleigh, US, North Carolina
+  https://job-boards.greenhouse.io/celonis/jobs/7711288003?gh_jid=7711288003
+- **celonis**: Principal Enterprise Architect | Redwood City, US, California | location: Redwood City, US, California
+  https://job-boards.greenhouse.io/celonis/jobs/7819753003?gh_jid=7819753003
+- **celonis**: Principal Enterprise Architect | New York, US, New York | location: New York, US, New York
+  https://job-boards.greenhouse.io/celonis/jobs/7618724003?gh_jid=7618724003
+- **celonis**: Principal Enterprise Architect | Remote, US, Washington | location: Remote, US, Washington
+  https://job-boards.greenhouse.io/celonis/jobs/7819752003?gh_jid=7819752003
+- **celonis**: Principal Enterprise Architect | Milan, Italy | location: Milan, Italy
+  https://job-boards.greenhouse.io/celonis/jobs/7974122003?gh_jid=7974122003
 - **celonis**: Principal Enterprise Architect | London, United Kingdom | location: London, United Kingdom
   https://job-boards.greenhouse.io/celonis/jobs/7548628003?gh_jid=7548628003
 - **celonis**: Principal Enterprise Architect | Paris, France | location: Paris, France
   https://job-boards.greenhouse.io/celonis/jobs/7974130003?gh_jid=7974130003
-- **celonis**: Principal Enterprise Architect | Milan, Italy | location: Milan, Italy
-  https://job-boards.greenhouse.io/celonis/jobs/7974122003?gh_jid=7974122003
-- **celonis**: Principal Enterprise Architect | Redwood City, US, California | location: Redwood City, US, California
-  https://job-boards.greenhouse.io/celonis/jobs/7819753003?gh_jid=7819753003
-- **celonis**: Principal Enterprise Architect | Remote, US, Washington | location: Remote, US, Washington
-  https://job-boards.greenhouse.io/celonis/jobs/7819752003?gh_jid=7819752003
-- **celonis**: Principal Enterprise Architect | Raleigh, US, North Carolina | location: Raleigh, US, North Carolina
-  https://job-boards.greenhouse.io/celonis/jobs/7711288003?gh_jid=7711288003
-- **celonis**: Principal Enterprise Architect | New York, US, New York | location: New York, US, New York
-  https://job-boards.greenhouse.io/celonis/jobs/7618724003?gh_jid=7618724003
-- **celonis**: Principal Enterprise Architect | Bangalore, India | location: Bangalore, India
-  https://job-boards.greenhouse.io/celonis/jobs/7618692003?gh_jid=7618692003
 - **celonis**: Principal Enterprise Architect | Amsterdam, Netherlands | location: Amsterdam, Netherlands
   https://job-boards.greenhouse.io/celonis/jobs/7539051003?gh_jid=7539051003
+- **celonis**: Principal Enterprise Architect | Bangalore, India | location: Bangalore, India
+  https://job-boards.greenhouse.io/celonis/jobs/7618692003?gh_jid=7618692003
 - **celonis**: Senior Account Executive Life Sciences & Pharma | Paris, France | location: Paris, France
   https://job-boards.greenhouse.io/celonis/jobs/8218125003?gh_jid=8218125003
 - **chainguard**: Account Executive  | India - Remote | location: India - Remote
@@ -976,6 +970,8 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://job-boards.greenhouse.io/chainguard/jobs/4732963006
 - **chainguard**: Commercial Account Executive - Brazil  | Brazil - Remote | location: Brazil - Remote
   https://job-boards.greenhouse.io/chainguard/jobs/4725598006
+- **chainguard**: Commercial Account Executive - UKI | United Kingdom - Remote | location: United Kingdom - Remote
+  https://job-boards.greenhouse.io/chainguard/jobs/4735236006
 - **chainguard**: Corporate Account Executive, California | United States - Remote | location: United States - Remote
   https://job-boards.greenhouse.io/chainguard/jobs/4727322006
 - **chainguard**: Customer Success Manager, Commercial | United States - Remote | location: United States - Remote
@@ -1066,6 +1062,8 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://boards.greenhouse.io/cloudflare/jobs/8370889?gh_jid=8370889
 - **cloudflare**: Account Executive Public Sector UKI Central Government  | Hybrid | location: Hybrid
   https://boards.greenhouse.io/cloudflare/jobs/8398623?gh_jid=8398623
+- **cloudflare**: Account Executive, Commercial | Hybrid | location: Hybrid
+  https://boards.greenhouse.io/cloudflare/jobs/8420352?gh_jid=8420352
 - **cloudflare**: Account Executive, Start Ups | Hybrid | location: Hybrid
   https://boards.greenhouse.io/cloudflare/jobs/8392878?gh_jid=8392878
 - **cloudflare**: Digital Native  Account Executive, Spain | Hybrid | location: Hybrid
@@ -1081,19 +1079,19 @@ Title matched a sales style role but the location rule rejected it. Read these f
 - **cloudflare**: Director, Strategic Industry Lead - Industrials | Hybrid | location: Hybrid
   https://boards.greenhouse.io/cloudflare/jobs/8401185?gh_jid=8401185
 - **cloudflare**: Enterprise Account Executive | Distributed | location: Distributed
-  https://boards.greenhouse.io/cloudflare/jobs/8417977?gh_jid=8417977
-- **cloudflare**: Enterprise Account Executive | Distributed | location: Distributed
   https://boards.greenhouse.io/cloudflare/jobs/8417981?gh_jid=8417981
 - **cloudflare**: Enterprise Account Executive | Distributed | location: Distributed
   https://boards.greenhouse.io/cloudflare/jobs/8417964?gh_jid=8417964
 - **cloudflare**: Enterprise Account Executive | Distributed | location: Distributed
   https://boards.greenhouse.io/cloudflare/jobs/8417979?gh_jid=8417979
+- **cloudflare**: Enterprise Account Executive | Distributed | location: Distributed
+  https://boards.greenhouse.io/cloudflare/jobs/8417977?gh_jid=8417977
 - **cloudflare**: Enterprise Account Executive  | Distributed | location: Distributed
-  https://boards.greenhouse.io/cloudflare/jobs/8417984?gh_jid=8417984
+  https://boards.greenhouse.io/cloudflare/jobs/8417970?gh_jid=8417970
 - **cloudflare**: Enterprise Account Executive  | Hybrid | location: Hybrid
   https://boards.greenhouse.io/cloudflare/jobs/8417967?gh_jid=8417967
 - **cloudflare**: Enterprise Account Executive  | Distributed | location: Distributed
-  https://boards.greenhouse.io/cloudflare/jobs/8417970?gh_jid=8417970
+  https://boards.greenhouse.io/cloudflare/jobs/8417984?gh_jid=8417984
 - **cloudflare**: Enterprise Account Executive Mexico | Hybrid | location: Hybrid
   https://boards.greenhouse.io/cloudflare/jobs/8350645?gh_jid=8350645
 - **cloudflare**: Enterprise Account Executive, Indonesia (Telco) | Hybrid | location: Hybrid
@@ -1114,8 +1112,6 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://boards.greenhouse.io/cloudflare/jobs/8414208?gh_jid=8414208
 - **cloudflare**: Named Account Executive, Philippines | Hybrid | location: Hybrid
   https://boards.greenhouse.io/cloudflare/jobs/8332956?gh_jid=8332956
-- **cloudflare**: Named Account Executive, Public Sector & Enterprise (Singapore) | Hybrid | location: Hybrid
-  https://boards.greenhouse.io/cloudflare/jobs/8155946?gh_jid=8155946
 - **cloudflare**: Named Account Executive, Thailand | Hybrid | location: Hybrid
   https://boards.greenhouse.io/cloudflare/jobs/7783835?gh_jid=7783835
 - **cloudflare**: Named Account Executive, Vietnam | Hybrid | location: Hybrid
@@ -1146,6 +1142,8 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://boards.greenhouse.io/cloudflare/jobs/8332504?gh_jid=8332504
 - **cloudflare**: Senior Account Executive, SLED (PacNW) | Distributed | location: Distributed
   https://boards.greenhouse.io/cloudflare/jobs/8279967?gh_jid=8279967
+- **cloudflare**: Senior Account Executive, Startups (Bay Area) | Hybrid | location: Hybrid
+  https://boards.greenhouse.io/cloudflare/jobs/8477530?gh_jid=8477530
 - **cloudflare**: Senior Account Executive, Startups (San Francisco) | Hybrid | location: Hybrid
   https://boards.greenhouse.io/cloudflare/jobs/8015719?gh_jid=8015719
 - **cloudflare**: Senior Account Executive, Startups (Seattle) | Distributed | location: Distributed
@@ -1154,8 +1152,6 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://boards.greenhouse.io/cloudflare/jobs/8411781?gh_jid=8411781
 - **cloudflare**: Senior Account Executive, Strategic Accounts  | Hybrid | location: Hybrid
   https://boards.greenhouse.io/cloudflare/jobs/8484655?gh_jid=8484655
-- **cloudflare**: Senior Account Executive, Strategic Digital Natives  | Hybrid | location: Hybrid
-  https://boards.greenhouse.io/cloudflare/jobs/8463701?gh_jid=8463701
 - **cloudflare**: Senior Account Executive, Strategic Pursuits - FSI, SAARC (Based in Bangalore) | Hybrid | location: Hybrid
   https://boards.greenhouse.io/cloudflare/jobs/8222299?gh_jid=8222299
 - **cloudflare**: Senior Account Executive, Strategic Pursuits, Banking/FSI (Based in Mumbai) | Distributed | location: Distributed
@@ -1332,16 +1328,16 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://boards.greenhouse.io/cloudflare/jobs/8372322?gh_jid=8372322
 - **cloudflare**: Senior, Majors Account Executive | Hybrid | location: Hybrid
   https://boards.greenhouse.io/cloudflare/jobs/8173393?gh_jid=8173393
+- **cloudflare**: Services Sales Manager - Professional Services | Hybrid | location: Hybrid
+  https://boards.greenhouse.io/cloudflare/jobs/8274879?gh_jid=8274879
 - **cloudflare**: Services Sales Manager, Professional Services | Hybrid | location: Hybrid
   https://boards.greenhouse.io/cloudflare/jobs/8274068?gh_jid=8274068
 - **cloudflare**: Services Sales Manager, Professional Services, Sydney | Hybrid | location: Hybrid
   https://boards.greenhouse.io/cloudflare/jobs/8283875?gh_jid=8283875
-- **cloudflare**: Strategic Partnerships Lead / Director - AEO/GEO Analytics | Hybrid | location: Hybrid
-  https://boards.greenhouse.io/cloudflare/jobs/8304122?gh_jid=8304122
-- **cloudflare**: Territory Account Executive | Hybrid | location: Hybrid
-  https://boards.greenhouse.io/cloudflare/jobs/8109271?gh_jid=8109271
 - **cloudflare**: Territory Account Executive | Hybrid | location: Hybrid
   https://boards.greenhouse.io/cloudflare/jobs/8384276?gh_jid=8384276
+- **cloudflare**: Territory Account Executive | Hybrid | location: Hybrid
+  https://boards.greenhouse.io/cloudflare/jobs/8109271?gh_jid=8109271
 - **cloudflare**: Territory Account Executive    | Hybrid | location: Hybrid
   https://boards.greenhouse.io/cloudflare/jobs/6528593?gh_jid=6528593
 - **cloudflare**: Territory Account Executive (AI & Digital Natives) | Distributed | location: Distributed
@@ -1362,14 +1358,10 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://boards.greenhouse.io/cloudflare/jobs/7857793?gh_jid=7857793
 - **cloudflare**: Territory Account Executive, Toronto | Distributed | location: Distributed
   https://boards.greenhouse.io/cloudflare/jobs/8279346?gh_jid=8279346
-- **cognite**: Director Partner Business Development, Cloud Alliances - Microsoft | USA (remote) | location: USA (remote)
-  https://job-boards.eu.greenhouse.io/cognite/jobs/5060214101
 - **cognite**: Senior Account Executive | England, United Kingdom; Norway (Oslo) | location: England, United Kingdom; Norway (Oslo)
   https://job-boards.eu.greenhouse.io/cognite/jobs/5046777101
 - **cognite**: Senior Account Manager | UAE Abu Dhabi | location: UAE Abu Dhabi
   https://job-boards.eu.greenhouse.io/cognite/jobs/4776347101
-- **cognite**: Senior Account Manager | Norway (Oslo) | location: Norway (Oslo)
-  https://job-boards.eu.greenhouse.io/cognite/jobs/5036204101
 - **cognite**: Strategic Account Manager | England, United Kingdom | location: England, United Kingdom
   https://job-boards.eu.greenhouse.io/cognite/jobs/5015526101
 - **cohere**: Account Executive | Singapore (remote) | location: Singapore (remote)
@@ -1392,8 +1384,14 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://jobs.ashbyhq.com/cohere/fd92000d-241c-4cf6-86b1-2d9ab796bcbf
 - **cohere**: Senior Account Executive  | United Kingdom (remote) | location: United Kingdom (remote)
   https://jobs.ashbyhq.com/cohere/bdcdc6d1-2379-40fe-bfb6-d61768043b37
+- **cohere**: Senior Account Executive - Benelux | Netherlands (remote) | location: Netherlands (remote)
+  https://jobs.ashbyhq.com/cohere/f9316921-8507-45c8-bdb4-c46bf8833154
+- **cohere**: Senior Account Executive - Financial Services, UK&I | United Kingdom; London (remote) | location: United Kingdom; London (remote)
+  https://jobs.ashbyhq.com/cohere/c0451e94-7b7b-453b-846a-53dbc29bb133
 - **cohere**: Senior Account Executive - Public Sector (Defence & Intelligence) | Ottawa; Toronto | location: Ottawa; Toronto
   https://jobs.ashbyhq.com/cohere/04bc8710-3c77-4190-b757-d5e04d4f601a
+- **cohere**: Senior Account Executive - Public Sector, Nordics  | Stockholm (remote) | location: Stockholm (remote)
+  https://jobs.ashbyhq.com/cohere/17de61f5-8fcf-446f-b6ef-1cc09739b8d3
 - **cohere**: Senior Account Executive - Technology | San Francisco; Boston; Seattle; New York (remote) | location: San Francisco; Boston; Seattle; New York (remote)
   https://jobs.ashbyhq.com/cohere/d4c55e53-850e-4bf9-bd34-de86ab27ebc2
 - **cohere**: Strategic Account Executive - Energy (Oil and Gas) & Utilities  | Houston; Austin; Dallas; San Antonio (remote) | location: Houston; Austin; Dallas; San Antonio (remote)
@@ -1402,8 +1400,6 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://jobs.ashbyhq.com/cohere/40060bf5-5fb1-4969-ba7b-da27ce4a9e38
 - **cohere**: VP of Services, Customer Success & Support  | Toronto; San Francisco; Canada; United States; New York (remote) | location: Toronto; San Francisco; Canada; United States; New York (rem
   https://jobs.ashbyhq.com/cohere/068e9b49-e22b-493c-824f-0cc52840c80c
-- **commvault**: AVP, Strategic Technology Alliances | New Jersey, United States of America; Texas, United States or America | location: New Jersey, United States of America; Texas, United States o
-  https://job-boards.greenhouse.io/commvault/jobs/5466404008
 - **commvault**: Commercial Account Executive - Carolinas | North Carolina, United States of America; South Carolina, United States of America | location: North Carolina, United States of America; South Carolina, Un
   https://job-boards.greenhouse.io/commvault/jobs/5505587008
 - **commvault**: Commercial Account Executive - Mid-Atlantic | Maryland, United States of America; Virginia, United States of America; Washington DC, United States of America | location: Maryland, United States of America; Virginia, United States 
@@ -1414,10 +1410,10 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://job-boards.greenhouse.io/commvault/jobs/5416484008
 - **commvault**: Customer Success Manager (French & English Language Skills) | United Kingdom | location: United Kingdom
   https://job-boards.greenhouse.io/commvault/jobs/5469593008
-- **commvault**: Enterprise Account Executive | New Delhi, India | location: New Delhi, India
-  https://job-boards.greenhouse.io/commvault/jobs/5459592008
 - **commvault**: Enterprise Account Executive | London, England, United Kingdom | location: London, England, United Kingdom
   https://job-boards.greenhouse.io/commvault/jobs/5446403008
+- **commvault**: Enterprise Account Executive | New Delhi, India | location: New Delhi, India
+  https://job-boards.greenhouse.io/commvault/jobs/5459592008
 - **commvault**: Enterprise Account Executive - BFSI/Transport/Real Estate/Utilities & Energy Sector | Singapore | location: Singapore
   https://job-boards.greenhouse.io/commvault/jobs/5460701008
 - **commvault**: Enterprise Account Executive - Charlotte | North Carolina, United States of America | location: North Carolina, United States of America
@@ -1454,16 +1450,14 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://jobs.lever.co/contentsquare/ca88d07e-28c7-42fe-a705-45f8fe09fcad
 - **contentsquare**: Senior Enterprise Account Executive - West | San Francisco, California | location: San Francisco, California
   https://jobs.lever.co/contentsquare/cbd34701-a9d5-41fc-957c-65e6f2d5c7d2
-- **contentsquare**: Strategic Account Executive - India & SEA | Singapore | location: Singapore
-  https://jobs.lever.co/contentsquare/3673c1f8-b4c5-4445-8209-797623f06a91
 - **contentsquare**: Strategic Enterprise Account Executive | London | location: London
   https://jobs.lever.co/contentsquare/982ddd69-bc67-4595-9ad3-b681d85afb3e
 - **coveoen**:  Senior Partner Manager, ISV (Future Openings) | United States | location: United States
   https://www.coveo.com/en/company/careers/open-positions?gh_jid=8948808002
-- **coveoen**: Director, Partner Success | Canada | location: Canada
-  https://www.coveo.com/en/company/careers/open-positions?gh_jid=8981581002
 - **coveoen**: Director, Partner Success | London (United Kingdom) | location: London (United Kingdom)
   https://www.coveo.com/en/company/careers/open-positions?gh_jid=8976446002
+- **coveoen**: Director, Partner Success | Canada | location: Canada
+  https://www.coveo.com/en/company/careers/open-positions?gh_jid=8981581002
 - **coveoen**: Future Opening: Senior Account Manager | United States | location: United States
   https://www.coveo.com/en/company/careers/open-positions?gh_jid=8246114002
 - **coveoen**: Future Opening: Senior Enterprise Account Manager (Bilingual) | Canada | location: Canada
@@ -1472,10 +1466,10 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://www.coveo.com/en/company/careers/open-positions?gh_jid=8979063002
 - **coveoen**: Partner Success Manager | Canada | location: Canada
   https://www.coveo.com/en/company/careers/open-positions?gh_jid=8968834002
-- **coveoen**: Senior Enterprise Account Executive | London (United Kingdom) | location: London (United Kingdom)
-  https://www.coveo.com/en/company/careers/open-positions?gh_jid=8972337002
 - **coveoen**: Senior Enterprise Account Executive | Canada | location: Canada
   https://www.coveo.com/en/company/careers/open-positions?gh_jid=8963970002
+- **coveoen**: Senior Enterprise Account Executive | London (United Kingdom) | location: London (United Kingdom)
+  https://www.coveo.com/en/company/careers/open-positions?gh_jid=8972337002
 - **coveoen**: Senior Enterprise Account Executive (Spanish-speaking) | United States | location: United States
   https://www.coveo.com/en/company/careers/open-positions?gh_jid=8972933002
 - **coveoen**: Senior Enterprise Account Executive, North America | United States | location: United States
@@ -1532,16 +1526,12 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://databricks.com/company/careers/open-positions/job?gh_jid=8880398002
 - **databricks**: Account Executive - Enterprise Core | Seoul, South Korea | location: Seoul, South Korea
   https://databricks.com/company/careers/open-positions/job?gh_jid=8910838002
-- **databricks**: Account Executive - Singapore | Singapore | location: Singapore
-  https://databricks.com/company/careers/open-positions/job?gh_jid=8874579002
 - **databricks**: Core Account Executive - Vietnam | Singapore | location: Singapore
   https://databricks.com/company/careers/open-positions/job?gh_jid=8438948002
 - **databricks**: Delivery Partner Manager, FDE | Northeast - United States; San Francisco, California; Seattle, Washington; Southeast - United States | location: Northeast - United States; San Francisco, California; Seattl
   https://databricks.com/company/careers/open-positions/job?gh_jid=8920618002
 - **databricks**: Digital Native Account Executive, Thailand | Singapore | location: Singapore
   https://databricks.com/company/careers/open-positions/job?gh_jid=8878095002
-- **databricks**: Digital Native Hunter Account Executive | Singapore | location: Singapore
-  https://databricks.com/company/careers/open-positions/job?gh_jid=8644183002
 - **databricks**: Digital Natives Hunter Account Executive, Nordics | Stockholm, Sweden | location: Stockholm, Sweden
   https://databricks.com/company/careers/open-positions/job?gh_jid=8863018002
 - **databricks**: Director, Enterprise  | Singapore | location: Singapore
@@ -1564,22 +1554,20 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://databricks.com/company/careers/open-positions/job?gh_jid=8813191002
 - **databricks**: Enterprise Account Executive - FSI | Tokyo, Japan | location: Tokyo, Japan
   https://databricks.com/company/careers/open-positions/job?gh_jid=6776569002
-- **databricks**: Enterprise Account Executive - Financial Services | Toronto, Canada | location: Toronto, Canada
-  https://databricks.com/company/careers/open-positions/job?gh_jid=8903962002
-- **databricks**: Enterprise Account Executive - Financial Services | Remote - Illinois; Remote - New York; Remote - Texas | location: Remote - Illinois; Remote - New York; Remote - Texas
-  https://databricks.com/company/careers/open-positions/job?gh_jid=8893596002
 - **databricks**: Enterprise Account Executive - Financial Services | Remote - New York | location: Remote - New York
   https://databricks.com/company/careers/open-positions/job?gh_jid=8932854002
-- **databricks**: Enterprise Account Executive - Hunter (New Logo) | Seoul, South Korea | location: Seoul, South Korea
-  https://databricks.com/company/careers/open-positions/job?gh_jid=8910864002
+- **databricks**: Enterprise Account Executive - Financial Services | Remote - Illinois; Remote - New York; Remote - Texas | location: Remote - Illinois; Remote - New York; Remote - Texas
+  https://databricks.com/company/careers/open-positions/job?gh_jid=8893596002
+- **databricks**: Enterprise Account Executive - Financial Services | Toronto, Canada | location: Toronto, Canada
+  https://databricks.com/company/careers/open-positions/job?gh_jid=8903962002
 - **databricks**: Enterprise Account Executive - Hunter (New Logo) | Japan | location: Japan
   https://databricks.com/company/careers/open-positions/job?gh_jid=8294402002
+- **databricks**: Enterprise Account Executive - Hunter (New Logo) | Seoul, South Korea | location: Seoul, South Korea
+  https://databricks.com/company/careers/open-positions/job?gh_jid=8910864002
 - **databricks**: Enterprise Account Executive - Public Sector  | Remote - United Kingdom | location: Remote - United Kingdom
   https://databricks.com/company/careers/open-positions/job?gh_jid=8206138002
 - **databricks**: Enterprise Account Executive, Benelux | Amsterdam, Netherlands | location: Amsterdam, Netherlands
   https://databricks.com/company/careers/open-positions/job?gh_jid=8630913002
-- **databricks**: Enterprise Account Executive, Healthcare | Remote - New York; Remote - North Carolina | location: Remote - New York; Remote - North Carolina
-  https://databricks.com/company/careers/open-positions/job?gh_jid=8925467002
 - **databricks**: Enterprise Account Executive, Middle-East and Africa | United Arab Emirates | location: United Arab Emirates
   https://databricks.com/company/careers/open-positions/job?gh_jid=8452487002
 - **databricks**: Enterprise Core Account Executive, Public Sector | British Columbia, Canada; Calgary, Canada | location: British Columbia, Canada; Calgary, Canada
@@ -1592,7 +1580,7 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://databricks.com/company/careers/open-positions/job?gh_jid=8902290002
 - **databricks**: Geo Core Account Executive - Digital Natives | United States | location: United States
   https://databricks.com/company/careers/open-positions/job?gh_jid=8937118002
-- **databricks**: Geo Core Account Executive- Gaming  | United States | location: United States
+- **databricks**: Geo Core Account Executive- Sports | United States | location: United States
   https://databricks.com/company/careers/open-positions/job?gh_jid=8977380002
 - **databricks**: Hunter Account Executive - Indonesia | Singapore | location: Singapore
   https://databricks.com/company/careers/open-positions/job?gh_jid=8878066002
@@ -1610,7 +1598,7 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://databricks.com/company/careers/open-positions/job?gh_jid=8937973002
 - **databricks**: Named Core Account Executive- Oil & Gas | Austin, Texas; Dallas, Texas; Denver, Colorado; Houston, Texas; United States | location: Austin, Texas; Dallas, Texas; Denver, Colorado; Houston, Tex
   https://databricks.com/company/careers/open-positions/job?gh_jid=8929384002
-- **databricks**: Named Core Account Executive-Automotive | Atlanta, Georgia; Detroit, Michigan | location: Atlanta, Georgia; Detroit, Michigan
+- **databricks**: Named Core Account Executive-Automotive | Atlanta, Georgia | location: Atlanta, Georgia
   https://databricks.com/company/careers/open-positions/job?gh_jid=8899912002
 - **databricks**: Named Core Account Executive-Oil & Gas | Houston, Texas; Oklahoma | location: Houston, Texas; Oklahoma
   https://databricks.com/company/careers/open-positions/job?gh_jid=8925470002
@@ -1618,8 +1606,6 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://databricks.com/company/careers/open-positions/job?gh_jid=8968292002
 - **databricks**: Named Hunter Account Executive | California; Denver, Colorado; San Francisco, California; Seattle, Washington; West Coast - United States | location: California; Denver, Colorado; San Francisco, California; Sea
   https://databricks.com/company/careers/open-positions/job?gh_jid=8948858002
-- **databricks**: Named Hunter Account Executive - Digital Natives | Austin, Texas; Boston, Massachusetts; Chicago, Illinois; Denver, Colorado; Los Angeles, California; New York City, New York; San Francisco, California; Seattle, Washington | location: Austin, Texas; Boston, Massachusetts; Chicago, Illinois; Den
-  https://databricks.com/company/careers/open-positions/job?gh_jid=8871486002
 - **databricks**: Named Hunter Account Executive - Singapore | Singapore | location: Singapore
   https://databricks.com/company/careers/open-positions/job?gh_jid=8916466002
 - **databricks**: Named Hunter Enterprise Account Executive, Healthcare | Northeast - United States; Southeast - United States | location: Northeast - United States; Southeast - United States
@@ -1630,22 +1616,22 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://databricks.com/company/careers/open-positions/job?gh_jid=8931716002
 - **databricks**: Senior Delivery Partner Manager, Services | Paris, France | location: Paris, France
   https://databricks.com/company/careers/open-positions/job?gh_jid=8933236002
-- **databricks**: Sr Staff Strategic Product Operations Manager | Bellevue, Washington; Seattle, Washington | location: Bellevue, Washington; Seattle, Washington
-  https://databricks.com/company/careers/open-positions/job?gh_jid=8524422002
 - **databricks**: Sr Staff Strategic Product Operations Manager | Mountain View, California; San Francisco, California | location: Mountain View, California; San Francisco, California
   https://databricks.com/company/careers/open-positions/job?gh_jid=8524420002
+- **databricks**: Sr Staff Strategic Product Operations Manager | Bellevue, Washington; Seattle, Washington | location: Bellevue, Washington; Seattle, Washington
+  https://databricks.com/company/careers/open-positions/job?gh_jid=8524422002
 - **databricks**: Sr. Engagement Manager (Service Sales Executive) | Seoul, South Korea | location: Seoul, South Korea
   https://databricks.com/company/careers/open-positions/job?gh_jid=8922943002
-- **databricks**: Startup Account Executive | London, United Kingdom | location: London, United Kingdom
-  https://databricks.com/company/careers/open-positions/job?gh_jid=8927392002
 - **databricks**: Startup Account Executive | Chicago, Illinois; Denver, Colorado; New York City, New York; San Francisco, California; Seattle, Washington; Washington, D.C. | location: Chicago, Illinois; Denver, Colorado; New York City, New York
   https://databricks.com/company/careers/open-positions/job?gh_jid=8103500002
+- **databricks**: Startup Account Executive | London, United Kingdom | location: London, United Kingdom
+  https://databricks.com/company/careers/open-positions/job?gh_jid=8927392002
 - **databricks**: Startup Core Account Executive | Stockholm, Sweden | location: Stockholm, Sweden
   https://databricks.com/company/careers/open-positions/job?gh_jid=8899929002
-- **databricks**: Startup Hunter Account Executive | Paris, France | location: Paris, France
-  https://databricks.com/company/careers/open-positions/job?gh_jid=8966755002
 - **databricks**: Startup Hunter Account Executive | Ontario, Canada | location: Ontario, Canada
   https://databricks.com/company/careers/open-positions/job?gh_jid=8643831002
+- **databricks**: Startup Hunter Account Executive | Paris, France | location: Paris, France
+  https://databricks.com/company/careers/open-positions/job?gh_jid=8966755002
 - **databricks**: Strategic  Account Executive, Public Sector | Montréal, Canada | location: Montréal, Canada
   https://databricks.com/company/careers/open-positions/job?gh_jid=8652590002
 - **databricks**: Strategic Account Executive | Melbourne, Australia | location: Melbourne, Australia
@@ -1668,12 +1654,12 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://databricks.com/company/careers/open-positions/job?gh_jid=8895633002
 - **databricks**: Strategic Core Account Executive | Herzliya, Israel | location: Herzliya, Israel
   https://databricks.com/company/careers/open-positions/job?gh_jid=8878722002
+- **databricks**: Strategic Core Account Executive | Paris, France | location: Paris, France
+  https://databricks.com/company/careers/open-positions/job?gh_jid=8628029002
 - **databricks**: Strategic Core Account Executive | Los Angeles, California; San Francisco, California; United States | location: Los Angeles, California; San Francisco, California; United S
   https://databricks.com/company/careers/open-positions/job?gh_jid=8929498002
 - **databricks**: Strategic Core Account Executive | Los Angeles, California; Orange County, California; San Diego, California; Santa Barbara, California | location: Los Angeles, California; Orange County, California; San Dieg
   https://databricks.com/company/careers/open-positions/job?gh_jid=8766584002
-- **databricks**: Strategic Core Account Executive | Paris, France | location: Paris, France
-  https://databricks.com/company/careers/open-positions/job?gh_jid=8628029002
 - **databricks**: Strategic Core Account Executive (Retail) | Toronto, Canada | location: Toronto, Canada
   https://databricks.com/company/careers/open-positions/job?gh_jid=8895631002
 - **databricks**: Strategic Core Account Executive (Telco) | Toronto, Canada | location: Toronto, Canada
@@ -1704,16 +1690,12 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://databricks.com/company/careers/open-positions/job?gh_jid=8905733002
 - **databricks**: Strategic Hunter Account Executive | Paris, France | location: Paris, France
   https://databricks.com/company/careers/open-positions/job?gh_jid=8737167002
-- **databricks**: Strategic Hunter Account Executive | Australian Capital Territory, Australia | location: Australian Capital Territory, Australia
-  https://databricks.com/company/careers/open-positions/job?gh_jid=8880400002
 - **databricks**: Technical Business Development Manager, Startup & VC Ecosystem | San Francisco, California | location: San Francisco, California
   https://databricks.com/company/careers/open-positions/job?gh_jid=8885667002
 - **databricks**: VP, Enterprise - DoW/IC | United States | location: United States
   https://databricks.com/company/careers/open-positions/job?gh_jid=8943772002
 - **datadog**: Commercial Account Executive | Bangalore, India | location: Bangalore, India
   https://careers.datadoghq.com/detail/6512321/?gh_jid=6512321
-- **datadog**: Commercial Account Executive | Seoul, South Korea | location: Seoul, South Korea
-  https://careers.datadoghq.com/detail/6512326/?gh_jid=6512326
 - **datadog**: Commercial Account Executive | Denver, Colorado, USA | location: Denver, Colorado, USA
   https://careers.datadoghq.com/detail/1694375/?gh_jid=1694375
 - **datadog**: Commercial Account Executive | Sydney, Australia | location: Sydney, Australia
@@ -1726,8 +1708,8 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://careers.datadoghq.com/detail/6009777/?gh_jid=6009777
 - **datadog**: Commercial Account Executive | Seoul, South Korea | location: Seoul, South Korea
   https://careers.datadoghq.com/detail/6512586/?gh_jid=6512586
-- **datadog**: Commercial Account Executive (Benelux) | Amsterdam, The Netherlands | location: Amsterdam, The Netherlands
-  https://careers.datadoghq.com/detail/8200728/?gh_jid=8200728
+- **datadog**: Commercial Account Executive | Seoul, South Korea | location: Seoul, South Korea
+  https://careers.datadoghq.com/detail/6512326/?gh_jid=6512326
 - **datadog**: Commercial Account Executive (DACH) | Amsterdam, The Netherlands; Dublin, Ireland | location: Amsterdam, The Netherlands; Dublin, Ireland
   https://careers.datadoghq.com/detail/5283132/?gh_jid=5283132
 - **datadog**: Commercial Account Executive (Middle East) | Dubai, United Arab Emirates; Riyadh, Saudi Arabia | location: Dubai, United Arab Emirates; Riyadh, Saudi Arabia
@@ -1749,15 +1731,15 @@ Title matched a sales style role but the location rule rejected it. Read these f
 - **datadog**: Commercial Customer Success Manager (Key Accounts) - Denver or San Francisco | Denver, Colorado, USA | location: Denver, Colorado, USA
   https://careers.datadoghq.com/detail/7232590/?gh_jid=7232590
 - **datadog**: Customer Success Associate | Tokyo, Japan | location: Tokyo, Japan
-  https://careers.datadoghq.com/detail/5486716/?gh_jid=5486716
-- **datadog**: Customer Success Associate | Tokyo, Japan | location: Tokyo, Japan
   https://careers.datadoghq.com/detail/6009779/?gh_jid=6009779
-- **datadog**: Customer Success Associate - France | Dublin, Ireland | location: Dublin, Ireland
-  https://careers.datadoghq.com/detail/8457140/?gh_jid=8457140
-- **datadog**: Customer Success Manager | Seoul, South Korea | location: Seoul, South Korea
-  https://careers.datadoghq.com/detail/8206923/?gh_jid=8206923
+- **datadog**: Customer Success Associate | Tokyo, Japan | location: Tokyo, Japan
+  https://careers.datadoghq.com/detail/5486716/?gh_jid=5486716
+- **datadog**: Customer Success Associate - Boston | Boston, Massachusetts, USA | location: Boston, Massachusetts, USA
+  https://careers.datadoghq.com/detail/7172466/?gh_jid=7172466
 - **datadog**: Customer Success Manager | Seoul, South Korea | location: Seoul, South Korea
   https://careers.datadoghq.com/detail/8206747/?gh_jid=8206747
+- **datadog**: Customer Success Manager | Seoul, South Korea | location: Seoul, South Korea
+  https://careers.datadoghq.com/detail/8206923/?gh_jid=8206923
 - **datadog**: Customer Success Manager (Key Accounts) - DACH | Amsterdam, The Netherlands; Dublin, Ireland | location: Amsterdam, The Netherlands; Dublin, Ireland
   https://careers.datadoghq.com/detail/8243071/?gh_jid=8243071
 - **datadog**: Director, Enterprise Sales | Texas, USA, Remote | location: Texas, USA, Remote
@@ -1784,74 +1766,74 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://careers.datadoghq.com/detail/7599334/?gh_jid=7599334
 - **datadog**: Enterprise Account Executive - UKI | London, United Kingdom | location: London, United Kingdom
   https://careers.datadoghq.com/detail/6836442/?gh_jid=6836442
-- **datadog**: Enterprise Customer Success Manager | Chicago, Illinois, USA; Denver, Colorado, USA | location: Chicago, Illinois, USA; Denver, Colorado, USA
-  https://careers.datadoghq.com/detail/8147903/?gh_jid=8147903
-- **datadog**: Enterprise Customer Success Manager | Tokyo, Japan | location: Tokyo, Japan
-  https://careers.datadoghq.com/detail/7436312/?gh_jid=7436312
 - **datadog**: Enterprise Customer Success Manager | Tokyo, Japan | location: Tokyo, Japan
   https://careers.datadoghq.com/detail/7435209/?gh_jid=7435209
+- **datadog**: Enterprise Customer Success Manager | Tokyo, Japan | location: Tokyo, Japan
+  https://careers.datadoghq.com/detail/7436312/?gh_jid=7436312
+- **datadog**: Enterprise Customer Success Manager | Chicago, Illinois, USA; Denver, Colorado, USA | location: Chicago, Illinois, USA; Denver, Colorado, USA
+  https://careers.datadoghq.com/detail/8147903/?gh_jid=8147903
 - **datadog**: Enterprise Customer Success Manager - Boston/New York | Boston, Massachusetts, USA; New York, New York, USA | location: Boston, Massachusetts, USA; New York, New York, USA
   https://careers.datadoghq.com/detail/8282212/?gh_jid=8282212
 - **datadog**: Enterprise Customer Success Manager - Dublin | Dublin, Ireland | location: Dublin, Ireland
   https://careers.datadoghq.com/detail/8147740/?gh_jid=8147740
-- **datadog**: Enterprise Sales Executive | Boston, Massachusetts, USA | location: Boston, Massachusetts, USA
-  https://careers.datadoghq.com/detail/7410254/?gh_jid=7410254
-- **datadog**: Enterprise Sales Executive | North Carolina, USA, Remote; Tennessee, USA, Remote | location: North Carolina, USA, Remote; Tennessee, USA, Remote
-  https://careers.datadoghq.com/detail/7465857/?gh_jid=7465857
-- **datadog**: Enterprise Sales Executive | Florida, USA, Remote | location: Florida, USA, Remote
-  https://careers.datadoghq.com/detail/7466155/?gh_jid=7466155
+- **datadog**: Enterprise Sales Executive | Texas, USA, Remote | location: Texas, USA, Remote
+  https://careers.datadoghq.com/detail/6925405/?gh_jid=6925405
 - **datadog**: Enterprise Sales Executive | Michigan, USA, Remote; Ohio, USA, Remote; Pennsylvania, USA, Remote | location: Michigan, USA, Remote; Ohio, USA, Remote; Pennsylvania, USA,
   https://careers.datadoghq.com/detail/7463138/?gh_jid=7463138
 - **datadog**: Enterprise Sales Executive | New York, New York, USA | location: New York, New York, USA
   https://careers.datadoghq.com/detail/7405831/?gh_jid=7405831
-- **datadog**: Enterprise Sales Executive | Texas, USA, Remote | location: Texas, USA, Remote
-  https://careers.datadoghq.com/detail/6925405/?gh_jid=6925405
-- **datadog**: Enterprise Sales Executive | Mexico City, Mexico | location: Mexico City, Mexico
-  https://careers.datadoghq.com/detail/7939175/?gh_jid=7939175
-- **datadog**: Enterprise Sales Executive | Seoul, South Korea | location: Seoul, South Korea
-  https://careers.datadoghq.com/detail/7703288/?gh_jid=7703288
 - **datadog**: Enterprise Sales Executive | Washington, District of Columbia, USA | location: Washington, District of Columbia, USA
   https://careers.datadoghq.com/detail/7426707/?gh_jid=7426707
+- **datadog**: Enterprise Sales Executive | Seoul, South Korea | location: Seoul, South Korea
+  https://careers.datadoghq.com/detail/7703288/?gh_jid=7703288
 - **datadog**: Enterprise Sales Executive | Georgia, USA, Remote | location: Georgia, USA, Remote
   https://careers.datadoghq.com/detail/7405822/?gh_jid=7405822
-- **datadog**: Enterprise Sales Executive (FED) | Washington, District of Columbia, USA | location: Washington, District of Columbia, USA
-  https://careers.datadoghq.com/detail/7426680/?gh_jid=7426680
+- **datadog**: Enterprise Sales Executive | North Carolina, USA, Remote; Tennessee, USA, Remote | location: North Carolina, USA, Remote; Tennessee, USA, Remote
+  https://careers.datadoghq.com/detail/7465857/?gh_jid=7465857
+- **datadog**: Enterprise Sales Executive | Florida, USA, Remote | location: Florida, USA, Remote
+  https://careers.datadoghq.com/detail/7466155/?gh_jid=7466155
+- **datadog**: Enterprise Sales Executive | Mexico City, Mexico | location: Mexico City, Mexico
+  https://careers.datadoghq.com/detail/7939175/?gh_jid=7939175
+- **datadog**: Enterprise Sales Executive | Boston, Massachusetts, USA | location: Boston, Massachusetts, USA
+  https://careers.datadoghq.com/detail/7410254/?gh_jid=7410254
 - **datadog**: Enterprise Sales Executive (FED) | Maryland, USA, Remote; Virginia, USA, Remote | location: Maryland, USA, Remote; Virginia, USA, Remote
   https://careers.datadoghq.com/detail/7421284/?gh_jid=7421284
-- **datadog**: Enterprise Sales Executive (SLED) | Atlanta, Georgia, USA; Boston, Massachusetts, USA | location: Atlanta, Georgia, USA; Boston, Massachusetts, USA
-  https://careers.datadoghq.com/detail/7412010/?gh_jid=7412010
-- **datadog**: Enterprise Sales Executive (SLED) | Illinois, USA, Remote; Michigan, USA, Remote; Texas, USA, Remote | location: Illinois, USA, Remote; Michigan, USA, Remote; Texas, USA, Re
-  https://careers.datadoghq.com/detail/7453039/?gh_jid=7453039
+- **datadog**: Enterprise Sales Executive (FED) | Washington, District of Columbia, USA | location: Washington, District of Columbia, USA
+  https://careers.datadoghq.com/detail/7426680/?gh_jid=7426680
 - **datadog**: Enterprise Sales Executive (SLED) | Washington, USA, Remote | location: Washington, USA, Remote
   https://careers.datadoghq.com/detail/6379544/?gh_jid=6379544
+- **datadog**: Enterprise Sales Executive (SLED) | Illinois, USA, Remote; Michigan, USA, Remote; Texas, USA, Remote | location: Illinois, USA, Remote; Michigan, USA, Remote; Texas, USA, Re
+  https://careers.datadoghq.com/detail/7453039/?gh_jid=7453039
 - **datadog**: Enterprise Sales Executive (SLED) | San Francisco, California, USA | location: San Francisco, California, USA
   https://careers.datadoghq.com/detail/7426752/?gh_jid=7426752
+- **datadog**: Enterprise Sales Executive (SLED) | Atlanta, Georgia, USA; Boston, Massachusetts, USA | location: Atlanta, Georgia, USA; Boston, Massachusetts, USA
+  https://careers.datadoghq.com/detail/7412010/?gh_jid=7412010
 - **datadog**: Enterprise Sales Executive (Sweden)  | Stockholm, Sweden | location: Stockholm, Sweden
   https://careers.datadoghq.com/detail/5925905/?gh_jid=5925905
 - **datadog**: Enterprise Sales Executive - Denmark | Copenhagen, Denmark | location: Copenhagen, Denmark
   https://careers.datadoghq.com/detail/6677658/?gh_jid=6677658
-- **datadog**: Enterprise Security Sales Specialist | District of Columbia, USA, Remote; North Carolina, USA, Remote | location: District of Columbia, USA, Remote; North Carolina, USA, Remo
-  https://careers.datadoghq.com/detail/7132132/?gh_jid=7132132
+- **datadog**: Enterprise Security Sales Specialist | California, USA, Remote | location: California, USA, Remote
+  https://careers.datadoghq.com/detail/8256245/?gh_jid=8256245
 - **datadog**: Enterprise Security Sales Specialist | Chicago, Illinois, USA | location: Chicago, Illinois, USA
   https://careers.datadoghq.com/detail/8237332/?gh_jid=8237332
 - **datadog**: Enterprise Security Sales Specialist | San Francisco, California, USA | location: San Francisco, California, USA
   https://careers.datadoghq.com/detail/8243668/?gh_jid=8243668
-- **datadog**: Enterprise Security Sales Specialist | California, USA, Remote | location: California, USA, Remote
-  https://careers.datadoghq.com/detail/8256245/?gh_jid=8256245
 - **datadog**: Enterprise Security Sales Specialist | New York, New York, USA | location: New York, New York, USA
   https://careers.datadoghq.com/detail/7129425/?gh_jid=7129425
-- **datadog**: Head of Enterprise Sales, Japan | Tokyo, Japan | location: Tokyo, Japan
-  https://careers.datadoghq.com/detail/7730200/?gh_jid=7730200
+- **datadog**: Enterprise Security Sales Specialist | District of Columbia, USA, Remote; North Carolina, USA, Remote | location: District of Columbia, USA, Remote; North Carolina, USA, Remo
+  https://careers.datadoghq.com/detail/7132132/?gh_jid=7132132
 - **datadog**: Head of Enterprise Sales, Japan | Tokyo, Japan | location: Tokyo, Japan
   https://careers.datadoghq.com/detail/7729887/?gh_jid=7729887
+- **datadog**: Head of Enterprise Sales, Japan | Tokyo, Japan | location: Tokyo, Japan
+  https://careers.datadoghq.com/detail/7730200/?gh_jid=7730200
+- **datadog**: Major Account Manager | Florida, USA, Remote; North Carolina, USA, Remote | location: Florida, USA, Remote; North Carolina, USA, Remote
+  https://careers.datadoghq.com/detail/7492312/?gh_jid=7492312
+- **datadog**: Major Account Manager | Michigan, USA, Remote; Ohio, USA, Remote; Texas, USA, Remote | location: Michigan, USA, Remote; Ohio, USA, Remote; Texas, USA, Remote
+  https://careers.datadoghq.com/detail/8125958/?gh_jid=8125958
 - **datadog**: Major Account Manager | Boston, Massachusetts, USA; New York, New York, USA | location: Boston, Massachusetts, USA; New York, New York, USA
   https://careers.datadoghq.com/detail/7409198/?gh_jid=7409198
 - **datadog**: Major Account Manager | California, USA, Remote; Colorado, USA, Remote; Washington, USA, Remote | location: California, USA, Remote; Colorado, USA, Remote; Washington, 
   https://careers.datadoghq.com/detail/7630041/?gh_jid=7630041
-- **datadog**: Major Account Manager | Michigan, USA, Remote; Ohio, USA, Remote; Texas, USA, Remote | location: Michigan, USA, Remote; Ohio, USA, Remote; Texas, USA, Remote
-  https://careers.datadoghq.com/detail/8125958/?gh_jid=8125958
-- **datadog**: Major Account Manager | Florida, USA, Remote; North Carolina, USA, Remote | location: Florida, USA, Remote; North Carolina, USA, Remote
-  https://careers.datadoghq.com/detail/7492312/?gh_jid=7492312
 - **datadog**: Major Account Manager (UK) | United Kingdom, Remote | location: United Kingdom, Remote
   https://careers.datadoghq.com/detail/7244867/?gh_jid=7244867
 - **datadog**: Manager, Commercial Customer Success (Key Accounts) | Boston, Massachusetts, USA | location: Boston, Massachusetts, USA
@@ -1873,13 +1855,11 @@ Title matched a sales style role but the location rule rejected it. Read these f
 - **datadog**: Principal Partner Manager - Channels (GSI) | Sydney, Australia | location: Sydney, Australia
   https://careers.datadoghq.com/detail/8404440/?gh_jid=8404440
 - **datadog**: Regional Director - Enterprise Sales | Tokyo, Japan | location: Tokyo, Japan
-  https://careers.datadoghq.com/detail/8210323/?gh_jid=8210323
-- **datadog**: Regional Director - Enterprise Sales | Tokyo, Japan | location: Tokyo, Japan
   https://careers.datadoghq.com/detail/8210153/?gh_jid=8210153
+- **datadog**: Regional Director - Enterprise Sales | Tokyo, Japan | location: Tokyo, Japan
+  https://careers.datadoghq.com/detail/8210323/?gh_jid=8210323
 - **datadog**: Regional Director, Enterprise Sales | Seoul, South Korea | location: Seoul, South Korea
   https://careers.datadoghq.com/detail/8432127/?gh_jid=8432127
-- **datadog**: Regional Vice President, Enterprise Sales (France) | Paris, France | location: Paris, France
-  https://careers.datadoghq.com/detail/8429091/?gh_jid=8429091
 - **datadog**: Regional Vice President, Enterprise Sales (UKI) | London, United Kingdom | location: London, United Kingdom
   https://careers.datadoghq.com/detail/8429081/?gh_jid=8429081
 - **datadog**: Senior Commercial Account Executive (DACH) | Amsterdam, The Netherlands; Dublin, Ireland | location: Amsterdam, The Netherlands; Dublin, Ireland
@@ -1902,54 +1882,54 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://careers.datadoghq.com/detail/8166231/?gh_jid=8166231
 - **datadog**: Senior Strategic Sourcing Analyst | New York, New York, USA | location: New York, New York, USA
   https://careers.datadoghq.com/detail/8314268/?gh_jid=8314268
-- **datadog**: Strategic Account Executive | Mumbai, India | location: Mumbai, India
-  https://careers.datadoghq.com/detail/8247540/?gh_jid=8247540
-- **datadog**: Strategic Account Executive | Sao Paulo, Brazil | location: Sao Paulo, Brazil
-  https://careers.datadoghq.com/detail/7055008/?gh_jid=7055008
-- **datadog**: Strategic Account Executive | District of Columbia, USA, Remote; Maryland, USA, Remote; Virginia, USA, Remote | location: District of Columbia, USA, Remote; Maryland, USA, Remote; Vi
-  https://careers.datadoghq.com/detail/7057036/?gh_jid=7057036
-- **datadog**: Strategic Account Executive | Texas, USA, Remote | location: Texas, USA, Remote
-  https://careers.datadoghq.com/detail/7134079/?gh_jid=7134079
-- **datadog**: Strategic Account Executive | Michigan, USA, Remote; Ohio, USA, Remote; Pennsylvania, USA, Remote | location: Michigan, USA, Remote; Ohio, USA, Remote; Pennsylvania, USA,
-  https://careers.datadoghq.com/detail/6522736/?gh_jid=6522736
-- **datadog**: Strategic Account Executive | Florida, USA, Remote | location: Florida, USA, Remote
-  https://careers.datadoghq.com/detail/8157360/?gh_jid=8157360
-- **datadog**: Strategic Account Executive | Tokyo, Japan | location: Tokyo, Japan
-  https://careers.datadoghq.com/detail/8413335/?gh_jid=8413335
-- **datadog**: Strategic Account Executive | Boston, Massachusetts, USA | location: Boston, Massachusetts, USA
-  https://careers.datadoghq.com/detail/7117086/?gh_jid=7117086
-- **datadog**: Strategic Account Executive | Bangalore, India | location: Bangalore, India
-  https://careers.datadoghq.com/detail/8184643/?gh_jid=8184643
-- **datadog**: Strategic Account Executive | Tokyo, Japan | location: Tokyo, Japan
-  https://careers.datadoghq.com/detail/8421876/?gh_jid=8421876
-- **datadog**: Strategic Account Executive | Minnesota, USA, Remote | location: Minnesota, USA, Remote
-  https://careers.datadoghq.com/detail/6522747/?gh_jid=6522747
-- **datadog**: Strategic Account Executive | Denver, Colorado, USA | location: Denver, Colorado, USA
-  https://careers.datadoghq.com/detail/6873775/?gh_jid=6873775
-- **datadog**: Strategic Account Executive | Osaka, Japan | location: Osaka, Japan
-  https://careers.datadoghq.com/detail/8419878/?gh_jid=8419878
-- **datadog**: Strategic Account Executive | Washington, USA, Remote | location: Washington, USA, Remote
-  https://careers.datadoghq.com/detail/7131495/?gh_jid=7131495
-- **datadog**: Strategic Account Executive | Singapore, Singapore | location: Singapore, Singapore
-  https://careers.datadoghq.com/detail/7439145/?gh_jid=7439145
-- **datadog**: Strategic Account Executive | Singapore, Singapore | location: Singapore, Singapore
-  https://careers.datadoghq.com/detail/8440132/?gh_jid=8440132
-- **datadog**: Strategic Account Executive | Mexico City, Mexico | location: Mexico City, Mexico
-  https://careers.datadoghq.com/detail/7131396/?gh_jid=7131396
-- **datadog**: Strategic Account Executive | New York, New York, USA | location: New York, New York, USA
-  https://careers.datadoghq.com/detail/7131386/?gh_jid=7131386
-- **datadog**: Strategic Account Executive | North Carolina, USA, Remote; South Carolina, USA, Remote | location: North Carolina, USA, Remote; South Carolina, USA, Remote
-  https://careers.datadoghq.com/detail/7131363/?gh_jid=7131363
-- **datadog**: Strategic Account Executive | San Francisco, California, USA | location: San Francisco, California, USA
-  https://careers.datadoghq.com/detail/7131445/?gh_jid=7131445
 - **datadog**: Strategic Account Executive | California, USA, Remote | location: California, USA, Remote
   https://careers.datadoghq.com/detail/7155024/?gh_jid=7155024
-- **datadog**: Strategic Account Executive | Seoul, South Korea | location: Seoul, South Korea
-  https://careers.datadoghq.com/detail/7142205/?gh_jid=7142205
+- **datadog**: Strategic Account Executive | Mumbai, India | location: Mumbai, India
+  https://careers.datadoghq.com/detail/8247540/?gh_jid=8247540
 - **datadog**: Strategic Account Executive | Jakarta, Indonesia | location: Jakarta, Indonesia
   https://careers.datadoghq.com/detail/7131726/?gh_jid=7131726
+- **datadog**: Strategic Account Executive | Tokyo, Japan | location: Tokyo, Japan
+  https://careers.datadoghq.com/detail/8413335/?gh_jid=8413335
+- **datadog**: Strategic Account Executive | San Francisco, California, USA | location: San Francisco, California, USA
+  https://careers.datadoghq.com/detail/7131445/?gh_jid=7131445
+- **datadog**: Strategic Account Executive | Tokyo, Japan | location: Tokyo, Japan
+  https://careers.datadoghq.com/detail/8421876/?gh_jid=8421876
+- **datadog**: Strategic Account Executive | North Carolina, USA, Remote; South Carolina, USA, Remote | location: North Carolina, USA, Remote; South Carolina, USA, Remote
+  https://careers.datadoghq.com/detail/7131363/?gh_jid=7131363
+- **datadog**: Strategic Account Executive | New York, New York, USA | location: New York, New York, USA
+  https://careers.datadoghq.com/detail/7131386/?gh_jid=7131386
+- **datadog**: Strategic Account Executive | Bangalore, India | location: Bangalore, India
+  https://careers.datadoghq.com/detail/8184643/?gh_jid=8184643
+- **datadog**: Strategic Account Executive | Texas, USA, Remote | location: Texas, USA, Remote
+  https://careers.datadoghq.com/detail/7134079/?gh_jid=7134079
+- **datadog**: Strategic Account Executive | Minnesota, USA, Remote | location: Minnesota, USA, Remote
+  https://careers.datadoghq.com/detail/6522747/?gh_jid=6522747
+- **datadog**: Strategic Account Executive | Mexico City, Mexico | location: Mexico City, Mexico
+  https://careers.datadoghq.com/detail/7131396/?gh_jid=7131396
+- **datadog**: Strategic Account Executive | Michigan, USA, Remote; Ohio, USA, Remote; Pennsylvania, USA, Remote | location: Michigan, USA, Remote; Ohio, USA, Remote; Pennsylvania, USA,
+  https://careers.datadoghq.com/detail/6522736/?gh_jid=6522736
+- **datadog**: Strategic Account Executive | Osaka, Japan | location: Osaka, Japan
+  https://careers.datadoghq.com/detail/8419878/?gh_jid=8419878
 - **datadog**: Strategic Account Executive | Georgia, USA, Remote; Tennessee, USA, Remote | location: Georgia, USA, Remote; Tennessee, USA, Remote
   https://careers.datadoghq.com/detail/6522720/?gh_jid=6522720
+- **datadog**: Strategic Account Executive | Florida, USA, Remote | location: Florida, USA, Remote
+  https://careers.datadoghq.com/detail/8157360/?gh_jid=8157360
+- **datadog**: Strategic Account Executive | Boston, Massachusetts, USA | location: Boston, Massachusetts, USA
+  https://careers.datadoghq.com/detail/7117086/?gh_jid=7117086
+- **datadog**: Strategic Account Executive | Singapore, Singapore | location: Singapore, Singapore
+  https://careers.datadoghq.com/detail/8440132/?gh_jid=8440132
+- **datadog**: Strategic Account Executive | District of Columbia, USA, Remote; Maryland, USA, Remote; Virginia, USA, Remote | location: District of Columbia, USA, Remote; Maryland, USA, Remote; Vi
+  https://careers.datadoghq.com/detail/7057036/?gh_jid=7057036
+- **datadog**: Strategic Account Executive | Denver, Colorado, USA | location: Denver, Colorado, USA
+  https://careers.datadoghq.com/detail/6873775/?gh_jid=6873775
+- **datadog**: Strategic Account Executive | Washington, USA, Remote | location: Washington, USA, Remote
+  https://careers.datadoghq.com/detail/7131495/?gh_jid=7131495
+- **datadog**: Strategic Account Executive | Seoul, South Korea | location: Seoul, South Korea
+  https://careers.datadoghq.com/detail/7142205/?gh_jid=7142205
+- **datadog**: Strategic Account Executive | Sao Paulo, Brazil | location: Sao Paulo, Brazil
+  https://careers.datadoghq.com/detail/7055008/?gh_jid=7055008
+- **datadog**: Strategic Account Executive | Singapore, Singapore | location: Singapore, Singapore
+  https://careers.datadoghq.com/detail/7439145/?gh_jid=7439145
 - **datadog**: Strategic Account Executive (FED) | District of Columbia, USA, Remote; Maryland, USA, Remote; Virginia, USA, Remote | location: District of Columbia, USA, Remote; Maryland, USA, Remote; Vi
   https://careers.datadoghq.com/detail/8021535/?gh_jid=8021535
 - **datadog**: Strategic Account Executive (Higher Education) | Melbourne, Australia; Sydney, Australia | location: Melbourne, Australia; Sydney, Australia
@@ -1962,12 +1942,12 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://careers.datadoghq.com/detail/8247518/?gh_jid=8247518
 - **datadog**: Strategic Account Executive (Philippines Market) | Singapore, Singapore | location: Singapore, Singapore
   https://careers.datadoghq.com/detail/8255788/?gh_jid=8255788
+- **datadog**: Strategic Account Executive (SLED) | California, USA, Remote | location: California, USA, Remote
+  https://careers.datadoghq.com/detail/6430945/?gh_jid=6430945
 - **datadog**: Strategic Account Executive (SLED) | Boston, Massachusetts, USA; New York, New York, USA | location: Boston, Massachusetts, USA; New York, New York, USA
   https://careers.datadoghq.com/detail/7314667/?gh_jid=7314667
 - **datadog**: Strategic Account Executive (SLED) | Illinois, USA, Remote; Texas, USA, Remote; Utah, USA, Remote | location: Illinois, USA, Remote; Texas, USA, Remote; Utah, USA, Remote
   https://careers.datadoghq.com/detail/7453034/?gh_jid=7453034
-- **datadog**: Strategic Account Executive (SLED) | California, USA, Remote | location: California, USA, Remote
-  https://careers.datadoghq.com/detail/6430945/?gh_jid=6430945
 - **datadog**: Strategic Account Executive (Saudi Arabia) | Riyadh, Saudi Arabia | location: Riyadh, Saudi Arabia
   https://careers.datadoghq.com/detail/7338800/?gh_jid=7338800
 - **datadog**: Strategic Account Executive (UKI) | London, United Kingdom | location: London, United Kingdom
@@ -1990,16 +1970,16 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://jobs.elastic.co/jobs?gh_jid=8360384&gh_jid=8360384
 - **elastic**: Account Executive Public Sector | Belgium | location: Belgium
   https://jobs.elastic.co/jobs?gh_jid=7768040&gh_jid=7768040
-- **elastic**: Emerging Enterprise Account Executive, West | California, United States | location: California, United States
-  https://jobs.elastic.co/jobs?gh_jid=8191731&gh_jid=8191731
-- **elastic**: Emerging Enterprise Account Executive, West | Colorado, United States | location: Colorado, United States
-  https://jobs.elastic.co/jobs?gh_jid=8180497&gh_jid=8180497
 - **elastic**: Emerging Enterprise Account Executive, West | Washington, United States | location: Washington, United States
   https://jobs.elastic.co/jobs?gh_jid=8140318&gh_jid=8140318
-- **elastic**: Enterprise Account Executive | Italy | location: Italy
-  https://jobs.elastic.co/jobs?gh_jid=8377647&gh_jid=8377647
+- **elastic**: Emerging Enterprise Account Executive, West | Colorado, United States | location: Colorado, United States
+  https://jobs.elastic.co/jobs?gh_jid=8180497&gh_jid=8180497
+- **elastic**: Emerging Enterprise Account Executive, West | California, United States | location: California, United States
+  https://jobs.elastic.co/jobs?gh_jid=8191731&gh_jid=8191731
 - **elastic**: Enterprise Account Executive | South Korea | location: South Korea
   https://jobs.elastic.co/jobs?gh_jid=8186104&gh_jid=8186104
+- **elastic**: Enterprise Account Executive | Italy | location: Italy
+  https://jobs.elastic.co/jobs?gh_jid=8377647&gh_jid=8377647
 - **elastic**: Enterprise Account Executive (BFSI) | Mumbai, India | location: Mumbai, India
   https://jobs.elastic.co/jobs?gh_jid=7821378&gh_jid=7821378
 - **elastic**: Enterprise Account Executive (Calgary Alberta Canada) | Canada | location: Canada
@@ -2022,10 +2002,10 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://jobs.elastic.co/jobs?gh_jid=8303147&gh_jid=8303147
 - **elastic**: Enterprise Account Executive - TOLA | United States | location: United States
   https://jobs.elastic.co/jobs?gh_jid=8211249&gh_jid=8211249
-- **elastic**: Enterprise Account Executive - West | California, United States | location: California, United States
-  https://jobs.elastic.co/jobs?gh_jid=7712221&gh_jid=7712221
 - **elastic**: Enterprise Account Executive - West | Colorado, United States | location: Colorado, United States
   https://jobs.elastic.co/jobs?gh_jid=7712224&gh_jid=7712224
+- **elastic**: Enterprise Account Executive - West | California, United States | location: California, United States
+  https://jobs.elastic.co/jobs?gh_jid=7712221&gh_jid=7712221
 - **elastic**: Enterprise Account Executive- | Sweden | location: Sweden
   https://jobs.elastic.co/jobs?gh_jid=8473392&gh_jid=8473392
 - **elastic**: Federal Account Executive (HHS/HQ) | Washington, DC, United States | location: Washington, DC, United States
@@ -2040,18 +2020,22 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://jobs.elastic.co/jobs?gh_jid=8301469&gh_jid=8301469
 - **elastic**: Inside Account Executive (Hunter AE) | San Francisco, CA | location: San Francisco, CA
   https://jobs.elastic.co/jobs?gh_jid=8260385&gh_jid=8260385
-- **elastic**: Inside Account Executive (Hunter AE) - Central | Illinois, United States | location: Illinois, United States
-  https://jobs.elastic.co/jobs?gh_jid=7776121&gh_jid=7776121
+- **elastic**: Inside Account Executive (Hunter AE) | Colorado, United States | location: Colorado, United States
+  https://jobs.elastic.co/jobs?gh_jid=8260393&gh_jid=8260393
 - **elastic**: Inside Account Executive (Hunter AE) - Central | Texas, United States | location: Texas, United States
   https://jobs.elastic.co/jobs?gh_jid=8393700&gh_jid=8393700
-- **elastic**: Inside Account Executive (Hunter AE) - NYC Metro | New York City, NY | location: New York City, NY
-  https://jobs.elastic.co/jobs?gh_jid=8266960&gh_jid=8266960
-- **elastic**: Inside Account Executive (Hunter AE) - NYC Metro | New York City, NY | location: New York City, NY
+- **elastic**: Inside Account Executive (Hunter AE) - Central | Illinois, United States | location: Illinois, United States
+  https://jobs.elastic.co/jobs?gh_jid=7776121&gh_jid=7776121
+- **elastic**: Inside Account Executive (Hunter AE) - East | North Carolina, United States | location: North Carolina, United States
   https://jobs.elastic.co/jobs?gh_jid=8249839&gh_jid=8249839
 - **elastic**: Inside Account Executive (Hunter AE) - West | California, United States | location: California, United States
   https://jobs.elastic.co/jobs?gh_jid=8397002&gh_jid=8397002
 - **elastic**: Inside Account Executive (Hunter AE) - West | Washington, United States | location: Washington, United States
   https://jobs.elastic.co/jobs?gh_jid=8260391&gh_jid=8260391
+- **elastic**: Inside Account Executive (Hunter) | New York City, NY | location: New York City, NY
+  https://jobs.elastic.co/jobs?gh_jid=8011781&gh_jid=8011781
+- **elastic**: Inside Account Executive (Hunter) | United States | location: United States
+  https://jobs.elastic.co/jobs?gh_jid=8337827&gh_jid=8337827
 - **elastic**: Partner Manager | Tokyo, Japan | location: Tokyo, Japan
   https://jobs.elastic.co/jobs?gh_jid=8433057&gh_jid=8433057
 - **elastic**: Public Sector Account Executive (Education) | London, United Kingdom | location: London, United Kingdom
@@ -2062,8 +2046,6 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://jobs.elastic.co/jobs?gh_jid=8026175&gh_jid=8026175
 - **elastic**: RVP Enterprise | The Netherlands | location: The Netherlands
   https://jobs.elastic.co/jobs?gh_jid=8371794&gh_jid=8371794
-- **elastic**: Regional Vice President - Financial Services, Strategic Accounts  | New York City, NY | location: New York City, NY
-  https://jobs.elastic.co/jobs?gh_jid=8201974&gh_jid=8201974
 - **elastic**: Security Enterprise Account Executive | Poland | location: Poland
   https://jobs.elastic.co/jobs?gh_jid=8303377&gh_jid=8303377
 - **elastic**: Security Specialist Account Executive | Singapore | location: Singapore
@@ -2106,8 +2088,6 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://jobs.ashbyhq.com/ElevenLabs/0ceda3d9-d02f-4daa-b9e6-c8d1ca1404bc
 - **elevenlabs**: Strategic Account Executive - Netherlands | Netherlands (remote) | location: Netherlands (remote)
   https://jobs.ashbyhq.com/ElevenLabs/d2d1efed-213f-45f4-8e18-ba48eaf22020
-- **elevenlabs**: Strategic Account Executive - Poland - Financial Services | Poland; Poland | location: Poland; Poland
-  https://jobs.ashbyhq.com/ElevenLabs/daf083cd-feda-4f28-ae49-7922b1a26ed7
 - **elevenlabs**: Strategic Account Executive - Poland - Telco & Utilities | Poland | location: Poland
   https://jobs.ashbyhq.com/ElevenLabs/2de358a6-ebea-4205-be57-33d1191154e3
 - **elevenlabs**: Strategic Account Executive - UK/I - Utilities | United Kingdom (remote) | location: United Kingdom (remote)
@@ -2154,12 +2134,16 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://boards.greenhouse.io/figma/jobs/5620034004?gh_jid=5620034004
 - **figma**: Product Partner Manager, Emerging & Enterprise | San Francisco, CA • New York, NY • United States | location: San Francisco, CA • New York, NY • United States
   https://boards.greenhouse.io/figma/jobs/6276865004?gh_jid=6276865004
+- **figma**: Senior Account Executive - Figma Weave (Singapore) | Singapore | location: Singapore
+  https://boards.greenhouse.io/figma/jobs/6288962004?gh_jid=6288962004
 - **figma**: Senior Account Executive - Figma Weave (Tokyo, Japan) | Tokyo, Japan | location: Tokyo, Japan
   https://boards.greenhouse.io/figma/jobs/6288969004?gh_jid=6288969004
 - **figma**: Senior Account Executive - Figma Weave (United States) | San Francisco, CA • New York, NY • United States | location: San Francisco, CA • New York, NY • United States
   https://boards.greenhouse.io/figma/jobs/6239959004?gh_jid=6239959004
 - **figma**: Senior Account Executive, Expansion - Figma Weave (New York, United States) | New York, NY • United States | location: New York, NY • United States
   https://boards.greenhouse.io/figma/jobs/6288746004?gh_jid=6288746004
+- **figma**: Senior Customer Success Manager (Seoul, South Korea) | Seoul, South Korea | location: Seoul, South Korea
+  https://boards.greenhouse.io/figma/jobs/6288953004?gh_jid=6288953004
 - **fivetran**: Account Executive, Commercial (Austin) | USA - Austin (dbt) | location: USA - Austin (dbt)
   https://www.fivetran.com/careers/job?gh_jid=8215273003
 - **fivetran**: Account Executive, Commercial (Denver) | Denver, Colorado, United States, AMER | location: Denver, Colorado, United States, AMER
@@ -2172,28 +2156,28 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://www.fivetran.com/careers/job?gh_jid=8213939003
 - **fivetran**: Business Development Rep, Enterprise, German Speaking | London, England, United Kingdom | location: London, England, United Kingdom
   https://www.fivetran.com/careers/job?gh_jid=8216842003
-- **fivetran**: Enterprise Account Executive | Remote,  Minnesota, United States, AMER | location: Remote,  Minnesota, United States, AMER
-  https://www.fivetran.com/careers/job?gh_jid=7818401003
 - **fivetran**: Enterprise Account Executive | Ontario, Canada | location: Ontario, Canada
   https://www.fivetran.com/careers/job?gh_jid=7998054003
+- **fivetran**: Enterprise Account Executive | Remote,  Minnesota, United States, AMER | location: Remote,  Minnesota, United States, AMER
+  https://www.fivetran.com/careers/job?gh_jid=7818401003
 - **fivetran**: Enterprise Account Executive | Remote, Texas, United States, AMER | location: Remote, Texas, United States, AMER
   https://www.fivetran.com/careers/job?gh_jid=8039971003
 - **fivetran**: Enterprise Demand Generation Lead,  North America | USA - New York (dbt) | location: USA - New York (dbt)
   https://www.fivetran.com/careers/job?gh_jid=8202850003
-- **fivetran**: Enterprise Demand Generation Lead, North America | Denver, Colorado, United States, AMER | location: Denver, Colorado, United States, AMER
-  https://www.fivetran.com/careers/job?gh_jid=8198242003
+- **fivetran**: Enterprise Demand Generation Lead, North America | Oakland, California, United States | location: Oakland, California, United States
+  https://www.fivetran.com/careers/job?gh_jid=8198244003
 - **fivetran**: Enterprise Demand Generation Lead, North America | USA - Austin (dbt) | location: USA - Austin (dbt)
   https://www.fivetran.com/careers/job?gh_jid=8105142003
 - **fivetran**: Enterprise Demand Generation Lead, North America | USA - Philadelphia (dbt) | location: USA - Philadelphia (dbt)
   https://www.fivetran.com/careers/job?gh_jid=8202852003
-- **fivetran**: Enterprise Demand Generation Lead, North America | Oakland, California, United States | location: Oakland, California, United States
-  https://www.fivetran.com/careers/job?gh_jid=8198244003
+- **fivetran**: Enterprise Demand Generation Lead, North America | Denver, Colorado, United States, AMER | location: Denver, Colorado, United States, AMER
+  https://www.fivetran.com/careers/job?gh_jid=8198242003
+- **fivetran**: Partner Sales Manager | Remote, Colorado, United States, AMER | location: Remote, Colorado, United States, AMER
+  https://www.fivetran.com/careers/job?gh_jid=8231862003
 - **fivetran**: Partner Sales Manager | Remote, New York, United States, AMER | location: Remote, New York, United States, AMER
   https://www.fivetran.com/careers/job?gh_jid=8234472003
 - **fivetran**: Partner Sales Manager | Remote, California, United States, AMER | location: Remote, California, United States, AMER
   https://www.fivetran.com/careers/job?gh_jid=8196173003
-- **fivetran**: Partner Sales Manager | Remote, Colorado, United States, AMER | location: Remote, Colorado, United States, AMER
-  https://www.fivetran.com/careers/job?gh_jid=8231862003
 - **fivetran**: Strategic Account Manager (Austin) | USA - Austin (dbt) | location: USA - Austin (dbt)
   https://www.fivetran.com/careers/job?gh_jid=7503045003
 - **fivetran**: Strategic Account Manager (Denver) | Denver, Colorado, United States, AMER | location: Denver, Colorado, United States, AMER
@@ -2208,8 +2192,6 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://job-boards.greenhouse.io/gitlab/jobs/8897543002
 - **gitlab**: Commercial Account Executive, Named - East | Remote, United States | location: Remote, United States
   https://job-boards.greenhouse.io/gitlab/jobs/8962373002
-- **gitlab**: Commercial Account Executive, Named - West | Remote, United States | location: Remote, United States
-  https://job-boards.greenhouse.io/gitlab/jobs/8592555002
 - **gitlab**: Customer Success Architect | Remote, United States | location: Remote, United States
   https://job-boards.greenhouse.io/gitlab/jobs/8877426002
 - **gitlab**: Customer Success Architect, Australia | Remote, Australia | location: Remote, Australia
@@ -2230,8 +2212,10 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://job-boards.greenhouse.io/gitlab/jobs/8968064002
 - **gitlab**: Major Account Executive Netherlands | Remote, Netherlands | location: Remote, Netherlands
   https://job-boards.greenhouse.io/gitlab/jobs/8860275002
-- **gitlab**: Major Account Executive, Financial Services - Atlanta | Remote, United States | location: Remote, United States
+- **gitlab**: Major Account Executive, Financial Services - Southeast | Remote, United States | location: Remote, United States
   https://job-boards.greenhouse.io/gitlab/jobs/8983737002
+- **gitlab**: Major Account Executive, Financial Services - US East  | Remote, United States | location: Remote, United States
+  https://job-boards.greenhouse.io/gitlab/jobs/8897529002
 - **gitlab**: Major Account Executive, France | Remote, France | location: Remote, France
   https://job-boards.greenhouse.io/gitlab/jobs/8860287002
 - **gitlab**: Major Account Executive, UK Public Sector | Remote, United Kingdom | location: Remote, United Kingdom
@@ -2282,8 +2266,8 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://job-boards.greenhouse.io/gitlab/jobs/8976511002
 - **gitlab**: Strategic Account Executive, Financial Services - Brazil | Remote, Brazil | location: Remote, Brazil
   https://job-boards.greenhouse.io/gitlab/jobs/8877428002
-- **gitlab**: Strategic Account Executive, Financial Services - US East  | Remote, United States | location: Remote, United States
-  https://job-boards.greenhouse.io/gitlab/jobs/8897529002
+- **gitlab**: Strategic Account Executive, Financial Services - US Central  | Remote, United States | location: Remote, United States
+  https://job-boards.greenhouse.io/gitlab/jobs/8897559002
 - **gitlab**: Strategic Account Executive, Mexico | Remote, Mexico | location: Remote, Mexico
   https://job-boards.greenhouse.io/gitlab/jobs/8950780002
 - **gitlab**: Strategic Account Executive, Northeast | Remote, United States | location: Remote, United States
@@ -2312,6 +2296,8 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://job-boards.greenhouse.io/grafanalabs/jobs/6264150004
 - **grafanalabs**: Senior Commercial Account Executive, Acquisition | CA | Remote  | United States (Remote) | location: United States (Remote)
   https://job-boards.greenhouse.io/grafanalabs/jobs/6265775004
+- **grafanalabs**: Senior Commercial Account Executive, Acquisition | CA | Remote  | United States (Remote) | location: United States (Remote)
+  https://job-boards.greenhouse.io/grafanalabs/jobs/6265747004
 - **grafanalabs**: Senior Commercial Account Executive, Acquisition | North East | Remote | United States (Remote) | location: United States (Remote)
   https://job-boards.greenhouse.io/grafanalabs/jobs/6187434004
 - **grafanalabs**: Senior Commercial Account Executive, Growth | CA | Remote | United States (Remote) | location: United States (Remote)
@@ -2320,6 +2306,10 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://job-boards.greenhouse.io/grafanalabs/jobs/6147435004
 - **grafanalabs**: Senior Enterprise Account Executive, Growth | Central | Remote | United States (Remote) | location: United States (Remote)
   https://job-boards.greenhouse.io/grafanalabs/jobs/6143324004
+- **grafanalabs**: Strategic Account Executive, Growth | Bay Area | Remote | | United States (Remote) | location: United States (Remote)
+  https://job-boards.greenhouse.io/grafanalabs/jobs/6265755004
+- **grafanalabs**: Strategic Account Executive, Growth | Central | Remote | United States (Remote) | location: United States (Remote)
+  https://job-boards.greenhouse.io/grafanalabs/jobs/6265846004
 - **grafanalabs**: Strategic Channel Manager | Remote | West Coast US | United States (Remote) | location: United States (Remote)
   https://job-boards.greenhouse.io/grafanalabs/jobs/6231148004
 - **grafanalabs**: Strategic Channel Manager, Southeast | Remote | US | United States (Remote) | location: United States (Remote)
@@ -2350,8 +2340,12 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://jobs.ashbyhq.com/harvey/6d88ace0-9b20-4bb5-9f46-c825f367572e
 - **harvey**: Customer Success Manager, Enterprise | Paris (remote) | location: Paris (remote)
   https://jobs.ashbyhq.com/harvey/2a6e84f5-0fd3-4e69-8539-d00c35603a64
+- **harvey**: Customer Success Manager, Enterprise Public Sector | New York | location: New York
+  https://jobs.ashbyhq.com/harvey/161de0e8-7def-4650-8205-7c8566489453
 - **harvey**: Customer Success Manager, Enterprise, EMEA | London (remote) | location: London (remote)
   https://jobs.ashbyhq.com/harvey/e22b1e1c-2d67-469b-b112-729132215d62
+- **harvey**: Customer Success Manager, Enterprise, Law Firms | Milan (remote) | location: Milan (remote)
+  https://jobs.ashbyhq.com/harvey/20aa22e7-8508-4a4f-8809-965a48bc826b
 - **harvey**: Customer Success Manager, Enterprise, Law Firms, EMEA | London (remote) | location: London (remote)
   https://jobs.ashbyhq.com/harvey/29d8945b-dbc8-48d1-b7fe-5a9f0b7517ed
 - **harvey**: Customer Success Manager, LATAM | Mexico (remote) | location: Mexico (remote)
@@ -2374,8 +2368,6 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://jobs.ashbyhq.com/harvey/5a22d5da-6be0-4f97-87d2-bb6a52aba554
 - **harvey**: Majors Customer Success Manager | New York | location: New York
   https://jobs.ashbyhq.com/harvey/a8a0c22a-fb05-4eb0-85c2-8ea334058324
-- **harvey**: Majors Customer Success Manager (Asset Management) | New York (remote) | location: New York (remote)
-  https://jobs.ashbyhq.com/harvey/993e43fa-a9a1-45be-9d74-3a96c7c303ef
 - **harvey**: Partner Manager | New York | location: New York
   https://jobs.ashbyhq.com/harvey/f361b7ea-82c6-4061-ad24-1419b4ca3c7b
 - **harvey**: Partner Manager | San Francisco | location: San Francisco
@@ -2442,24 +2434,30 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://job-boards.greenhouse.io/intercom/jobs/8473134
 - **intercom**: Account Executive, Commercial (Swedish) | Dublin, Ireland | location: Dublin, Ireland
   https://job-boards.greenhouse.io/intercom/jobs/8412055
+- **intercom**: Account Executive, Enterprise | Chicago, Illinois; San Francisco, California; USA, Remote | location: Chicago, Illinois; San Francisco, California; USA, Remote
+  https://job-boards.greenhouse.io/intercom/jobs/8356698
 - **intercom**: Account Executive, Enterprise | London, England | location: London, England
   https://job-boards.greenhouse.io/intercom/jobs/8368213
 - **intercom**: Account Executive, Enterprise | Sydney, Australia | location: Sydney, Australia
   https://job-boards.greenhouse.io/intercom/jobs/8356700
-- **intercom**: Account Executive, Enterprise | Chicago, Illinois; San Francisco, California; USA, Remote | location: Chicago, Illinois; San Francisco, California; USA, Remote
-  https://job-boards.greenhouse.io/intercom/jobs/8356698
 - **intercom**: Customer Success Manager, Scale | Dublin, Ireland | location: Dublin, Ireland
   https://job-boards.greenhouse.io/intercom/jobs/8289272
 - **intercom**: Customer Success Manager, Scale | Chicago, Illinois | location: Chicago, Illinois
   https://job-boards.greenhouse.io/intercom/jobs/7370567
-- **intercom**: Manager, Account Executives  | Chicago, Illinois | location: Chicago, Illinois
-  https://job-boards.greenhouse.io/intercom/jobs/8381974
+- **intercom**: Customer Success Manager, Scale | London, England | location: London, England
+  https://job-boards.greenhouse.io/intercom/jobs/8487191
 - **intercom**: Manager, Account Executives  | San Francisco, California | location: San Francisco, California
   https://job-boards.greenhouse.io/intercom/jobs/8357053
+- **intercom**: Manager, Account Executives  | Chicago, Illinois | location: Chicago, Illinois
+  https://job-boards.greenhouse.io/intercom/jobs/8381974
 - **intercom**: Manager, Account Executives (MM) | London, England | location: London, England
   https://job-boards.greenhouse.io/intercom/jobs/8205671
-- **intercom**: Principal Customer Success Manager | Chicago, Illinois; New York, New York; San Francisco, California | location: Chicago, Illinois; New York, New York; San Francisco, Califo
+- **intercom**: Principal Customer Success Manager | Chicago, Illinois | location: Chicago, Illinois
+  https://job-boards.greenhouse.io/intercom/jobs/8486483
+- **intercom**: Principal Customer Success Manager | San Francisco, California | location: San Francisco, California
   https://job-boards.greenhouse.io/intercom/jobs/8324859
+- **intercom**: Principal Customer Success Manager | New York, New York; USA, Remote | location: New York, New York; USA, Remote
+  https://job-boards.greenhouse.io/intercom/jobs/8486492
 - **intercom**: Senior Customer Success Manager | Dublin, Ireland | location: Dublin, Ireland
   https://job-boards.greenhouse.io/intercom/jobs/7600671
 - **intercom**: Senior Customer Success Manager | London, England | location: London, England
@@ -2470,8 +2468,6 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://job-boards.greenhouse.io/intercom/jobs/8159946
 - **jfrog**: Account Executive | Taipei, Taiwan | location: Taipei, Taiwan
   https://join.jfrog.com/job/?job=7480202&gh_jid=7480202
-- **jfrog**: Associate Account Manager, Revenue Retention | Sunnyvale | location: Sunnyvale
-  https://join.jfrog.com/job/?job=8140207&gh_jid=8140207
 - **jfrog**: Associate Account Manager, Revenue Retention | Atlanta | location: Atlanta
   https://join.jfrog.com/job/?job=8215981&gh_jid=8215981
 - **jfrog**: New Business Enterprise Account Executive | Paris | location: Paris
@@ -2494,18 +2490,20 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://jobs.lever.co/jobandtalent/8379e237-e62c-4b6a-9a90-a757dec11ccc
 - **jobandtalent**: US - Regional Sales Director (Texas) | Dallas, TX, US | location: Dallas, TX, US
   https://jobs.lever.co/jobandtalent/34b08802-6621-41a4-bb39-c3d494a5d435
-- **kaseya**: Account Manager | Dublin, Ireland | location: Dublin, Ireland
-  https://www.kaseya.com/careers/jobs/id/6288391004/?gh_jid=6288391004
-- **kaseya**: Account Manager | Toronto, Ontario | location: Toronto, Ontario
-  https://www.kaseya.com/careers/jobs/id/6240044004/?gh_jid=6240044004
 - **kaseya**: Account Manager | Norwalk, CT | location: Norwalk, CT
   https://www.kaseya.com/careers/jobs/id/6261177004/?gh_jid=6261177004
-- **kaseya**: Account Manager | Miami, FL | location: Miami, FL
-  https://www.kaseya.com/careers/jobs/id/6232137004/?gh_jid=6232137004
-- **kaseya**: Account Manager | Vancouver, British Columbia | location: Vancouver, British Columbia
-  https://www.kaseya.com/careers/jobs/id/6231559004/?gh_jid=6231559004
 - **kaseya**: Account Manager | Medellin, Colombia | location: Medellin, Colombia
   https://www.kaseya.com/careers/jobs/id/6261188004/?gh_jid=6261188004
+- **kaseya**: Account Manager | Bangalore, India | location: Bangalore, India
+  https://www.kaseya.com/careers/jobs/id/6281646004/?gh_jid=6281646004
+- **kaseya**: Account Manager | Toronto, Ontario | location: Toronto, Ontario
+  https://www.kaseya.com/careers/jobs/id/6240044004/?gh_jid=6240044004
+- **kaseya**: Account Manager | Vancouver, British Columbia | location: Vancouver, British Columbia
+  https://www.kaseya.com/careers/jobs/id/6231559004/?gh_jid=6231559004
+- **kaseya**: Account Manager | Miami, FL | location: Miami, FL
+  https://www.kaseya.com/careers/jobs/id/6232137004/?gh_jid=6232137004
+- **kaseya**: Account Manager | Dublin, Ireland | location: Dublin, Ireland
+  https://www.kaseya.com/careers/jobs/id/6288391004/?gh_jid=6288391004
 - **kaseya**: Account Manager  | Sydney, NSW | location: Sydney, NSW
   https://www.kaseya.com/careers/jobs/id/6109425004/?gh_jid=6109425004
 - **kaseya**: Account Manager French Market | Dublin, Ireland | location: Dublin, Ireland
@@ -2520,38 +2518,38 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://www.klaviyo.com/careers/jobs/8010402003?gh_jid=8010402003
 - **klaviyo**: Account Executive Commercial, Italian Speaker | Dublin, IE | location: Dublin, IE
   https://www.klaviyo.com/careers/jobs/8033173003?gh_jid=8033173003
-- **klaviyo**: Account Executive, Large Enterprise | Denver, CO | location: Denver, CO
-  https://www.klaviyo.com/careers/jobs/8013033003?gh_jid=8013033003
-- **klaviyo**: Account Executive, Large Enterprise | Boston, MA | location: Boston, MA
-  https://www.klaviyo.com/careers/jobs/8004340003?gh_jid=8004340003
-- **klaviyo**: Account Executive, Large Enterprise | San Francisco, CA | location: San Francisco, CA
-  https://www.klaviyo.com/careers/jobs/8013119003?gh_jid=8013119003
-- **klaviyo**: Account Executive, Large Enterprise | Chicago, IL | location: Chicago, IL
-  https://www.klaviyo.com/careers/jobs/8013125003?gh_jid=8013125003
-- **klaviyo**: Account Executive, Large Enterprise | New York, NY | location: New York, NY
-  https://www.klaviyo.com/careers/jobs/8013032003?gh_jid=8013032003
-- **klaviyo**: Account Executive, Large Enterprise | Miami, FL | location: Miami, FL
-  https://www.klaviyo.com/careers/jobs/8013143003?gh_jid=8013143003
-- **klaviyo**: Account Executive, Large Enterprise | Austin, TX | location: Austin, TX
-  https://www.klaviyo.com/careers/jobs/8013149003?gh_jid=8013149003
-- **klaviyo**: Account Executive, Large Enterprise | Salt Lake City, UT | location: Salt Lake City, UT
-  https://www.klaviyo.com/careers/jobs/8013132003?gh_jid=8013132003
-- **klaviyo**: Account Executive, Large Enterprise | Los Angeles, CA | location: Los Angeles, CA
-  https://www.klaviyo.com/careers/jobs/8013137003?gh_jid=8013137003
 - **klaviyo**: Account Executive, Large Enterprise | San Diego, CA | location: San Diego, CA
   https://www.klaviyo.com/careers/jobs/8013140003?gh_jid=8013140003
-- **klaviyo**: Account Executive, Mid-Enterprise | Boston, MA | location: Boston, MA
-  https://www.klaviyo.com/careers/jobs/7624146003?gh_jid=7624146003
+- **klaviyo**: Account Executive, Large Enterprise | Austin, TX | location: Austin, TX
+  https://www.klaviyo.com/careers/jobs/8013149003?gh_jid=8013149003
+- **klaviyo**: Account Executive, Large Enterprise | Miami, FL | location: Miami, FL
+  https://www.klaviyo.com/careers/jobs/8013143003?gh_jid=8013143003
+- **klaviyo**: Account Executive, Large Enterprise | Los Angeles, CA | location: Los Angeles, CA
+  https://www.klaviyo.com/careers/jobs/8013137003?gh_jid=8013137003
+- **klaviyo**: Account Executive, Large Enterprise | Salt Lake City, UT | location: Salt Lake City, UT
+  https://www.klaviyo.com/careers/jobs/8013132003?gh_jid=8013132003
+- **klaviyo**: Account Executive, Large Enterprise | Chicago, IL | location: Chicago, IL
+  https://www.klaviyo.com/careers/jobs/8013125003?gh_jid=8013125003
+- **klaviyo**: Account Executive, Large Enterprise | San Francisco, CA | location: San Francisco, CA
+  https://www.klaviyo.com/careers/jobs/8013119003?gh_jid=8013119003
+- **klaviyo**: Account Executive, Large Enterprise | Denver, CO | location: Denver, CO
+  https://www.klaviyo.com/careers/jobs/8013033003?gh_jid=8013033003
+- **klaviyo**: Account Executive, Large Enterprise | New York, NY | location: New York, NY
+  https://www.klaviyo.com/careers/jobs/8013032003?gh_jid=8013032003
+- **klaviyo**: Account Executive, Large Enterprise | Boston, MA | location: Boston, MA
+  https://www.klaviyo.com/careers/jobs/8004340003?gh_jid=8004340003
 - **klaviyo**: Account Executive, Mid-Enterprise | Denver, CO | location: Denver, CO
   https://www.klaviyo.com/careers/jobs/7624149003?gh_jid=7624149003
+- **klaviyo**: Account Executive, Mid-Enterprise | Boston, MA | location: Boston, MA
+  https://www.klaviyo.com/careers/jobs/7624146003?gh_jid=7624146003
 - **klaviyo**: Account Executive, Northern Europe - Mid Enterprise | London, UK | location: London, UK
   https://www.klaviyo.com/careers/jobs/8002960003?gh_jid=8002960003
 - **klaviyo**: Account Executive- Mid Enterprise  | Singapore | location: Singapore
   https://www.klaviyo.com/careers/jobs/7718462003?gh_jid=7718462003
-- **klaviyo**: Commercial Account Executive | Boston, MA | location: Boston, MA
-  https://www.klaviyo.com/careers/jobs/7577984003?gh_jid=7577984003
 - **klaviyo**: Commercial Account Executive | Denver, CO | location: Denver, CO
   https://www.klaviyo.com/careers/jobs/7577985003?gh_jid=7577985003
+- **klaviyo**: Commercial Account Executive | Boston, MA | location: Boston, MA
+  https://www.klaviyo.com/careers/jobs/7577984003?gh_jid=7577984003
 - **klaviyo**: Commercial Account Executive - ANZ | Sydney, AU | location: Sydney, AU
   https://www.klaviyo.com/careers/jobs/8208755003?gh_jid=8208755003
 - **klaviyo**: Commercial Account Executive, France | Dublin, IE | location: Dublin, IE
@@ -2562,10 +2560,10 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://www.klaviyo.com/careers/jobs/8215618003?gh_jid=8215618003
 - **klaviyo**: Customer Growth Account Executive, Commercial | Denver, CO | location: Denver, CO
   https://www.klaviyo.com/careers/jobs/7583995003?gh_jid=7583995003
-- **klaviyo**: Customer Growth Account Executive, Commercial | San Francisco, CA | location: San Francisco, CA
-  https://www.klaviyo.com/careers/jobs/8221807003?gh_jid=8221807003
 - **klaviyo**: Customer Growth Account Executive, Commercial | Boston, MA | location: Boston, MA
   https://www.klaviyo.com/careers/jobs/7583994003?gh_jid=7583994003
+- **klaviyo**: Customer Growth Account Executive, Commercial | San Francisco, CA | location: San Francisco, CA
+  https://www.klaviyo.com/careers/jobs/8221807003?gh_jid=8221807003
 - **klaviyo**: Customer Success Manager | Boston, MA | location: Boston, MA
   https://www.klaviyo.com/careers/jobs/8229963003?gh_jid=8229963003
 - **klaviyo**: Customer Success Manager - Mid/ Large Enterprise | London, UK | location: London, UK
@@ -2590,18 +2588,16 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://www.klaviyo.com/careers/jobs/8004318003?gh_jid=8004318003
 - **klaviyo**: Large Enterprise Sales Manager | Denver, CO | location: Denver, CO
   https://www.klaviyo.com/careers/jobs/8009591003?gh_jid=8009591003
-- **klaviyo**: Mid Enterprise Account Executive | Paris, FR | location: Paris, FR
-  https://www.klaviyo.com/careers/jobs/8215622003?gh_jid=8215622003
 - **klaviyo**: Mid Enterprise Account Executive | Sydney, AU | location: Sydney, AU
   https://www.klaviyo.com/careers/jobs/8034555003?gh_jid=8034555003
-- **klaviyo**: Partner Account Manager (Commercial), Spanish-Speaker | Dublin, IE | location: Dublin, IE
-  https://www.klaviyo.com/careers/jobs/7997912003?gh_jid=7997912003
+- **klaviyo**: Mid Enterprise Account Executive | Paris, FR | location: Paris, FR
+  https://www.klaviyo.com/careers/jobs/8215622003?gh_jid=8215622003
 - **klaviyo**: Partner Account Manager (Commercial), Spanish-Speaker | London, UK | location: London, UK
   https://www.klaviyo.com/careers/jobs/8034707003?gh_jid=8034707003
+- **klaviyo**: Partner Account Manager (Commercial), Spanish-Speaker | Dublin, IE | location: Dublin, IE
+  https://www.klaviyo.com/careers/jobs/7997912003?gh_jid=7997912003
 - **klaviyo**: Partner Account Manager, Commercial | Sydney, AU | location: Sydney, AU
   https://www.klaviyo.com/careers/jobs/8009594003?gh_jid=8009594003
-- **klaviyo**: Partner Account Manager, Mid Enterprise | Sydney, AU | location: Sydney, AU
-  https://www.klaviyo.com/careers/jobs/8009592003?gh_jid=8009592003
 - **klaviyo**: Partner Account Manager, Mid Enterprise - Japanese Speaker | Singapore | location: Singapore
   https://www.klaviyo.com/careers/jobs/8201719003?gh_jid=8201719003
 - **klaviyo**: Principal Tech Partner Manager II | Boston, MA; Denver, CO; San Francisco, CA | location: Boston, MA; Denver, CO; San Francisco, CA
@@ -2622,8 +2618,6 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://jobs.ashbyhq.com/kong/035b7e05-94b3-49ed-8223-48df55de7ba2
 - **kong**: Commerical Account Executive  | Texas, United States; Washington, United States; California, United States; Utah, United States (remote) | location: Texas, United States; Washington, United States; California,
   https://jobs.ashbyhq.com/kong/2e5ed0cb-a423-4d5b-852d-c9a4e221d44a
-- **kong**: Commerical Account Executive, Benelux | Netherlands; England, United Kingdom (remote) | location: Netherlands; England, United Kingdom (remote)
-  https://jobs.ashbyhq.com/kong/a94cfd27-726f-4372-8278-768408616fea
 - **kong**: Enterprise Account Executive | London, England, United Kingdom | location: London, England, United Kingdom
   https://jobs.ashbyhq.com/kong/fe7b8726-9402-4824-bd00-8a8dc268174b
 - **kong**: Enterprise Account Executive | Sydney, Australia (remote) | location: Sydney, Australia (remote)
@@ -2654,8 +2648,6 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://jobs.ashbyhq.com/kong/57c3a0bb-01db-4bd3-9ea1-eeec9d0b52b2
 - **kong**: Enterprise Account Executive - Los Angeles | California, United States (remote) | location: California, United States (remote)
   https://jobs.ashbyhq.com/kong/58d0cf49-fff9-4105-95fb-00e7c964f43b
-- **kong**: Enterprise Account Executive - Minnesota | Minnesota, United States (remote) | location: Minnesota, United States (remote)
-  https://jobs.ashbyhq.com/kong/08d2d2fa-cd27-4091-8a92-15d78afb950d
 - **kong**: Enterprise Account Executive - North Central | Illinois, United States (remote) | location: Illinois, United States (remote)
   https://jobs.ashbyhq.com/kong/9dd3d07d-14f1-46ac-81c7-5e175fbda502
 - **kong**: Enterprise Account Executive - Northeast | New York, United States; Pennsylvania, United States (remote) | location: New York, United States; Pennsylvania, United States (remote
@@ -2678,8 +2670,6 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://jobs.ashbyhq.com/kong/3446d746-9cfc-463f-aa26-d3a620278216
 - **kong**: Enterprise Growth Account Executive - East | Texas, United States (remote) | location: Texas, United States (remote)
   https://jobs.ashbyhq.com/kong/08f91565-c2a0-46d9-96a9-1f73f1db380a
-- **kong**: Enterprise Growth Account Executive - East | Texas, United States; Tennessee, United States; North Carolina, United States; New York, United States (remote) | location: Texas, United States; Tennessee, United States; North Caroli
-  https://jobs.ashbyhq.com/kong/e2b9662d-65df-4e2d-8597-2bba86b1adb2
 - **kong**: Enterprise Territory Account Executive, Southeast | North Carolina, United States; Georgia, United States (remote) | location: North Carolina, United States; Georgia, United States (remot
   https://jobs.ashbyhq.com/kong/6e4b5894-ab67-4fce-b0c2-33f9fc93237a
 - **kong**: Partner Sales Manager | Texas, United States; Florida, United States; Illinois, United States (remote) | location: Texas, United States; Florida, United States; Illinois, Unit
@@ -2750,7 +2740,7 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://jobs.ashbyhq.com/langchain/9ef63e88-b1ff-4e88-9bf8-20c01439b80a
 - **langchain**: Enterprise Account Executive (UK) | London | location: London
   https://jobs.ashbyhq.com/langchain/df3a645d-5c08-4ea2-8823-7e40a5cbf9a6
-- **langchain**: Regional Director, Enterprise Sales (East) | New York, NY; Boston, MA (remote) | location: New York, NY; Boston, MA (remote)
+- **langchain**: Regional Director, Enterprise Sales (East) | New York, NY; Cambridge, MA (remote) | location: New York, NY; Cambridge, MA (remote)
   https://jobs.ashbyhq.com/langchain/6c5eacaf-0f0c-43c5-bac8-78c98424b979
 - **langchain**: Regional Director, Enterprise Sales (North West) | Seattle, WA | location: Seattle, WA
   https://jobs.ashbyhq.com/langchain/bbab9c1a-9423-4a27-85cc-f50ada016491
@@ -2838,14 +2828,10 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://www.mongodb.com/careers/job/?gh_jid=7870623
 - **mongodb**: Associate Commercial Growth Account Executive - Spanish Speaking | Austin | location: Austin
   https://www.mongodb.com/careers/job/?gh_jid=6875094
-- **mongodb**: Commercial Account Manager | Austin; Boston | location: Austin; Boston
-  https://www.mongodb.com/careers/job/?gh_jid=8464509
+- **mongodb**: Commercial Account Manager | Dublin, Ireland | location: Dublin, Ireland
+  https://www.mongodb.com/careers/job/?gh_jid=8468298
 - **mongodb**: Commercial Account Manager | Gurugram | location: Gurugram
   https://www.mongodb.com/careers/job/?gh_jid=8468330
-- **mongodb**: Commercial Account Manager - French Speaking | Dublin, Ireland | location: Dublin, Ireland
-  https://www.mongodb.com/careers/job/?gh_jid=8446535
-- **mongodb**: Commercial Account Manager - German Speaking | Dublin, Ireland | location: Dublin, Ireland
-  https://www.mongodb.com/careers/job/?gh_jid=8446977
 - **mongodb**: Commercial Growth Account Executive | Austin | location: Austin
   https://www.mongodb.com/careers/job/?gh_jid=7615794
 - **mongodb**: Commercial Growth Account Executive - Acquisition | Tel Aviv | location: Tel Aviv
@@ -2854,10 +2840,10 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://www.mongodb.com/careers/job/?gh_jid=8334817
 - **mongodb**: Enterprise Account Executive | London | location: London
   https://www.mongodb.com/careers/job/?gh_jid=8260947
-- **mongodb**: Enterprise Account Executive | London | location: London
-  https://www.mongodb.com/careers/job/?gh_jid=8153715
 - **mongodb**: Enterprise Account Executive | Stockholm | location: Stockholm
   https://www.mongodb.com/careers/job/?gh_jid=8195324
+- **mongodb**: Enterprise Account Executive | London | location: London
+  https://www.mongodb.com/careers/job/?gh_jid=8153715
 - **mongodb**: Enterprise Account Executive | Paris | location: Paris
   https://www.mongodb.com/careers/job/?gh_jid=7256839
 - **mongodb**: Enterprise Account Executive	 | Los Angeles | location: Los Angeles
@@ -2876,14 +2862,14 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://www.mongodb.com/careers/job/?gh_jid=7028355
 - **mongodb**: Enterprise Account Executive, Growth | Poland | location: Poland
   https://www.mongodb.com/careers/job/?gh_jid=6987968
+- **mongodb**: Enterprise Account Executive, Growth | Shanghai | location: Shanghai
+  https://www.mongodb.com/careers/job/?gh_jid=8355339
+- **mongodb**: Enterprise Account Executive, Growth | Beijing; Shanghai; Shenzhen | location: Beijing; Shanghai; Shenzhen
+  https://www.mongodb.com/careers/job/?gh_jid=6740470
 - **mongodb**: Enterprise Account Executive, Growth | New York City | location: New York City
   https://www.mongodb.com/careers/job/?gh_jid=7362626
 - **mongodb**: Enterprise Account Executive, Growth | Israel | location: Israel
   https://www.mongodb.com/careers/job/?gh_jid=7996805
-- **mongodb**: Enterprise Account Executive, Growth | Minneapolis | location: Minneapolis
-  https://www.mongodb.com/careers/job/?gh_jid=7194933
-- **mongodb**: Enterprise Account Executive, Growth | Chicago | location: Chicago
-  https://www.mongodb.com/careers/job/?gh_jid=7191603
 - **mongodb**: Enterprise Account Executive, Growth | Boston | location: Boston
   https://www.mongodb.com/careers/job/?gh_jid=7027834
 - **mongodb**: Enterprise Account Executive, Growth | New York City | location: New York City
@@ -2894,10 +2880,10 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://www.mongodb.com/careers/job/?gh_jid=7027846
 - **mongodb**: Enterprise Account Executive, Growth | Dubai | location: Dubai
   https://www.mongodb.com/careers/job/?gh_jid=8051197
-- **mongodb**: Enterprise Account Executive, Growth | Beijing; Shanghai; Shenzhen | location: Beijing; Shanghai; Shenzhen
-  https://www.mongodb.com/careers/job/?gh_jid=6740470
-- **mongodb**: Enterprise Account Executive, Growth | Shanghai | location: Shanghai
-  https://www.mongodb.com/careers/job/?gh_jid=8355339
+- **mongodb**: Enterprise Account Executive, Growth | Minneapolis | location: Minneapolis
+  https://www.mongodb.com/careers/job/?gh_jid=7194933
+- **mongodb**: Enterprise Account Executive, Growth | Chicago | location: Chicago
+  https://www.mongodb.com/careers/job/?gh_jid=7191603
 - **mongodb**: Enterprise Account Executive, Growth	 | San Francisco | location: San Francisco
   https://www.mongodb.com/careers/job/?gh_jid=6755285
 - **mongodb**: Enterprise Account Executive, Growth (Central Ministries) | Gurugram | location: Gurugram
@@ -2912,12 +2898,12 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://www.mongodb.com/careers/job/?gh_jid=6829771
 - **mongodb**: Inside Account Executive | London | location: London
   https://www.mongodb.com/careers/job/?gh_jid=8393203
+- **mongodb**: Regional Director, Enterprise, Growth | London | location: London
+  https://www.mongodb.com/careers/job/?gh_jid=8279464
 - **mongodb**: Regional Director, Enterprise, Growth | Bengaluru | location: Bengaluru
   https://www.mongodb.com/careers/job/?gh_jid=8400062
 - **mongodb**: Regional Director, Enterprise, Growth | Seoul | location: Seoul
   https://www.mongodb.com/careers/job/?gh_jid=8461060
-- **mongodb**: Regional Director, Enterprise, Growth | London | location: London
-  https://www.mongodb.com/careers/job/?gh_jid=8279464
 - **mongodb**: Relationship Account Manager | Sydney | location: Sydney
   https://www.mongodb.com/careers/job/?gh_jid=8411720
 - **mongodb**: Senior / Enterprise Account Executive, Acquisition | Sydney | location: Sydney
@@ -2926,32 +2912,32 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://www.mongodb.com/careers/job/?gh_jid=7944089
 - **mongodb**: Senior Enterprise Account Executive | Paris | location: Paris
   https://www.mongodb.com/careers/job/?gh_jid=8379386
-- **mongodb**: Senior Enterprise Account Executive, Acquisition | Tokyo | location: Tokyo
-  https://www.mongodb.com/careers/job/?gh_jid=8262052
 - **mongodb**: Senior Enterprise Account Executive, Acquisition | Melbourne | location: Melbourne
   https://www.mongodb.com/careers/job/?gh_jid=8476133
-- **mongodb**: Senior Enterprise Account Executive, Acquisition (PubSec) | Sydney | location: Sydney
-  https://www.mongodb.com/careers/job/?gh_jid=8472198
+- **mongodb**: Senior Enterprise Account Executive, Acquisition | Tokyo | location: Tokyo
+  https://www.mongodb.com/careers/job/?gh_jid=8262052
 - **mongodb**: Senior Enterprise Account Executive, Acquisition (PubSec) | Brisbane | location: Brisbane
   https://www.mongodb.com/careers/job/?gh_jid=8472199
 - **mongodb**: Senior Enterprise Account Executive, Acquisition (PubSec) | Australian Capital Territory | location: Australian Capital Territory
   https://www.mongodb.com/careers/job/?gh_jid=8439758
-- **mongodb**: Senior Enterprise Account Executive, Growth | Melbourne | location: Melbourne
-  https://www.mongodb.com/careers/job/?gh_jid=8229703
+- **mongodb**: Senior Enterprise Account Executive, Acquisition (PubSec) | Sydney | location: Sydney
+  https://www.mongodb.com/careers/job/?gh_jid=8472198
 - **mongodb**: Senior Enterprise Account Executive, Growth | Stockholm | location: Stockholm
   https://www.mongodb.com/careers/job/?gh_jid=6582052
-- **mongodb**: Senior Enterprise Account Executive, Growth | Denver | location: Denver
-  https://www.mongodb.com/careers/job/?gh_jid=7687359
-- **mongodb**: Senior Enterprise Account Executive, Growth | Mumbai | location: Mumbai
-  https://www.mongodb.com/careers/job/?gh_jid=8081026
-- **mongodb**: Senior Enterprise Account Executive, Growth | New York City | location: New York City
-  https://www.mongodb.com/careers/job/?gh_jid=8097302
-- **mongodb**: Senior Enterprise Account Executive, Growth | San Francisco | location: San Francisco
-  https://www.mongodb.com/careers/job/?gh_jid=8147923
-- **mongodb**: Senior Enterprise Account Executive, Growth | San Francisco | location: San Francisco
-  https://www.mongodb.com/careers/job/?gh_jid=8147949
 - **mongodb**: Senior Enterprise Account Executive, Growth | San Francisco | location: San Francisco
   https://www.mongodb.com/careers/job/?gh_jid=8175160
+- **mongodb**: Senior Enterprise Account Executive, Growth | Mumbai | location: Mumbai
+  https://www.mongodb.com/careers/job/?gh_jid=8081026
+- **mongodb**: Senior Enterprise Account Executive, Growth | San Francisco | location: San Francisco
+  https://www.mongodb.com/careers/job/?gh_jid=8147923
+- **mongodb**: Senior Enterprise Account Executive, Growth | Denver | location: Denver
+  https://www.mongodb.com/careers/job/?gh_jid=7687359
+- **mongodb**: Senior Enterprise Account Executive, Growth | Melbourne | location: Melbourne
+  https://www.mongodb.com/careers/job/?gh_jid=8229703
+- **mongodb**: Senior Enterprise Account Executive, Growth | San Francisco | location: San Francisco
+  https://www.mongodb.com/careers/job/?gh_jid=8147949
+- **mongodb**: Senior Enterprise Account Executive, Growth | New York City | location: New York City
+  https://www.mongodb.com/careers/job/?gh_jid=8097302
 - **mongodb**: Senior Enterprise Account Executive, Public Sector | Mexico City | location: Mexico City
   https://www.mongodb.com/careers/job/?gh_jid=8180129
 - **mongodb**: Senior Relationship Account Manager | Gurugram | location: Gurugram
@@ -2984,7 +2970,7 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://jobs.ashbyhq.com/n8n/50fecf7a-4a54-423d-817f-201948a28b27
 - **n8n**: Partner Manager LATAM | Massachusetts, United States (remote) | location: Massachusetts, United States (remote)
   https://jobs.ashbyhq.com/n8n/f84d0c23-9706-4338-8d8a-8ea803e2eb92
-- **n8n**: Sales Leader, Large Enterprise (US East/Central) | New York, United States; Pennsylvania, United States; Florida, United States; Massachusetts, United States; Virginia, United States; Illinois, United States; Georgia, United States; Colorado, United States; New Jersey, United States; North Carolina, United States; Texas, United States (remote) | location: New York, United States; Pennsylvania, United States; Florid
+- **n8n**: Sales Leader, Large Enterprise (US Central) | Illinois, United States; Colorado, United States; Texas, United States (remote) | location: Illinois, United States; Colorado, United States; Texas, Uni
   https://jobs.ashbyhq.com/n8n/bb2f3e76-e521-47df-a953-89247f1b8a36
 - **n8n**: Strategic Account Executive US East | New York, United States; Pennsylvania, United States; Florida, United States; Massachusetts, United States; Virginia, United States; Georgia, United States; New Jersey, United States; North Carolina, United States (remote) | location: New York, United States; Pennsylvania, United States; Florid
   https://jobs.ashbyhq.com/n8n/a2866907-f32a-4100-a183-d8d0f43e16aa
@@ -2996,12 +2982,12 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://jobs.ashbyhq.com/n8n/2d8d6a73-ac68-4b19-9fbe-1ae8e82cbd34
 - **neo4j**:  Senior Enterprise Account Executive, Financial Services | Remote: New York City | location: Remote: New York City
   https://boards.greenhouse.io/neo4j/jobs/4726451006?gh_jid=4726451006
-- **neo4j**: Corporate Account Executive | Austin, Texas; Dallas, Texas | location: Austin, Texas; Dallas, Texas
-  https://boards.greenhouse.io/neo4j/jobs/4735780006?gh_jid=4735780006
 - **neo4j**: Corporate Account Executive | Remote: New York City | location: Remote: New York City
   https://boards.greenhouse.io/neo4j/jobs/4734714006?gh_jid=4734714006
 - **neo4j**: Corporate Account Executive | Chicago, Illinois | location: Chicago, Illinois
   https://boards.greenhouse.io/neo4j/jobs/4735782006?gh_jid=4735782006
+- **neo4j**: Corporate Account Executive | Austin, Texas; Dallas, Texas | location: Austin, Texas; Dallas, Texas
+  https://boards.greenhouse.io/neo4j/jobs/4735780006?gh_jid=4735780006
 - **neo4j**: Enterprise Account Executive, ANZ  | Melbourne, Australia | location: Melbourne, Australia
   https://boards.greenhouse.io/neo4j/jobs/4692406006?gh_jid=4692406006
 - **neo4j**: Senior Account Executive – Federal Civilian | Washington, D.C. | location: Washington, D.C.
@@ -3010,16 +2996,16 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://boards.greenhouse.io/neo4j/jobs/4735312006?gh_jid=4735312006
 - **neo4j**: Senior Account Executive, Digital Natives - India (Bangalore) | Bangalore, India | location: Bangalore, India
   https://boards.greenhouse.io/neo4j/jobs/4718294006?gh_jid=4718294006
-- **neo4j**: Sr. Enterprise Account Executive | Bogota, Colombia | location: Bogota, Colombia
-  https://boards.greenhouse.io/neo4j/jobs/4736173006?gh_jid=4736173006
 - **neo4j**: Sr. Enterprise Account Executive | Remote: West Coast US | location: Remote: West Coast US
   https://boards.greenhouse.io/neo4j/jobs/4729463006?gh_jid=4729463006
-- **neo4j**: Sr. Enterprise Account Executive | Remote: Northeast US | location: Remote: Northeast US
-  https://boards.greenhouse.io/neo4j/jobs/4726071006?gh_jid=4726071006
-- **neo4j**: Sr. Enterprise Account Executive | São Paulo, Brazil | location: São Paulo, Brazil
-  https://boards.greenhouse.io/neo4j/jobs/4736157006?gh_jid=4736157006
 - **neo4j**: Sr. Enterprise Account Executive | Chicago, Illinois; Remote: Midwest US | location: Chicago, Illinois; Remote: Midwest US
   https://boards.greenhouse.io/neo4j/jobs/4731320006?gh_jid=4731320006
+- **neo4j**: Sr. Enterprise Account Executive | Remote: Northeast US | location: Remote: Northeast US
+  https://boards.greenhouse.io/neo4j/jobs/4726071006?gh_jid=4726071006
+- **neo4j**: Sr. Enterprise Account Executive | Bogota, Colombia | location: Bogota, Colombia
+  https://boards.greenhouse.io/neo4j/jobs/4736173006?gh_jid=4736173006
+- **neo4j**: Sr. Enterprise Account Executive | São Paulo, Brazil | location: São Paulo, Brazil
+  https://boards.greenhouse.io/neo4j/jobs/4736157006?gh_jid=4736157006
 - **neo4j**: Strategic Account Director, Federal Government | Canberra, Australia; Melbourne, Australia; Sydney, Australia | location: Canberra, Australia; Melbourne, Australia; Sydney, Australia
   https://boards.greenhouse.io/neo4j/jobs/4725673006?gh_jid=4725673006
 - **netskope**: Channel Sales Manager  | India | location: India
@@ -3032,28 +3018,28 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://www.netskope.com/company/careers/open-positions/?gh_jid=8346582
 - **netskope**: Director, Regional Sales | United Kingdom | location: United Kingdom
   https://www.netskope.com/company/careers/open-positions/?gh_jid=8111603
+- **netskope**: Director, Regional Sales - Healthcare West  | Santa Clara, California, United States | location: Santa Clara, California, United States
+  https://www.netskope.com/company/careers/open-positions/?gh_jid=8435130
+- **netskope**: Director, Regional Sales - Healthcare West  | Colorado, United States | location: Colorado, United States
+  https://www.netskope.com/company/careers/open-positions/?gh_jid=8429939
 - **netskope**: Director, Regional Sales - Healthcare West  | Washington, United States | location: Washington, United States
   https://www.netskope.com/company/careers/open-positions/?gh_jid=8435129
 - **netskope**: Director, Regional Sales - Healthcare West  | Arizona, United States | location: Arizona, United States
   https://www.netskope.com/company/careers/open-positions/?gh_jid=8435138
-- **netskope**: Director, Regional Sales - Healthcare West  | Colorado, United States | location: Colorado, United States
-  https://www.netskope.com/company/careers/open-positions/?gh_jid=8429939
-- **netskope**: Director, Regional Sales - Healthcare West  | Santa Clara, California, United States | location: Santa Clara, California, United States
-  https://www.netskope.com/company/careers/open-positions/?gh_jid=8435130
-- **netskope**: Regional Sales Manager | Ohio, United States | location: Ohio, United States
-  https://www.netskope.com/company/careers/open-positions/?gh_jid=8274318
-- **netskope**: Regional Sales Manager | Nevada, United States | location: Nevada, United States
-  https://www.netskope.com/company/careers/open-positions/?gh_jid=7484224
 - **netskope**: Regional Sales Manager | Belgium | location: Belgium
   https://www.netskope.com/company/careers/open-positions/?gh_jid=7677042
-- **netskope**: Regional Sales Manager | Texas, United States | location: Texas, United States
-  https://www.netskope.com/company/careers/open-positions/?gh_jid=8110418
-- **netskope**: Regional Sales Manager | Pennsylvania, United States | location: Pennsylvania, United States
-  https://www.netskope.com/company/careers/open-positions/?gh_jid=8121707
+- **netskope**: Regional Sales Manager | Ohio, United States | location: Ohio, United States
+  https://www.netskope.com/company/careers/open-positions/?gh_jid=8274318
 - **netskope**: Regional Sales Manager | Colombia | location: Colombia
   https://www.netskope.com/company/careers/open-positions/?gh_jid=8372702
+- **netskope**: Regional Sales Manager | Nevada, United States | location: Nevada, United States
+  https://www.netskope.com/company/careers/open-positions/?gh_jid=7484224
+- **netskope**: Regional Sales Manager | Pennsylvania, United States | location: Pennsylvania, United States
+  https://www.netskope.com/company/careers/open-positions/?gh_jid=8121707
 - **netskope**: Regional Sales Manager | Sweden | location: Sweden
   https://www.netskope.com/company/careers/open-positions/?gh_jid=8383251
+- **netskope**: Regional Sales Manager | Texas, United States | location: Texas, United States
+  https://www.netskope.com/company/careers/open-positions/?gh_jid=8110418
 - **netskope**: Regional Sales Manager - Healthcare | Virginia, United States | location: Virginia, United States
   https://www.netskope.com/company/careers/open-positions/?gh_jid=7457500
 - **netskope**: Regional Sales Manager - Healthcare  | Illinois, United States | location: Illinois, United States
@@ -3116,8 +3102,6 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://www.okta.com/company/careers/job-listing/?gh_jid=8022189
 - **okta**: Enterprise Account Executive | Tokyo | location: Tokyo
   https://www.okta.com/company/careers/job-listing/?gh_jid=8437968
-- **okta**: Enterprise Account Executive  | Singapore | location: Singapore
-  https://www.okta.com/company/careers/job-listing/?gh_jid=8288308
 - **okta**: Enterprise Account Executive, Auth0 | Tokyo, Japan | location: Tokyo, Japan
   https://www.okta.com/company/careers/job-listing/?gh_jid=8269057
 - **okta**: Enterprise Account Executive, Delhi | New Delhi, India | location: New Delhi, India
@@ -3140,6 +3124,8 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://www.okta.com/company/careers/job-listing/?gh_jid=8420184
 - **okta**: Public Sector Enterprise Account Executive, Auth0 | London, United Kingdom | location: London, United Kingdom
   https://www.okta.com/company/careers/job-listing/?gh_jid=8059294
+- **okta**: Regional Alliance Manager, Enterprise West | Bellevue, WA, United States; Colorado Remote; Oregon Remote; San Francisco, CA, United States | location: Bellevue, WA, United States; Colorado Remote; Oregon Remote;
+  https://www.okta.com/company/careers/job-listing/?gh_jid=8486450
 - **okta**: Regional Sales Manager, Enterprise  | San Francisco, California | location: San Francisco, California
   https://www.okta.com/company/careers/job-listing/?gh_jid=8178030
 - **okta**: Sr. Commercial Account Executive | Mexico | location: Mexico
@@ -3148,18 +3134,18 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://www.okta.com/company/careers/job-listing/?gh_jid=8289602
 - **okta**: Strategic Account Executive | San Francisco, California | location: San Francisco, California
   https://www.okta.com/company/careers/job-listing/?gh_jid=8289589
-- **okta**: Strategic Account Executive  | Chicago, Illinois, United States | location: Chicago, Illinois, United States
-  https://www.okta.com/company/careers/job-listing/?gh_jid=8289582
 - **okta**: Strategic Account Executive  | Sydney, Australia | location: Sydney, Australia
   https://www.okta.com/company/careers/job-listing/?gh_jid=8287817
+- **okta**: Strategic Account Executive  | Chicago, Illinois, United States | location: Chicago, Illinois, United States
+  https://www.okta.com/company/careers/job-listing/?gh_jid=8289582
 - **okta**: Strategic Account Executive  | Texas | location: Texas
   https://www.okta.com/company/careers/job-listing/?gh_jid=8054427
 - **okta**: Strategic Account Executive UK/I | London, United Kingdom | location: London, United Kingdom
   https://www.okta.com/company/careers/job-listing/?gh_jid=7988286
-- **okta**: Strategic Account Executive, Auth0 | California Remote; San Francisco, CA, United States; Texas Remote | location: California Remote; San Francisco, CA, United States; Texas R
-  https://www.okta.com/company/careers/job-listing/?gh_jid=8331195
 - **okta**: Strategic Account Executive, Auth0 | San Francisco, CA, United States | location: San Francisco, CA, United States
   https://www.okta.com/company/careers/job-listing/?gh_jid=7463779
+- **okta**: Strategic Account Executive, Auth0 | California Remote; San Francisco, CA, United States; Texas Remote | location: California Remote; San Francisco, CA, United States; Texas R
+  https://www.okta.com/company/careers/job-listing/?gh_jid=8331195
 - **okta**: Strategic Account Executive, Auth0 | Connecticut Remote; New Jersey Remote; New York, New York, United States; Pennsylvania Remote | location: Connecticut Remote; New Jersey Remote; New York, New York, U
   https://www.okta.com/company/careers/job-listing/?gh_jid=8289887
 - **okta**: Strategic Account Executive, Auth0 | Texas | location: Texas
@@ -3182,26 +3168,28 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://job-boards.greenhouse.io/onetrust/jobs/8477974
 - **onetrust**: Customer Success Manager | New York, New York | location: New York, New York
   https://job-boards.greenhouse.io/onetrust/jobs/8385806
-- **onetrust**: Enterprise Account Executive | Chicago, Illinois | location: Chicago, Illinois
-  https://job-boards.greenhouse.io/onetrust/jobs/8413864
-- **onetrust**: Enterprise Account Executive | Atlanta, Georgia | location: Atlanta, Georgia
-  https://job-boards.greenhouse.io/onetrust/jobs/4925212
 - **onetrust**: Enterprise Account Executive | Toronto, Ontario | location: Toronto, Ontario
   https://job-boards.greenhouse.io/onetrust/jobs/8433605
-- **onetrust**: Enterprise Account Executive | New York, New York | location: New York, New York
-  https://job-boards.greenhouse.io/onetrust/jobs/8413781
+- **onetrust**: Enterprise Account Executive | Atlanta, Georgia | location: Atlanta, Georgia
+  https://job-boards.greenhouse.io/onetrust/jobs/4925212
+- **onetrust**: Enterprise Account Executive | Chicago, Illinois | location: Chicago, Illinois
+  https://job-boards.greenhouse.io/onetrust/jobs/8413864
+- **onetrust**: Enterprise Account Executive | San Francisco, California | location: San Francisco, California
+  https://job-boards.greenhouse.io/onetrust/jobs/4925232
 - **onetrust**: Enterprise Account Executive | Denver, Colorado | location: Denver, Colorado
   https://job-boards.greenhouse.io/onetrust/jobs/8413882
 - **onetrust**: Enterprise Account Executive | Tokyo, Japan | location: Tokyo, Japan
   https://job-boards.greenhouse.io/onetrust/jobs/8288951
-- **onetrust**: Enterprise Account Executive | San Francisco, California | location: San Francisco, California
-  https://job-boards.greenhouse.io/onetrust/jobs/4925232
+- **onetrust**: Enterprise Account Executive | New York, New York | location: New York, New York
+  https://job-boards.greenhouse.io/onetrust/jobs/8413781
 - **onetrust**: Enterprise Account Executive - Mid-Atlantic | United States - Flex; Washington, D.C. | location: United States - Flex; Washington, D.C.
   https://job-boards.greenhouse.io/onetrust/jobs/8237192
 - **onetrust**: Enterprise Account Executive - TOLA | Dallas, Texas | location: Dallas, Texas
   https://job-boards.greenhouse.io/onetrust/jobs/7927220
 - **onetrust**: Hunter New Logo Enterprise - NAMER | United States - Flex | location: United States - Flex
   https://job-boards.greenhouse.io/onetrust/jobs/8434654
+- **onetrust**: Principal Service Sales Executive | London, United Kingdom | location: London, United Kingdom
+  https://job-boards.greenhouse.io/onetrust/jobs/8448360
 - **onetrust**: Senior Customer Success Manager | New York, New York | location: New York, New York
   https://job-boards.greenhouse.io/onetrust/jobs/7961309
 - **onetrust**: Strategic Account Executive | Seattle, Washington; United States - Flex | location: Seattle, Washington; United States - Flex
@@ -3360,22 +3348,24 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://jobs.ashbyhq.com/parloa/44b5f142-a540-43ca-8543-95cd52199195
 - **parloa**: Strategic Engagement Manager | New York (remote) | location: New York (remote)
   https://jobs.ashbyhq.com/parloa/428c7103-1add-45c5-a095-44ac41f86590
-- **payhawkio**: Account Executive | London | location: London
-  https://job-boards.eu.greenhouse.io/payhawkio/jobs/4258713101
 - **payhawkio**: Account Executive | Paris | location: Paris
   https://job-boards.eu.greenhouse.io/payhawkio/jobs/4563891101
+- **payhawkio**: Account Executive | London | location: London
+  https://job-boards.eu.greenhouse.io/payhawkio/jobs/4258713101
 - **payhawkio**: Account Executive | Amsterdam | location: Amsterdam
   https://job-boards.eu.greenhouse.io/payhawkio/jobs/4361911101
-- **payhawkio**: Founding Account Executive | Stockholm | location: Stockholm
-  https://job-boards.eu.greenhouse.io/payhawkio/jobs/4929714101
 - **payhawkio**: Founding Account Executive | Warsaw | location: Warsaw
   https://job-boards.eu.greenhouse.io/payhawkio/jobs/4929558101
+- **payhawkio**: Founding Account Executive | Stockholm | location: Stockholm
+  https://job-boards.eu.greenhouse.io/payhawkio/jobs/4929714101
 - **payhawkio**: Manager, Business Development | London | location: London
   https://job-boards.eu.greenhouse.io/payhawkio/jobs/4464888101
 - **payhawkio**: Sales Manager | New York | location: New York
   https://job-boards.eu.greenhouse.io/payhawkio/jobs/5035659101
 - **pennylane**: Account Executive - Financial Services | Paris | location: Paris
   https://jobs.ashbyhq.com/pennylane/986c1782-fce0-4cde-b28e-8c182181cf37
+- **pennylane**: Account Executive - Medium Accounting Firms - Colmar/Mulhouse | Colmar; Mulhouse | location: Colmar; Mulhouse
+  https://jobs.ashbyhq.com/pennylane/c59db2ed-9705-47e7-87ac-26f2356a34a3
 - **pennylane**: Account Executive - Medium Accounting Firms - Paris  | Paris offices | location: Paris offices
   https://jobs.ashbyhq.com/pennylane/1c3eee18-40ba-40b5-9321-80bc8ddb9993
 - **pennylane**: Account Executive - Small & Medium Businesses  | Paris | location: Paris
@@ -3396,16 +3386,12 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://jobs.ashbyhq.com/Perk/6b40acca-bcfb-4bd6-9b91-1678f332b876
 - **perk**: Account Executive - Belgian Market | Amsterdam (remote) | location: Amsterdam (remote)
   https://jobs.ashbyhq.com/Perk/8d5112fc-8906-4617-9671-de79d2218b31
-- **perk**: Account Executive - Danish Speaker | Amsterdam (remote) | location: Amsterdam (remote)
-  https://jobs.ashbyhq.com/Perk/c1b0b9da-73b4-4a82-983c-907e21d738ea
 - **perk**: Account Executive - Swedish speaking | Amsterdam (remote) | location: Amsterdam (remote)
   https://jobs.ashbyhq.com/Perk/c7c5e827-7eb3-433a-b03d-0b83b3d44695
 - **perk**: Account Executive - UKI | Birmingham | location: Birmingham
   https://jobs.ashbyhq.com/Perk/9a87103d-9da7-4937-b74a-063955aa68dd
 - **perk**: Account Executive - UKI | Edinburgh | location: Edinburgh
   https://jobs.ashbyhq.com/Perk/1ee10fe2-9beb-47ad-b4a5-83ea4d60d625
-- **perk**: Customer Success Manager, Perk Events - US | Chicago (remote) | location: Chicago (remote)
-  https://jobs.ashbyhq.com/Perk/83649f12-0717-49a1-a10a-e8812df4e9e1
 - **perk**: Enterprise Account Manager - UKI  | London | location: London
   https://jobs.ashbyhq.com/Perk/0f60843c-540b-4af7-ab2f-0dd42b030cd0
 - **perk**: Enterprise Account Manager Team Lead - UKI  - Birmigham  | Birmingham | location: Birmingham
@@ -3426,8 +3412,6 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://jobs.ashbyhq.com/Perplexity/e0e8188a-9c92-4795-82a5-7384f1b25bc7
 - **perplexity**: Commercial Account Manager | San Francisco; Austin; New York City (remote) | location: San Francisco; Austin; New York City (remote)
   https://jobs.ashbyhq.com/Perplexity/69a251e2-25be-48d1-b38a-f7282ca034aa
-- **perplexity**: Commercial Sales Manager | New York City; San Francisco; Austin (remote) | location: New York City; San Francisco; Austin (remote)
-  https://jobs.ashbyhq.com/Perplexity/4bab4560-68b4-44ec-8a5c-5a39216f2abb
 - **perplexity**: Customer Success Manager | San Francisco; Austin; New York City (remote) | location: San Francisco; Austin; New York City (remote)
   https://jobs.ashbyhq.com/Perplexity/fdc2ea75-c198-4a9e-9c0a-df835ed61ed0
 - **perplexity**: Enterprise Account Executive | San Francisco; Austin; New York City (remote) | location: San Francisco; Austin; New York City (remote)
@@ -3460,12 +3444,12 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://jobs.lever.co/pigment/d464e390-99e5-4ba3-8c0e-5af6731ac578
 - **pigment**: Customer Success Manager, EPM  - San Francisco | San Francisco | location: San Francisco
   https://jobs.lever.co/pigment/f5471302-f110-4940-a509-f18ece1bdd3d
+- **pigment**: Customer Success Manager, Scaled Team | London or Paris | location: London or Paris
+  https://jobs.lever.co/pigment/91e304ab-a5f3-444f-b36b-9ff4df62c170
 - **pigment**: Enterprise Account Executive - Benelux | Amsterdam | location: Amsterdam
   https://jobs.lever.co/pigment/e6d08b1a-bd04-436f-a3d2-b1f276191f74
 - **pigment**: Enterprise Account Executive - Central Region | US | location: US
   https://jobs.lever.co/pigment/354d7fb1-96a3-412b-9ac3-171fc63b96d5
-- **pigment**: Enterprise Account Executive - Israel | Paris | location: Paris
-  https://jobs.lever.co/pigment/72f612fb-238d-4932-ba20-2870f1612cc8
 - **pigment**: Enterprise Account Executive - Nordics | Stockholm | location: Stockholm
   https://jobs.lever.co/pigment/fc760af0-c6b3-4840-b719-872168de878c
 - **pigment**: Enterprise Account Executive - Paris | Paris | location: Paris
@@ -3514,8 +3498,6 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://job-boards.greenhouse.io/purestorage/jobs/8396689
 - **purestorage**: Account Executive, Enterprise | Singapore, Singapore | location: Singapore, Singapore
   https://job-boards.greenhouse.io/purestorage/jobs/8440311
-- **purestorage**: Account Executive, Enterprise (Orange County) | Orange County, California | location: Orange County, California
-  https://job-boards.greenhouse.io/purestorage/jobs/8059827
 - **purestorage**: Account Executive, Enterprise (Sweden & Norway) | Stockholm, Sweden | location: Stockholm, Sweden
   https://job-boards.greenhouse.io/purestorage/jobs/8385399
 - **purestorage**: Account Executive, Healthcare (Sweden) | Stockholm, Sweden | location: Stockholm, Sweden
@@ -3536,8 +3518,6 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://job-boards.greenhouse.io/purestorage/jobs/8448250
 - **purestorage**: Account Executive, SLED (NW Florida) | Tallahassee, Florida; Tampa, Florida | location: Tallahassee, Florida; Tampa, Florida
   https://job-boards.greenhouse.io/purestorage/jobs/8359931
-- **purestorage**: Account Executive, Taiwan | Taipei City, Taiwan | location: Taipei City, Taiwan
-  https://job-boards.greenhouse.io/purestorage/jobs/7418412
 - **purestorage**: Account Executive, Vietnam | Singapore, Singapore | location: Singapore, Singapore
   https://job-boards.greenhouse.io/purestorage/jobs/8354993
 - **purestorage**: Customer Success Manager - Commercial Segment | Lehi, Utah; Raleigh, North Carolina; Santa Clara, California | location: Lehi, Utah; Raleigh, North Carolina; Santa Clara, California
@@ -3552,6 +3532,8 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://job-boards.greenhouse.io/purestorage/jobs/7457367
 - **purestorage**: Enterprise Account Executive - Financial Services (金融営業部 地方銀行等担当/ハイタッチセールス) | Tokyo, Japan | location: Tokyo, Japan
   https://job-boards.greenhouse.io/purestorage/jobs/8410582
+- **purestorage**: Enterprise Account Executive - Softbank Group  (ソフトバンクグループ担当/ハイタッチセールス) | Tokyo, Japan | location: Tokyo, Japan
+  https://job-boards.greenhouse.io/purestorage/jobs/8462372
 - **purestorage**: Enterprise Data & AI Evangelist, Data Management | Santa Clara, California | location: Santa Clara, California
   https://job-boards.greenhouse.io/purestorage/jobs/8356594
 - **purestorage**: Global Account Manager, Strategic Accounts (Nordics) | Remote, Sweden | location: Remote, Sweden
@@ -3566,8 +3548,6 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://job-boards.greenhouse.io/purestorage/jobs/8331091
 - **purestorage**: Inside Partner Account Manager | Sydney, Australia | location: Sydney, Australia
   https://job-boards.greenhouse.io/purestorage/jobs/8280335
-- **purestorage**: Lifecycle Account Manager | Santa Clara, California | location: Santa Clara, California
-  https://job-boards.greenhouse.io/purestorage/jobs/8180347
 - **purestorage**: Lifecycle Account Manager | Atlanta, Georgia; Chicago, Illinois; New York, New York | location: Atlanta, Georgia; Chicago, Illinois; New York, New York
   https://job-boards.greenhouse.io/purestorage/jobs/8439627
 - **purestorage**: Lifecycle Account Manager | Chicago, Illinois; New York, New York | location: Chicago, Illinois; New York, New York
@@ -3612,16 +3592,10 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://job-boards.greenhouse.io/purestorage/jobs/8090534
 - **purestorage**: Sr. Manager, Customer Success - Data Management | Santa Clara, California | location: Santa Clara, California
   https://job-boards.greenhouse.io/purestorage/jobs/8027636
-- **purestorage**: Sr. SE FSI - Strategics - UK | London, United Kingdom | location: London, United Kingdom
-  https://job-boards.greenhouse.io/purestorage/jobs/8364878
 - **purestorage**: Strategic Account Executive -  (ストラテジック営業部 社会インフラ担当/ハイタッチセールス) | Tokyo, Japan | location: Tokyo, Japan
   https://job-boards.greenhouse.io/purestorage/jobs/7464039
 - **purestorage**: Strategic Enterprise Deals Manager | Chicago, Illinois; New York, New York; Raleigh, North Carolina; Santa Clara, California | location: Chicago, Illinois; New York, New York; Raleigh, North Caroli
   https://job-boards.greenhouse.io/purestorage/jobs/8458535
-- **purestorage**: Territory Account Executive - Bay Area  | Santa Clara, California | location: Santa Clara, California
-  https://job-boards.greenhouse.io/purestorage/jobs/8189952
-- **purestorage**: Territory Account Executive - Central Region, Ohio and West Virginia | Chicago, Illinois; Remote, Ohio; Remote, West Virginia | location: Chicago, Illinois; Remote, Ohio; Remote, West Virginia
-  https://job-boards.greenhouse.io/purestorage/jobs/8209899
 - **qonto**: Account Executive Accounting - France 🇫🇷 | Paris, France (remote) | location: Paris, France (remote)
   https://jobs.ashbyhq.com/qonto/057ef4dc-37f8-489c-84ff-3f8cd2657f18
 - **qonto**: Customer Success Lead - French Market 🇫🇷 | Paris, France | location: Paris, France
@@ -3636,20 +3610,20 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://www.qualtrics.com/careers/us/en/job/8355416?gh_jid=8355416
 - **qualtrics**: Account Executive - DACH | Dublin, Ireland | location: Dublin, Ireland
   https://www.qualtrics.com/careers/us/en/job/8441960?gh_jid=8441960
-- **qualtrics**: Account Executive - K-12  | Dallas, Texas, United States | location: Dallas, Texas, United States
-  https://www.qualtrics.com/careers/us/en/job/8157858?gh_jid=8157858
 - **qualtrics**: Account Executive - K-12  | Provo, Utah, United States | location: Provo, Utah, United States
   https://www.qualtrics.com/careers/us/en/job/8153301?gh_jid=8153301
+- **qualtrics**: Account Executive - K-12  | Dallas, Texas, United States | location: Dallas, Texas, United States
+  https://www.qualtrics.com/careers/us/en/job/8157858?gh_jid=8157858
 - **qualtrics**: Account Executive - Nordics | Dublin, Ireland | location: Dublin, Ireland
   https://www.qualtrics.com/careers/us/en/job/8355360?gh_jid=8355360
-- **qualtrics**: Account Executive - SLG | Provo, Utah, United States | location: Provo, Utah, United States
-  https://www.qualtrics.com/careers/us/en/job/8153194?gh_jid=8153194
-- **qualtrics**: Account Executive - SLG | Dallas, Texas, United States | location: Dallas, Texas, United States
-  https://www.qualtrics.com/careers/us/en/job/8178521?gh_jid=8178521
 - **qualtrics**: Account Executive - SLG | Reston, Virginia, United States | location: Reston, Virginia, United States
   https://www.qualtrics.com/careers/us/en/job/8205465?gh_jid=8205465
 - **qualtrics**: Account Executive - SLG | Chicago, Illinois, United States | location: Chicago, Illinois, United States
   https://www.qualtrics.com/careers/us/en/job/8205468?gh_jid=8205468
+- **qualtrics**: Account Executive - SLG | Provo, Utah, United States | location: Provo, Utah, United States
+  https://www.qualtrics.com/careers/us/en/job/8153194?gh_jid=8153194
+- **qualtrics**: Account Executive - SLG | Dallas, Texas, United States | location: Dallas, Texas, United States
+  https://www.qualtrics.com/careers/us/en/job/8178521?gh_jid=8178521
 - **qualtrics**: Account Executive - UKI | Dublin, Ireland | location: Dublin, Ireland
   https://www.qualtrics.com/careers/us/en/job/8441946?gh_jid=8441946
 - **qualtrics**: Commercial Account Executive, Japan | Tokyo, Japan | location: Tokyo, Japan
@@ -3716,16 +3690,10 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://www.qualtrics.com/careers/us/en/job/8278532?gh_jid=8278532
 - **qualtrics**: Higher Education Enterprise Sales Manager | United States (Remote) | location: United States (Remote)
   https://www.qualtrics.com/careers/us/en/job/7990814?gh_jid=7990814
-- **qualtrics**: Principal Account Executive - Public Sector | Sydney, New South Wales, Australia | location: Sydney, New South Wales, Australia
-  https://www.qualtrics.com/careers/us/en/job/8370549?gh_jid=8370549
 - **qualtrics**: Senior Account Executive - Account Management Organization  | Dallas, Texas, United States | location: Dallas, Texas, United States
   https://www.qualtrics.com/careers/us/en/job/8185016?gh_jid=8185016
 - **qualtrics**: Senior Account Executive New Logo - Dallas | Dallas, Texas, United States | location: Dallas, Texas, United States
   https://www.qualtrics.com/careers/us/en/job/8156696?gh_jid=8156696
-- **qualtrics**: Senior Manager, Customer Success - Tech & Teleco | Seattle, Washington,  United States | location: Seattle, Washington,  United States
-  https://www.qualtrics.com/careers/us/en/job/8485552?gh_jid=8485552
-- **qualtrics**: Senior Manager, Customer Success - Tech & Teleco | Provo, Utah, United States | location: Provo, Utah, United States
-  https://www.qualtrics.com/careers/us/en/job/8485699?gh_jid=8485699
 - **qualtrics**: State and Local Government Sales Manager | United States (Remote) | location: United States (Remote)
   https://www.qualtrics.com/careers/us/en/job/8274275?gh_jid=8274275
 - **rubrik**:  Regional Sales Director, ANZ | Sydney, Australia | location: Sydney, Australia
@@ -3746,6 +3714,8 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://www.rubrik.com/company/careers/departments/job.8355536?gh_jid=8355536
 - **rubrik**: Account Executive, Denmark   | Denmark | location: Denmark
   https://www.rubrik.com/company/careers/departments/job.8230703?gh_jid=8230703
+- **rubrik**: Account Executive, Federal Civilian  | Reston, VA | location: Reston, VA
+  https://www.rubrik.com/company/careers/departments/job.8485356?gh_jid=8485356
 - **rubrik**: Account Executive, Finland    | Finland | location: Finland
   https://www.rubrik.com/company/careers/departments/job.8230710?gh_jid=8230710
 - **rubrik**: Account Executive, LatAm - Brazil | Sao Paulo, Brazil | location: Sao Paulo, Brazil
@@ -3753,9 +3723,9 @@ Title matched a sales style role but the location rule rejected it. Read these f
 - **rubrik**: Account Executive, LatAm - Mexico | Mexico City, Mexico | location: Mexico City, Mexico
   https://www.rubrik.com/company/careers/departments/job.8399460?gh_jid=8399460
 - **rubrik**: Account Executive, M365 Product Specialist | Central  US | location: Central  US
-  https://www.rubrik.com/company/careers/departments/job.8350691?gh_jid=8350691
-- **rubrik**: Account Executive, M365 Product Specialist | Central  US | location: Central  US
   https://www.rubrik.com/company/careers/departments/job.8328039?gh_jid=8328039
+- **rubrik**: Account Executive, M365 Product Specialist | Central  US | location: Central  US
+  https://www.rubrik.com/company/careers/departments/job.8350691?gh_jid=8350691
 - **rubrik**: Account Executive, NAS Product Specialist | Remote Central US | location: Remote Central US
   https://www.rubrik.com/company/careers/departments/job.8310713?gh_jid=8310713
 - **rubrik**: Account Executive, Product Sales Specialist - Identity Resilience | London, United kingdon | location: London, United kingdon
@@ -3771,17 +3741,15 @@ Title matched a sales style role but the location rule rejected it. Read these f
 - **rubrik**: Account Executive, Sales Specialist Unstructured Data - UK | London | location: London
   https://www.rubrik.com/company/careers/departments/job.8371479?gh_jid=8371479
 - **rubrik**: Account Executive, Sweden  | Sweden | location: Sweden
-  https://www.rubrik.com/company/careers/departments/job.8230688?gh_jid=8230688
-- **rubrik**: Account Executive, Sweden  | Sweden | location: Sweden
   https://www.rubrik.com/company/careers/departments/job.8230692?gh_jid=8230692
 - **rubrik**: Account Executive, Sweden  | Sweden | location: Sweden
   https://www.rubrik.com/company/careers/departments/job.8393326?gh_jid=8393326
-- **rubrik**: Account Executive, UK | London, UK | location: London, UK
-  https://www.rubrik.com/company/careers/departments/job.8284419?gh_jid=8284419
+- **rubrik**: Account Executive, Sweden  | Sweden | location: Sweden
+  https://www.rubrik.com/company/careers/departments/job.8230688?gh_jid=8230688
 - **rubrik**: Account Executive, UK | London, UK | location: London, UK
   https://www.rubrik.com/company/careers/departments/job.8284404?gh_jid=8284404
-- **rubrik**: Customer Resilience Manager - Customer Success (Remote) | US Remote | location: US Remote
-  https://www.rubrik.com/company/careers/departments/job.8139779?gh_jid=8139779
+- **rubrik**: Account Executive, UK | London, UK | location: London, UK
+  https://www.rubrik.com/company/careers/departments/job.8284419?gh_jid=8284419
 - **rubrik**: Customer Success Manager - Growth and Retention | Bangalore, India | location: Bangalore, India
   https://www.rubrik.com/company/careers/departments/job.8141059?gh_jid=8141059
 - **rubrik**: Customer Success Manager - Growth and Retention | Palo Alto, CA | location: Palo Alto, CA
@@ -3806,8 +3774,6 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://www.rubrik.com/company/careers/departments/job.8393753?gh_jid=8393753
 - **rubrik**: Healthcare Account Executive, Northwest | San Francisco, CA | location: San Francisco, CA
   https://www.rubrik.com/company/careers/departments/job.8356817?gh_jid=8356817
-- **rubrik**: Large Enterprise Account Executive | Tokyo, Japan | location: Tokyo, Japan
-  https://www.rubrik.com/company/careers/departments/job.8223049?gh_jid=8223049
 - **rubrik**: Large Enterprise Account Executive | Tokyo | location: Tokyo
   https://www.rubrik.com/company/careers/departments/job.8392210?gh_jid=8392210
 - **rubrik**: Large Enterprise Account Executive | Tokyo, Japan | location: Tokyo, Japan
@@ -3815,9 +3781,9 @@ Title matched a sales style role but the location rule rejected it. Read these f
 - **rubrik**: Large Enterprise Account Executive | Tokyo, Japan | location: Tokyo, Japan
   https://www.rubrik.com/company/careers/departments/job.8223043?gh_jid=8223043
 - **rubrik**: Large Enterprise Account Executive | Tokyo, Japan | location: Tokyo, Japan
+  https://www.rubrik.com/company/careers/departments/job.8223049?gh_jid=8223049
+- **rubrik**: Large Enterprise Account Executive | Tokyo, Japan | location: Tokyo, Japan
   https://www.rubrik.com/company/careers/departments/job.8223155?gh_jid=8223155
-- **rubrik**: Manager, Customer Resilience Management - Customer Success |  Palo Alto (CA) | location:  Palo Alto (CA)
-  https://www.rubrik.com/company/careers/departments/job.8433827?gh_jid=8433827
 - **rubrik**: Manager, Planning & Strategic Operations  | Palo Alto, CA | location: Palo Alto, CA
   https://www.rubrik.com/company/careers/departments/job.8140226?gh_jid=8140226
 - **rubrik**: National Partner Manager - AHEAD | Chicago, IL | location: Chicago, IL
@@ -3840,18 +3806,18 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://www.rubrik.com/company/careers/departments/job.8385224?gh_jid=8385224
 - **rubrik**: Small Enterprise Account Executive | Tokyo, Japan | location: Tokyo, Japan
   https://www.rubrik.com/company/careers/departments/job.8223214?gh_jid=8223214
-- **rubrik**: Strategic Account Executive | Arizona | location: Arizona
-  https://www.rubrik.com/company/careers/departments/job.7980440?gh_jid=7980440
 - **rubrik**: Strategic Account Executive | Colorado | location: Colorado
   https://www.rubrik.com/company/careers/departments/job.8367768?gh_jid=8367768
+- **rubrik**: Strategic Account Executive | Arizona | location: Arizona
+  https://www.rubrik.com/company/careers/departments/job.7980440?gh_jid=7980440
 - **runpod**: Account Executive APAC | Remote - APAC | location: Remote - APAC
   https://jobs.ashbyhq.com/runpod/e3a0f565-dde7-4b3d-8ede-b582cd068f8c
 - **samsara**: Account Executive, Commercial | Atlanta, Georgia, United States; Remote - US | location: Atlanta, Georgia, United States; Remote - US
   https://www.samsara.com/company/careers/roles/8162034?gh_jid=8162034
 - **samsara**: Account Executive, Commercial ( West) | Remote - US | location: Remote - US
   https://www.samsara.com/company/careers/roles/8162025?gh_jid=8162025
-- **samsara**: Account Executive, Commercial - Mexico | Remote - Mexico | location: Remote - Mexico
-  https://www.samsara.com/company/careers/roles/7516554?gh_jid=7516554
+- **samsara**: Core Account Executive  | Remote - US | location: Remote - US
+  https://www.samsara.com/company/careers/roles/8152921?gh_jid=8152921
 - **samsara**: Core Account Executive - France | Remote - France | location: Remote - France
   https://www.samsara.com/company/careers/roles/8395112?gh_jid=8395112
 - **samsara**: Core Enterprise Account Executive - North East - Remote | Remote - NYC; Remote - US | location: Remote - NYC; Remote - US
@@ -3882,10 +3848,10 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://www.samsara.com/company/careers/roles/8415782?gh_jid=8415782
 - **samsara**: Digital Customer Success Manager, AI & Automation | Remote - Austin; Remote - CA; Remote - Chicago; Remote - Dallas; Remote - Houston; Remote - Seattle | location: Remote - Austin; Remote - CA; Remote - Chicago; Remote - Dal
   https://www.samsara.com/company/careers/roles/8306612?gh_jid=8306612
-- **samsara**: Enterprise Account Executive | San Francisco, CA, United States | location: San Francisco, CA, United States
-  https://www.samsara.com/company/careers/roles/8042135?gh_jid=8042135
 - **samsara**: Enterprise Account Executive | Remote - TX; Remote - US | location: Remote - TX; Remote - US
   https://www.samsara.com/company/careers/roles/8170578?gh_jid=8170578
+- **samsara**: Enterprise Account Executive | San Francisco, CA, United States | location: San Francisco, CA, United States
+  https://www.samsara.com/company/careers/roles/8042135?gh_jid=8042135
 - **samsara**: Enterprise Core Account Executive - Public Sector | Remote - US | location: Remote - US
   https://www.samsara.com/company/careers/roles/7423809?gh_jid=7423809
 - **samsara**: Enterprise Core Account Executive, UK | London - UK2; London, England, United Kingdom | location: London - UK2; London, England, United Kingdom
@@ -3904,10 +3870,10 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://www.samsara.com/company/careers/roles/7612978?gh_jid=7612978
 - **samsara**: Regional Sales Director, Enterprise Select | Remote - Mexico | location: Remote - Mexico
   https://www.samsara.com/company/careers/roles/8433321?gh_jid=8433321
-- **samsara**: Select Major Account Executive (CST) | Remote - Chicago; Remote - IA; Remote - MI | location: Remote - Chicago; Remote - IA; Remote - MI
-  https://www.samsara.com/company/careers/roles/7818248?gh_jid=7818248
 - **samsara**: Select Major Account Executive (CST) | Remote - US | location: Remote - US
   https://www.samsara.com/company/careers/roles/8095469?gh_jid=8095469
+- **samsara**: Select Major Account Executive (CST) | Remote - Chicago; Remote - IA; Remote - MI | location: Remote - Chicago; Remote - IA; Remote - MI
+  https://www.samsara.com/company/careers/roles/7818248?gh_jid=7818248
 - **samsara**: Select Major Account Executive, UK&I | Remote - UK | location: Remote - UK
   https://www.samsara.com/company/careers/roles/8359153?gh_jid=8359153
 - **samsara**: Senior Enterprise Implementation Consultant | Remote - US | location: Remote - US
@@ -3920,7 +3886,7 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://www.samsara.com/company/careers/roles/8202872?gh_jid=8202872
 - **samsara**: Specialist Seller, Enterprise Select (AI Products) | Remote - US | location: Remote - US
   https://www.samsara.com/company/careers/roles/7292081?gh_jid=7292081
-- **samsara**: Specialist Seller, Enterprise Select (Route Planning) | Remote - CA; Remote - FL; Remote - TX; Remote - US | location: Remote - CA; Remote - FL; Remote - TX; Remote - US
+- **samsara**: Specialist Seller, Enterprise Select (Route Planning) | Remote - CA; Remote - DC; Remote - FL; Remote - NYC; Remote - TX; Remote - US | location: Remote - CA; Remote - DC; Remote - FL; Remote - NYC; Remote 
   https://www.samsara.com/company/careers/roles/8474444?gh_jid=8474444
 - **samsara**: Strategic Implementation Consultant | Remote - US | location: Remote - US
   https://www.samsara.com/company/careers/roles/8359860?gh_jid=8359860
@@ -3938,6 +3904,8 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://jobs.ashbyhq.com/sardine/9d6e2797-71e3-4244-9cf0-7ccbf0f707da
 - **sierra**: Enterprise Sales Director | Singapore | location: Singapore
   https://jobs.ashbyhq.com/Sierra/b514c750-efde-46ca-b9d3-6e76e64eb6c7
+- **sierra**: Enterprise Sales Director | Tokyo | location: Tokyo
+  https://jobs.ashbyhq.com/Sierra/d4a8ec61-f97d-4010-9505-0fc2d8b00167
 - **sierra**: Enterprise Sales Director | US - Remote; San Francisco, CA; New York, NY; Atlanta, GA | location: US - Remote; San Francisco, CA; New York, NY; Atlanta, GA
   https://jobs.ashbyhq.com/Sierra/d48840fa-f567-482b-af77-afa4df4d0bce
 - **sierra**: Enterprise Sales Director | Canada - Remote; Toronto | location: Canada - Remote; Toronto
@@ -3988,6 +3956,8 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://jobs.ashbyhq.com/Sierra/c3bfb681-065e-4dc7-bba8-ba6ff25d8fda
 - **smartsheet**: Commercial Account Executive (Asia) | Singapore, SGP | location: Singapore, SGP
   https://job-boards.greenhouse.io/smartsheet/jobs/6299446
+- **smartsheet**: Commercial Account Executive (Remote Eligible - Costa Rica) | San Jose, CR | location: San Jose, CR
+  https://job-boards.greenhouse.io/smartsheet/jobs/4732518
 - **smartsheet**: Customer Success Manager | Bangalore, INDIA | location: Bangalore, INDIA
   https://job-boards.greenhouse.io/smartsheet/jobs/8441519
 - **smartsheet**: Customer Success Manager - French Speaking | London, UK | location: London, UK
@@ -3998,10 +3968,10 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://job-boards.greenhouse.io/smartsheet/jobs/8192452
 - **smartsheet**: Enterprise Account Executive - State/Local Government (PNW) | Portland, OR, USA | location: Portland, OR, USA
   https://job-boards.greenhouse.io/smartsheet/jobs/8204553
-- **smartsheet**: Enterprise Account Executive - State/Local Government (PNW) | Boise, ID, USA | location: Boise, ID, USA
-  https://job-boards.greenhouse.io/smartsheet/jobs/8262170
 - **smartsheet**: Enterprise Account Executive - State/Local Government (PNW) | San Francisco, CA, USA | location: San Francisco, CA, USA
   https://job-boards.greenhouse.io/smartsheet/jobs/8262162
+- **smartsheet**: Enterprise Account Executive - State/Local Government (PNW) | Boise, ID, USA | location: Boise, ID, USA
+  https://job-boards.greenhouse.io/smartsheet/jobs/8262170
 - **smartsheet**: Scaled CSM | Bangalore, INDIA | location: Bangalore, INDIA
   https://job-boards.greenhouse.io/smartsheet/jobs/8441492
 - **smartsheet**: Sr. Customer Success Manager - East | -REMOTE, USA- | location: -REMOTE, USA-
@@ -4054,18 +4024,8 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://jobs.ashbyhq.com/snowflake/dd539240-7018-4918-a9f3-f49963ab6b8e
 - **snowflake**: Commercial Account Executive, Acquisition | NZ-Auckland-MSO | location: NZ-Auckland-MSO
   https://jobs.ashbyhq.com/snowflake/5e3f75ea-03e8-49ed-b14d-b157972194da
-- **snowflake**: Enterprise Account Executive | ID-Jakarta-MSO | location: ID-Jakarta-MSO
-  https://jobs.ashbyhq.com/snowflake/e3468d58-d62b-4633-b7cd-54e0a2e90e5c
-- **snowflake**: Enterprise Account Executive | JP-Tokyo | location: JP-Tokyo
-  https://jobs.ashbyhq.com/snowflake/237df466-e256-4b3d-b020-2f4ef569e39e
-- **snowflake**: Enterprise Account Executive (Telco) | JP-Tokyo | location: JP-Tokyo
-  https://jobs.ashbyhq.com/snowflake/7cfc07dd-927e-4bb5-8a31-a4028cc00a17
-- **snowflake**: Enterprise Account Executive (Telco) | JP-Tokyo | location: JP-Tokyo
-  https://jobs.ashbyhq.com/snowflake/d9152fce-bb59-4e68-97d1-4a45f4282ac0
 - **snowflake**: Enterprise Account Executive (Telco) | KR-Seoul | location: KR-Seoul
   https://jobs.ashbyhq.com/snowflake/9842ba2d-597c-4098-a369-b2e97a57161e
-- **snowflake**: Enterprise Account Executive, Acquisition | AU-Melbourne | location: AU-Melbourne
-  https://jobs.ashbyhq.com/snowflake/9b20c768-ca5a-48b0-886a-1dbd8a283c68
 - **snowflake**: Enterprise Account Executive, Automotive | JP-Tokyo | location: JP-Tokyo
   https://jobs.ashbyhq.com/snowflake/55154cd9-a506-4912-9083-31a0e5d6df70
 - **snowflake**: Enterprise Account Executive, Expansion ( FSI )  | AU-Sydney | location: AU-Sydney
@@ -4084,6 +4044,16 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://jobs.ashbyhq.com/snowflake/472ec137-a049-4f78-92eb-997d1a63bf7f
 - **snowflake**: Enterprise Account Executive, Observe | US-NY-New York City-Remote | location: US-NY-New York City-Remote
   https://jobs.ashbyhq.com/snowflake/8e68b4f3-04bc-4da8-b8db-7731a9100c7f
+- **snowflake**: Enterprise Account Executive, Retail | JP-Tokyo | location: JP-Tokyo
+  https://jobs.ashbyhq.com/snowflake/e80039aa-26f4-4638-ad72-996a23c627e3
+- **snowflake**: Enterprise Account Executive, Tech | JP-Tokyo | location: JP-Tokyo
+  https://jobs.ashbyhq.com/snowflake/670b76ff-abf6-4c2a-a3b1-c01b2974edc2
+- **snowflake**: Enterprise Account Executive, Telco | JP-Tokyo | location: JP-Tokyo
+  https://jobs.ashbyhq.com/snowflake/7cfc07dd-927e-4bb5-8a31-a4028cc00a17
+- **snowflake**: Enterprise Account Executive, Telco | JP-Tokyo | location: JP-Tokyo
+  https://jobs.ashbyhq.com/snowflake/d9152fce-bb59-4e68-97d1-4a45f4282ac0
+- **snowflake**: Enterprise Account Executive, Telco | JP-Tokyo | location: JP-Tokyo
+  https://jobs.ashbyhq.com/snowflake/237df466-e256-4b3d-b020-2f4ef569e39e
 - **snowflake**: Global Account Manager, FSI | US-VA-Remote; Baltimore, MD | location: US-VA-Remote; Baltimore, MD
   https://jobs.ashbyhq.com/snowflake/98178a49-1ac9-41e8-b800-5e7990e20c5c
 - **snowflake**: Global Account Manager, Insurance | GB-London | location: GB-London
@@ -4094,6 +4064,8 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://jobs.ashbyhq.com/snowflake/c6b398be-85db-4390-9c41-563185039dfb
 - **snowflake**: Regional Director - Enterprise Expansion | GB-London (remote) | location: GB-London (remote)
   https://jobs.ashbyhq.com/snowflake/ab2b1824-633b-471a-9624-f8b497a177a0
+- **snowflake**: Regional Vice President, Enterprise Acquisition – East | US-NY-New York | location: US-NY-New York
+  https://jobs.ashbyhq.com/snowflake/10a57318-ad40-4920-b4da-0b061646d07a
 - **snowflake**: Senior Corporate Business Development Manager | US-CA-Menlo Park; US-WA-Bellevue (remote) | location: US-CA-Menlo Park; US-WA-Bellevue (remote)
   https://jobs.ashbyhq.com/snowflake/7dead18f-9364-4b83-a638-bb8ae816c285
 - **snowflake**: Senior Strategic Sourcing Manager: AI & Cloud Infrastructure | US-CA-Dublin (remote) | location: US-CA-Dublin (remote)
@@ -4116,10 +4088,12 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://jobs.ashbyhq.com/Snyk/d3d79aec-d45b-4428-ac0d-4573954bda72
 - **snyk**: Account Director Central | United States - IL Remote | location: United States - IL Remote
   https://jobs.ashbyhq.com/Snyk/4249fff7-70c9-443b-863e-68fdc5fe0ee5
-- **staffbase**: Enterprise Project Manager | Canada | location: Canada
-  https://job-boards.greenhouse.io/staffbase/jobs/8877387002
+- **snyk**: Account Executive | United States - Boston Office; United States - Boston Local (remote) | location: United States - Boston Office; United States - Boston Local 
+  https://jobs.ashbyhq.com/Snyk/322e553c-9e7a-4910-8bdb-e99a6d143898
 - **staffbase**: Enterprise Project Manager | Toronto, Ontario, Canada | location: Toronto, Ontario, Canada
   https://job-boards.greenhouse.io/staffbase/jobs/8876985002
+- **staffbase**: Enterprise Project Manager | Canada | location: Canada
+  https://job-boards.greenhouse.io/staffbase/jobs/8877387002
 - **starburst**: Account Executive  | Boston, MA | location: Boston, MA
   https://job-boards.greenhouse.io/starburst/jobs/5462554008
 - **starburst**: Senior Enterprise Account Executive | San Francisco  | location: San Francisco 
@@ -4142,6 +4116,8 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://stripe.com/jobs/search?gh_jid=8284962
 - **stripe**: Account Executive - LATAM | Mexico City, Mexico | location: Mexico City, Mexico
   https://stripe.com/jobs/search?gh_jid=8122192
+- **stripe**: Account Executive - LATAM (Hunter) | Mexico City, MX | location: Mexico City, MX
+  https://stripe.com/jobs/search?gh_jid=8398395
 - **stripe**: Account Executive - Nordics (Hunter) | Sweden (Remote) | location: Sweden (Remote)
   https://stripe.com/jobs/search?gh_jid=8284974
 - **stripe**: Account Executive - Startup SaaS Platforms, Scaled UK Hunter | Dublin | location: Dublin
@@ -4166,18 +4142,18 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://stripe.com/jobs/search?gh_jid=8416478
 - **stripe**: Account Executive Product - Billing (Japanese Fluency)  | Japan, Tokyo | location: Japan, Tokyo
   https://stripe.com/jobs/search?gh_jid=8188088
-- **stripe**: Account Executive Product - Fraud & Risk  | Chicago, Seattle, NYC, San Francisco, Remote  | location: Chicago, Seattle, NYC, San Francisco, Remote 
-  https://stripe.com/jobs/search?gh_jid=8181024
 - **stripe**: Account Executive Product - Fraud & Risk  | London OR Dublin | location: London OR Dublin
   https://stripe.com/jobs/search?gh_jid=8271657
+- **stripe**: Account Executive Product - Fraud & Risk  | Chicago, Seattle, NYC, San Francisco, Remote  | location: Chicago, Seattle, NYC, San Francisco, Remote 
+  https://stripe.com/jobs/search?gh_jid=8181024
 - **stripe**: Account Executive Product - Global Selling | Sydney Or Melbourne | location: Sydney Or Melbourne
   https://stripe.com/jobs/search?gh_jid=8174141
 - **stripe**: Account Executive Product - Issuing & Treasury  | London | location: London
   https://stripe.com/jobs/search?gh_jid=8203649
-- **stripe**: Account Executive Product, Crypto/Stablecoins - Hunter | NYC, SF | location: NYC, SF
-  https://stripe.com/jobs/search?gh_jid=8412977
 - **stripe**: Account Executive Product, Crypto/Stablecoins - Hunter | SF, NYC | location: SF, NYC
   https://stripe.com/jobs/search?gh_jid=8412983
+- **stripe**: Account Executive Product, Crypto/Stablecoins - Hunter | NYC, SF | location: NYC, SF
+  https://stripe.com/jobs/search?gh_jid=8412977
 - **stripe**: Account Executive Product, Fraud & Risk (AUNZ) | Australia | location: Australia
   https://stripe.com/jobs/search?gh_jid=8355353
 - **stripe**: Account Executive Product, Fraud & Risk (China Market) | Singapore | location: Singapore
@@ -4306,10 +4282,10 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://stripe.com/jobs/search?gh_jid=8119498
 - **stripe**: Account Executive, UK Commercial Hunter | London or Dublin | location: London or Dublin
   https://stripe.com/jobs/search?gh_jid=8130729
-- **stripe**: Account Executive, Velocity Platforms (Hunter) | Chicago, IL | location: Chicago, IL
-  https://stripe.com/jobs/search?gh_jid=8267841
 - **stripe**: Account Executive, Velocity Platforms (Hunter) | Chicago, IL; New York, NY; San Francisco, CA | location: Chicago, IL; New York, NY; San Francisco, CA
   https://stripe.com/jobs/search?gh_jid=8267839
+- **stripe**: Account Executive, Velocity Platforms (Hunter) | Chicago, IL | location: Chicago, IL
+  https://stripe.com/jobs/search?gh_jid=8267841
 - **stripe**: Account Executive, Velocity Platforms (Hunter) | New York, NY | location: New York, NY
   https://stripe.com/jobs/search?gh_jid=8304836
 - **stripe**: Account Executive, Velocity Platforms (Hunter) | San Francisco, CA | location: San Francisco, CA
@@ -4328,32 +4304,32 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://stripe.com/jobs/search?gh_jid=8126984
 - **stripe**: Commercial Account Executive - Grower | Sydney or Melbourne | location: Sydney or Melbourne
   https://stripe.com/jobs/search?gh_jid=8330791
-- **stripe**: Customer Success Enablement Business Partner | San Francisco; Seattle; Remote | location: San Francisco; Seattle; Remote
-  https://stripe.com/jobs/search?gh_jid=8293770
-- **stripe**: Customer Success Manager | Paris | location: Paris
-  https://stripe.com/jobs/search?gh_jid=8465140
-- **stripe**: Customer Success Manager | Chicago, IL; Atlanta, GA | location: Chicago, IL; Atlanta, GA
-  https://stripe.com/jobs/search?gh_jid=6558993
+- **stripe**: Customer Success Advisor | Dublin | location: Dublin
+  https://stripe.com/jobs/search?gh_jid=8404140
 - **stripe**: Customer Success Manager | Sydney | location: Sydney
   https://stripe.com/jobs/search?gh_jid=8352148
+- **stripe**: Customer Success Manager | Chicago, IL; Atlanta, GA | location: Chicago, IL; Atlanta, GA
+  https://stripe.com/jobs/search?gh_jid=6558993
+- **stripe**: Customer Success Manager | Paris | location: Paris
+  https://stripe.com/jobs/search?gh_jid=8465140
 - **stripe**: Customer Success Manager  | London | location: London
   https://stripe.com/jobs/search?gh_jid=8170772
 - **stripe**: Customer Success Manager (China Market) | Singapore | location: Singapore
   https://stripe.com/jobs/search?gh_jid=8355371
-- **stripe**: Customer Success Manager (French-speaking) | London | location: London
-  https://stripe.com/jobs/search?gh_jid=8469387
 - **stripe**: Customer Success Manager (French-speaking) | Dublin | location: Dublin
   https://stripe.com/jobs/search?gh_jid=8469389
+- **stripe**: Customer Success Manager (French-speaking) | London | location: London
+  https://stripe.com/jobs/search?gh_jid=8469387
 - **stripe**: Customer Success Manager (Korea Market) | Singapore | location: Singapore
   https://stripe.com/jobs/search?gh_jid=8355374
 - **stripe**: Customer Success Manager, Enterprise | New York, NY; Seattle, WA; San Francisco, CA; Chicago, IL; Atlanta, GA | location: New York, NY; Seattle, WA; San Francisco, CA; Chicago, IL; A
   https://stripe.com/jobs/search?gh_jid=8178692
 - **stripe**: Customer Success Manager, Revenue Suite | San Francisco, CA; Chicago, IL; Seattle, WA; New York, NY  | location: San Francisco, CA; Chicago, IL; Seattle, WA; New York, NY 
   https://stripe.com/jobs/search?gh_jid=8052814
-- **stripe**: Enterprise Account Executive - Grower | Auckland, New Zealand | location: Auckland, New Zealand
-  https://stripe.com/jobs/search?gh_jid=8330789
 - **stripe**: Enterprise Account Executive - Grower | Sydney Or Melbourne | location: Sydney Or Melbourne
   https://stripe.com/jobs/search?gh_jid=8336023
+- **stripe**: Enterprise Account Executive - Grower | Auckland, New Zealand | location: Auckland, New Zealand
+  https://stripe.com/jobs/search?gh_jid=8330789
 - **stripe**: Enterprise Account Executive - Hunter | Auckland, New Zealand | location: Auckland, New Zealand
   https://stripe.com/jobs/search?gh_jid=8109607
 - **stripe**: Enterprise Account Executive,  Hunter | Sydney Or Melbourne | location: Sydney Or Melbourne
@@ -4396,10 +4372,12 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://stripe.com/jobs/search?gh_jid=8458010
 - **stripe**: Sales Manager, Account Executives - Startups (Grower) | Chicago | location: Chicago
   https://stripe.com/jobs/search?gh_jid=7368924
-- **stripe**: Sales Manager, Billing | New York, San Francisco, Chicago, Seattle | location: New York, San Francisco, Chicago, Seattle
-  https://stripe.com/jobs/search?gh_jid=8156998
 - **stripe**: Sales Manager, Billing | San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US | location: San Francisco, New York, Seattle, Chicago, Atlanta, Remote i
   https://stripe.com/jobs/search?gh_jid=8326189
+- **stripe**: Sales Manager, Billing | New York, San Francisco, Chicago, Seattle | location: New York, San Francisco, Chicago, Seattle
+  https://stripe.com/jobs/search?gh_jid=8156998
+- **stripe**: Sales Manager, CEE | Dublin | location: Dublin
+  https://stripe.com/jobs/search?gh_jid=8195478
 - **stripe**: Sales Manager, Enterprise CEE | Poland OR Romania | location: Poland OR Romania
   https://stripe.com/jobs/search?gh_jid=8176724
 - **stripe**: Sales Manager, Enterprise Hunter - Public Sector  | US-Remote, US-Chicago, US-New York, US-San Francisco | location: US-Remote, US-Chicago, US-New York, US-San Francisco
@@ -4444,96 +4422,94 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://sumup.com/careers/positions/8923240002?gh_jid=8923240002
 - **sumup**: Customer Success Management Manager - LATAM | Santiago, Chile | location: Santiago, Chile
   https://sumup.com/careers/positions/8908730002?gh_jid=8908730002
-- **sumup**: Field Sales Executive | Norwich, England, United Kingdom | location: Norwich, England, United Kingdom
-  https://sumup.com/careers/positions/7810133002?gh_jid=7810133002
-- **sumup**: Field Sales Executive | Colchester, England, United Kingdom | location: Colchester, England, United Kingdom
-  https://sumup.com/careers/positions/7786771002?gh_jid=7786771002
-- **sumup**: Field Sales Executive | St Albans, England, United Kingdom | location: St Albans, England, United Kingdom
-  https://sumup.com/careers/positions/8209155002?gh_jid=8209155002
-- **sumup**: Field Sales Executive | Enfield, England, United Kingdom | location: Enfield, England, United Kingdom
-  https://sumup.com/careers/positions/8209165002?gh_jid=8209165002
-- **sumup**: Field Sales Executive | Portsmouth, England, United Kingdom | location: Portsmouth, England, United Kingdom
-  https://sumup.com/careers/positions/8638021002?gh_jid=8638021002
+- **sumup**: Field Sales Executive | Edinburgh, Scotland, United Kingdom | location: Edinburgh, Scotland, United Kingdom
+  https://sumup.com/careers/positions/7785918002?gh_jid=7785918002
 - **sumup**: Field Sales Executive | Chelmsford, England, United Kingdom | location: Chelmsford, England, United Kingdom
   https://sumup.com/careers/positions/7810182002?gh_jid=7810182002
+- **sumup**: Field Sales Executive | Southend-on-Sea, England, United Kingdom | location: Southend-on-Sea, England, United Kingdom
+  https://sumup.com/careers/positions/7810159002?gh_jid=7810159002
+- **sumup**: Field Sales Executive | Stevenage, England, United Kingdom | location: Stevenage, England, United Kingdom
+  https://sumup.com/careers/positions/7810145002?gh_jid=7810145002
+- **sumup**: Field Sales Executive | Ipswich, England, United Kingdom | location: Ipswich, England, United Kingdom
+  https://sumup.com/careers/positions/7810142002?gh_jid=7810142002
+- **sumup**: Field Sales Executive | Redhill, England, United Kingdom | location: Redhill, England, United Kingdom
+  https://sumup.com/careers/positions/8644570002?gh_jid=8644570002
+- **sumup**: Field Sales Executive | Peterborough, England, United Kingdom | location: Peterborough, England, United Kingdom
+  https://sumup.com/careers/positions/7810136002?gh_jid=7810136002
+- **sumup**: Field Sales Executive | Norwich, England, United Kingdom | location: Norwich, England, United Kingdom
+  https://sumup.com/careers/positions/7810133002?gh_jid=7810133002
+- **sumup**: Field Sales Executive | Bristol, England, United Kingdom | location: Bristol, England, United Kingdom
+  https://sumup.com/careers/positions/8638039002?gh_jid=8638039002
+- **sumup**: Field Sales Executive | Southampton, England, United Kingdom | location: Southampton, England, United Kingdom
+  https://sumup.com/careers/positions/8638023002?gh_jid=8638023002
+- **sumup**: Field Sales Executive | Portsmouth, England, United Kingdom | location: Portsmouth, England, United Kingdom
+  https://sumup.com/careers/positions/8638021002?gh_jid=8638021002
+- **sumup**: Field Sales Executive | Colchester, England, United Kingdom | location: Colchester, England, United Kingdom
+  https://sumup.com/careers/positions/7786771002?gh_jid=7786771002
 - **sumup**: Field Sales Executive | Belfast, Northern Ireland, United Kingdom | location: Belfast, Northern Ireland, United Kingdom
   https://sumup.com/careers/positions/7786542002?gh_jid=7786542002
 - **sumup**: Field Sales Executive | Twickenham, England, United Kingdom | location: Twickenham, England, United Kingdom
   https://sumup.com/careers/positions/8638015002?gh_jid=8638015002
+- **sumup**: Field Sales Executive | St Albans, England, United Kingdom | location: St Albans, England, United Kingdom
+  https://sumup.com/careers/positions/8209155002?gh_jid=8209155002
+- **sumup**: Field Sales Executive | Luton, England, United Kingdom | location: Luton, England, United Kingdom
+  https://sumup.com/careers/positions/8209162002?gh_jid=8209162002
+- **sumup**: Field Sales Executive | Enfield, England, United Kingdom | location: Enfield, England, United Kingdom
+  https://sumup.com/careers/positions/8209165002?gh_jid=8209165002
+- **sumup**: Field Sales Executive | Guildford, England, United Kingdom | location: Guildford, England, United Kingdom
+  https://sumup.com/careers/positions/8209186002?gh_jid=8209186002
+- **sumup**: Field Sales Executive | Northampton, England, United Kingdom | location: Northampton, England, United Kingdom
+  https://sumup.com/careers/positions/8209216002?gh_jid=8209216002
+- **sumup**: Field Sales Executive | Swansea, Wales, United Kingdom | location: Swansea, Wales, United Kingdom
+  https://sumup.com/careers/positions/8209409002?gh_jid=8209409002
+- **sumup**: Field Sales Executive | Hemel Hempstead, England, United Kingdom | location: Hemel Hempstead, England, United Kingdom
+  https://sumup.com/careers/positions/8221929002?gh_jid=8221929002
+- **sumup**: Field Sales Executive | Coventry, England, United Kingdom | location: Coventry, England, United Kingdom
+  https://sumup.com/careers/positions/8381301002?gh_jid=8381301002
+- **sumup**: Field Sales Executive | Worcester, England, United Kingdom | location: Worcester, England, United Kingdom
+  https://sumup.com/careers/positions/8542561002?gh_jid=8542561002
+- **sumup**: Field Sales Executive | Cardiff, Wales, United Kingdom | location: Cardiff, Wales, United Kingdom
+  https://sumup.com/careers/positions/7786541002?gh_jid=7786541002
+- **sumup**: Field Sales Executive | Cambridge, England, United Kingdom | location: Cambridge, England, United Kingdom
+  https://sumup.com/careers/positions/8526376002?gh_jid=8526376002
+- **sumup**: Field Sales Executive | Oxford, England, United Kingdom | location: Oxford, England, United Kingdom
+  https://sumup.com/careers/positions/8493810002?gh_jid=8493810002
+- **sumup**: Field Sales Executive | Sheffield, England, United Kingdom | location: Sheffield, England, United Kingdom
+  https://sumup.com/careers/positions/8456566002?gh_jid=8456566002
+- **sumup**: Field Sales Executive | Nottingham, England, United Kingdom | location: Nottingham, England, United Kingdom
+  https://sumup.com/careers/positions/8456554002?gh_jid=8456554002
+- **sumup**: Field Sales Executive | Derby, England, United Kingdom | location: Derby, England, United Kingdom
+  https://sumup.com/careers/positions/8456541002?gh_jid=8456541002
+- **sumup**: Field Sales Executive | Bradford, England, United Kingdom | location: Bradford, England, United Kingdom
+  https://sumup.com/careers/positions/8456536002?gh_jid=8456536002
+- **sumup**: Field Sales Executive | Exeter, England, United Kingdom | location: Exeter, England, United Kingdom
+  https://sumup.com/careers/positions/8958573002?gh_jid=8958573002
+- **sumup**: Field Sales Executive | Bournemouth, England, United Kingdom | location: Bournemouth, England, United Kingdom
+  https://sumup.com/careers/positions/8958575002?gh_jid=8958575002
 - **sumup**: Field Sales Executive | Sheffield, England, United Kingdom | location: Sheffield, England, United Kingdom
   https://sumup.com/careers/positions/8456529002?gh_jid=8456529002
 - **sumup**: Field Sales Executive | Leeds, England, United Kingdom | location: Leeds, England, United Kingdom
   https://sumup.com/careers/positions/8456531002?gh_jid=8456531002
 - **sumup**: Field Sales Executive | York, England, United Kingdom | location: York, England, United Kingdom
   https://sumup.com/careers/positions/8456534002?gh_jid=8456534002
-- **sumup**: Field Sales Executive | Bradford, England, United Kingdom | location: Bradford, England, United Kingdom
-  https://sumup.com/careers/positions/8456536002?gh_jid=8456536002
-- **sumup**: Field Sales Executive | Derby, England, United Kingdom | location: Derby, England, United Kingdom
-  https://sumup.com/careers/positions/8456541002?gh_jid=8456541002
-- **sumup**: Field Sales Executive | Edinburgh, Scotland, United Kingdom | location: Edinburgh, Scotland, United Kingdom
-  https://sumup.com/careers/positions/7785918002?gh_jid=7785918002
-- **sumup**: Field Sales Executive | Bournemouth, England, United Kingdom | location: Bournemouth, England, United Kingdom
-  https://sumup.com/careers/positions/8958575002?gh_jid=8958575002
-- **sumup**: Field Sales Executive | Exeter, England, United Kingdom | location: Exeter, England, United Kingdom
-  https://sumup.com/careers/positions/8958573002?gh_jid=8958573002
-- **sumup**: Field Sales Executive | Nottingham, England, United Kingdom | location: Nottingham, England, United Kingdom
-  https://sumup.com/careers/positions/8456554002?gh_jid=8456554002
-- **sumup**: Field Sales Executive | Sheffield, England, United Kingdom | location: Sheffield, England, United Kingdom
-  https://sumup.com/careers/positions/8456566002?gh_jid=8456566002
-- **sumup**: Field Sales Executive | Oxford, England, United Kingdom | location: Oxford, England, United Kingdom
-  https://sumup.com/careers/positions/8493810002?gh_jid=8493810002
-- **sumup**: Field Sales Executive | Cambridge, England, United Kingdom | location: Cambridge, England, United Kingdom
-  https://sumup.com/careers/positions/8526376002?gh_jid=8526376002
-- **sumup**: Field Sales Executive | Worcester, England, United Kingdom | location: Worcester, England, United Kingdom
-  https://sumup.com/careers/positions/8542561002?gh_jid=8542561002
-- **sumup**: Field Sales Executive | Cardiff, Wales, United Kingdom | location: Cardiff, Wales, United Kingdom
-  https://sumup.com/careers/positions/7786541002?gh_jid=7786541002
-- **sumup**: Field Sales Executive | Guildford, England, United Kingdom | location: Guildford, England, United Kingdom
-  https://sumup.com/careers/positions/8209186002?gh_jid=8209186002
-- **sumup**: Field Sales Executive | Northampton, England, United Kingdom | location: Northampton, England, United Kingdom
-  https://sumup.com/careers/positions/8209216002?gh_jid=8209216002
-- **sumup**: Field Sales Executive | Luton, England, United Kingdom | location: Luton, England, United Kingdom
-  https://sumup.com/careers/positions/8209162002?gh_jid=8209162002
-- **sumup**: Field Sales Executive | Swansea, Wales, United Kingdom | location: Swansea, Wales, United Kingdom
-  https://sumup.com/careers/positions/8209409002?gh_jid=8209409002
-- **sumup**: Field Sales Executive | Hemel Hempstead, England, United Kingdom | location: Hemel Hempstead, England, United Kingdom
-  https://sumup.com/careers/positions/8221929002?gh_jid=8221929002
-- **sumup**: Field Sales Executive | Southend-on-Sea, England, United Kingdom | location: Southend-on-Sea, England, United Kingdom
-  https://sumup.com/careers/positions/7810159002?gh_jid=7810159002
-- **sumup**: Field Sales Executive | Redhill, England, United Kingdom | location: Redhill, England, United Kingdom
-  https://sumup.com/careers/positions/8644570002?gh_jid=8644570002
-- **sumup**: Field Sales Executive | Stevenage, England, United Kingdom | location: Stevenage, England, United Kingdom
-  https://sumup.com/careers/positions/7810145002?gh_jid=7810145002
-- **sumup**: Field Sales Executive | Ipswich, England, United Kingdom | location: Ipswich, England, United Kingdom
-  https://sumup.com/careers/positions/7810142002?gh_jid=7810142002
-- **sumup**: Field Sales Executive | Coventry, England, United Kingdom | location: Coventry, England, United Kingdom
-  https://sumup.com/careers/positions/8381301002?gh_jid=8381301002
-- **sumup**: Field Sales Executive | Bristol, England, United Kingdom | location: Bristol, England, United Kingdom
-  https://sumup.com/careers/positions/8638039002?gh_jid=8638039002
-- **sumup**: Field Sales Executive | Southampton, England, United Kingdom | location: Southampton, England, United Kingdom
-  https://sumup.com/careers/positions/8638023002?gh_jid=8638023002
-- **sumup**: Field Sales Executive | Peterborough, England, United Kingdom | location: Peterborough, England, United Kingdom
-  https://sumup.com/careers/positions/7810136002?gh_jid=7810136002
-- **sumup**: Field Sales Executive  | Stirling, Scotland, United Kingdom | location: Stirling, Scotland, United Kingdom
-  https://sumup.com/careers/positions/8973948002?gh_jid=8973948002
-- **sumup**: Field Sales Executive  | Romford, England, United Kingdom | location: Romford, England, United Kingdom
-  https://sumup.com/careers/positions/8981069002?gh_jid=8981069002
-- **sumup**: Field Sales Executive  | Harrow, England, United Kingdom | location: Harrow, England, United Kingdom
-  https://sumup.com/careers/positions/8981073002?gh_jid=8981073002
-- **sumup**: Field Sales Executive  | Middlesbrough, England, United Kingdom | location: Middlesbrough, England, United Kingdom
-  https://sumup.com/careers/positions/8902360002?gh_jid=8902360002
-- **sumup**: Field Sales Executive  | Newcastle upon Tyne, England, United Kingdom | location: Newcastle upon Tyne, England, United Kingdom
-  https://sumup.com/careers/positions/8905985002?gh_jid=8905985002
-- **sumup**: Field Sales Executive  | Durham, England, United Kingdom | location: Durham, England, United Kingdom
-  https://sumup.com/careers/positions/8905986002?gh_jid=8905986002
-- **sumup**: Field Sales Executive  | London, England, United Kingdom | location: London, England, United Kingdom
-  https://sumup.com/careers/positions/8493802002?gh_jid=8493802002
 - **sumup**: Field Sales Executive  | Glasgow, Scotland, United Kingdom | location: Glasgow, Scotland, United Kingdom
   https://sumup.com/careers/positions/8441337002?gh_jid=8441337002
+- **sumup**: Field Sales Executive  | Stirling, Scotland, United Kingdom | location: Stirling, Scotland, United Kingdom
+  https://sumup.com/careers/positions/8973948002?gh_jid=8973948002
+- **sumup**: Field Sales Executive  | Durham, England, United Kingdom | location: Durham, England, United Kingdom
+  https://sumup.com/careers/positions/8905986002?gh_jid=8905986002
+- **sumup**: Field Sales Executive  | Newcastle upon Tyne, England, United Kingdom | location: Newcastle upon Tyne, England, United Kingdom
+  https://sumup.com/careers/positions/8905985002?gh_jid=8905985002
+- **sumup**: Field Sales Executive  | Middlesbrough, England, United Kingdom | location: Middlesbrough, England, United Kingdom
+  https://sumup.com/careers/positions/8902360002?gh_jid=8902360002
+- **sumup**: Field Sales Executive  | London, England, United Kingdom | location: London, England, United Kingdom
+  https://sumup.com/careers/positions/8493802002?gh_jid=8493802002
+- **sumup**: Field Sales Executive  | Harrow, England, United Kingdom | location: Harrow, England, United Kingdom
+  https://sumup.com/careers/positions/8981073002?gh_jid=8981073002
+- **sumup**: Field Sales Executive  | Romford, England, United Kingdom | location: Romford, England, United Kingdom
+  https://sumup.com/careers/positions/8981069002?gh_jid=8981069002
 - **sumup**: Inbound Sales Executive | Santiago, Chile | location: Santiago, Chile
   https://sumup.com/careers/positions/8605625002?gh_jid=8605625002
-- **sumup**: Sales Executive Medium Merchant | Santiago, Chile | location: Santiago, Chile
-  https://sumup.com/careers/positions/8605639002?gh_jid=8605639002
 - **supabase**: Account Executive (AU, NZ) | Remote, APAC | location: Remote, APAC
   https://jobs.ashbyhq.com/supabase/da17f206-229f-4789-8f11-78df74e24dda
 - **swile**: Channels Sales Executive (São Paulo) | São Paulo, Brazil | location: São Paulo, Brazil
@@ -4546,24 +4522,30 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://job-boards.greenhouse.io/tailscale/jobs/4756281005
 - **tailscale**: Customer Account Executive  | Hybrid (Toronto, Ontario) | location: Hybrid (Toronto, Ontario)
   https://job-boards.greenhouse.io/tailscale/jobs/4724118005
-- **tailscale**: Customer Account Executive  | Hybrid (Vancouver, British Columbia) | location: Hybrid (Vancouver, British Columbia)
-  https://job-boards.greenhouse.io/tailscale/jobs/4740468005
 - **tailscale**: Customer Account Executive  | Hybrid (Denver, Colorado, United States) | location: Hybrid (Denver, Colorado, United States)
   https://job-boards.greenhouse.io/tailscale/jobs/4715169005
+- **tailscale**: Customer Account Executive  | Hybrid (Vancouver, British Columbia) | location: Hybrid (Vancouver, British Columbia)
+  https://job-boards.greenhouse.io/tailscale/jobs/4740468005
 - **tailscale**: Enterprise Account Executive | Remote (New York, New York, United States) | location: Remote (New York, New York, United States)
   https://job-boards.greenhouse.io/tailscale/jobs/4738200005
 - **tailscale**: Enterprise Account Executive | Remote (San Francisco, California, United States) | location: Remote (San Francisco, California, United States)
   https://job-boards.greenhouse.io/tailscale/jobs/4738677005
+- **tailscale**: Partner Sales Manager, EMEA | Remote (United Kingdom) | location: Remote (United Kingdom)
+  https://job-boards.greenhouse.io/tailscale/jobs/4764415005
 - **tailscale**: Senior Customer Account Executive | Hybrid (Vancouver, British Columbia) | location: Hybrid (Vancouver, British Columbia)
   https://job-boards.greenhouse.io/tailscale/jobs/4744215005
+- **tailscale**: Senior Customer Account Executive | Hybrid (Denver, Colorado, United States) | location: Hybrid (Denver, Colorado, United States)
+  https://job-boards.greenhouse.io/tailscale/jobs/4713950005
 - **tailscale**: Senior Customer Account Executive | Hybrid (Toronto, Ontario) | location: Hybrid (Toronto, Ontario)
   https://job-boards.greenhouse.io/tailscale/jobs/4724120005
+- **tailscale**: Senior New Business Account Executive | Hybrid (Vancouver, British Columbia) | location: Hybrid (Vancouver, British Columbia)
+  https://job-boards.greenhouse.io/tailscale/jobs/4764883005
 - **tailscale**: Senior New Business Account Executive | Hybrid (Denver, Colorado, United States) | location: Hybrid (Denver, Colorado, United States)
   https://job-boards.greenhouse.io/tailscale/jobs/4722225005
-- **tailscale**: Senior New Business Account Executive | Hybrid (Toronto, Ontario) | location: Hybrid (Toronto, Ontario)
-  https://job-boards.greenhouse.io/tailscale/jobs/4740660005
 - **tailscale**: Senior New Business Account Executive | Hybrid (Vancouver, British Columbia) | location: Hybrid (Vancouver, British Columbia)
   https://job-boards.greenhouse.io/tailscale/jobs/4713959005
+- **tailscale**: Senior New Business Account Executive | Hybrid (Toronto, Ontario) | location: Hybrid (Toronto, Ontario)
+  https://job-boards.greenhouse.io/tailscale/jobs/4740660005
 - **tailscale**: Strategic Enterprise Account Executive | Remote (United States) | location: Remote (United States)
   https://job-boards.greenhouse.io/tailscale/jobs/4744879005
 - **temporal**: Account Executive, Commercial | United Kingdom (Remote) | location: United Kingdom (Remote)
@@ -4650,10 +4632,12 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://corporate.trustpilot.com/careers/job/8239965?gh_jid=8239965
 - **trustpilot**: Senior Enterprise Account Executive - Spain | Copenhagen | location: Copenhagen
   https://corporate.trustpilot.com/careers/job/8249729?gh_jid=8249729
-- **twilio**: New Business Account Executive | Remote - United Kingdom | location: Remote - United Kingdom
-  https://job-boards.greenhouse.io/twilio/jobs/8385420
 - **twilio**: New Business Account Executive | Remote - Japan | location: Remote - Japan
   https://job-boards.greenhouse.io/twilio/jobs/8125581
+- **twilio**: New Business Account Executive | Remote - United Kingdom | location: Remote - United Kingdom
+  https://job-boards.greenhouse.io/twilio/jobs/8385420
+- **twilio**: New Business Account Executive | Remote - Singapore | location: Remote - Singapore
+  https://job-boards.greenhouse.io/twilio/jobs/8476045
 - **twilio**: New Business Account Executive  | Remote - Singapore | location: Remote - Singapore
   https://job-boards.greenhouse.io/twilio/jobs/6372770
 - **twilio**: New Business Account Executive (French speaker) | Remote - Ireland | location: Remote - Ireland
@@ -4674,16 +4658,18 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://job-boards.greenhouse.io/twilio/jobs/8469226
 - **twilio**: Senior Strategic Account Executive (Central EMEA) | Remote - United Kingdom | location: Remote - United Kingdom
   https://job-boards.greenhouse.io/twilio/jobs/8405811
+- **twilio**: Senior Strategic Account Executive, ISV | Remote - US | location: Remote - US
+  https://job-boards.greenhouse.io/twilio/jobs/8486557
 - **twilio**: Sr. Customer Success Manager | Remote - US | location: Remote - US
   https://job-boards.greenhouse.io/twilio/jobs/8447684
 - **twilio**: Strategic Account Excecutive | Remote - Mexico | location: Remote - Mexico
   https://job-boards.greenhouse.io/twilio/jobs/8076981
-- **twilio**: Strategic Account Executive | Remote - US | location: Remote - US
-  https://job-boards.greenhouse.io/twilio/jobs/8411656
 - **twilio**: Strategic Account Executive | Remote - United Kingdom | location: Remote - United Kingdom
   https://job-boards.greenhouse.io/twilio/jobs/8160532
 - **twilio**: Strategic Account Executive | Remote - Australia | location: Remote - Australia
   https://job-boards.greenhouse.io/twilio/jobs/8330326
+- **twilio**: Strategic Account Executive | Remote - US | location: Remote - US
+  https://job-boards.greenhouse.io/twilio/jobs/8411656
 - **twilio**: Strategic Account Executive | Remote - Japan | location: Remote - Japan
   https://job-boards.greenhouse.io/twilio/jobs/8350289
 - **twilio**: Strategic Account Executive 4 | Remote - US | location: Remote - US
@@ -4738,8 +4724,6 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://www.wiz.io/careers/job/4712009006/:title?gh_jid=4712009006
 - **wizinc**: Enterprise Account Executive | Tel Aviv | location: Tel Aviv
   https://www.wiz.io/careers/job/4663668006/:title?gh_jid=4663668006
-- **wizinc**: Enterprise Account Executive, Brazil | Remote - Brazil | location: Remote - Brazil
-  https://www.wiz.io/careers/job/4692215006/:title?gh_jid=4692215006
 - **wizinc**: Enterprise Account Executive, Toronto | Toronto, Ontario | location: Toronto, Ontario
   https://www.wiz.io/careers/job/4733656006/:title?gh_jid=4733656006
 - **wizinc**: Federal Account Executive | Washington, D.C. | location: Washington, D.C.
@@ -4752,8 +4736,6 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://www.wiz.io/careers/job/4684255006/:title?gh_jid=4684255006
 - **wizinc**: Mid-Enterprise Account Executive - West India | Mumbai, India | location: Mumbai, India
   https://www.wiz.io/careers/job/4685271006/:title?gh_jid=4685271006
-- **wizinc**: Mid-Enterprise Account Executive, Brazil | Remote - Brazil | location: Remote - Brazil
-  https://www.wiz.io/careers/job/4718860006/:title?gh_jid=4718860006
 - **wizinc**: Regional Partner Manager | Remote - Japan | location: Remote - Japan
   https://www.wiz.io/careers/job/4685263006/:title?gh_jid=4685263006
 - **workato**: Account Executive | Tokyo, Japan | location: Tokyo, Japan
@@ -4761,45 +4743,43 @@ Title matched a sales style role but the location rule rejected it. Read these f
 - **workato**: Account Manager | New York, New York | location: New York, New York
   https://www.workato.com/careers?gh_jid=8731391002#open-roles
 - **workato**: Chief Strategic Architect | London, United Kingdom | location: London, United Kingdom
-  https://www.workato.com/careers?gh_jid=8687306002#open-roles
-- **workato**: Chief Strategic Architect | London, United Kingdom | location: London, United Kingdom
   https://www.workato.com/careers?gh_jid=8619069002#open-roles
-- **workato**: Commercial Account Executive | San Francisco, California | location: San Francisco, California
-  https://www.workato.com/careers?gh_jid=8901398002#open-roles
+- **workato**: Chief Strategic Architect | London, United Kingdom | location: London, United Kingdom
+  https://www.workato.com/careers?gh_jid=8687306002#open-roles
 - **workato**: Director, Product Management (Platform, Security & Enterprise Readiness) | Palo Alto, California | location: Palo Alto, California
   https://www.workato.com/careers?gh_jid=8497003002#open-roles
 - **workato**: Embedded Account Executive | Palo Alto, California | location: Palo Alto, California
-  https://www.workato.com/careers?gh_jid=8758668002#open-roles
-- **workato**: Embedded Account Executive | Palo Alto, California | location: Palo Alto, California
   https://www.workato.com/careers?gh_jid=8935884002#open-roles
-- **workato**: Enterprise Account Executive | Amsterdam, Netherlands | location: Amsterdam, Netherlands
-  https://www.workato.com/careers?gh_jid=8924701002#open-roles
-- **workato**: Enterprise Account Executive | Singapore | location: Singapore
-  https://www.workato.com/careers?gh_jid=8204080002#open-roles
+- **workato**: Embedded Account Executive | Palo Alto, California | location: Palo Alto, California
+  https://www.workato.com/careers?gh_jid=8758668002#open-roles
 - **workato**: Enterprise Account Executive | Sydney, Australia | location: Sydney, Australia
   https://www.workato.com/careers?gh_jid=8716940002#open-roles
+- **workato**: Enterprise Account Executive | Singapore | location: Singapore
+  https://www.workato.com/careers?gh_jid=8204080002#open-roles
+- **workato**: Enterprise Account Executive | Amsterdam, Netherlands | location: Amsterdam, Netherlands
+  https://www.workato.com/careers?gh_jid=8924701002#open-roles
 - **workato**: Enterprise Account Executive | Sydney, Australia | location: Sydney, Australia
   https://www.workato.com/careers?gh_jid=8924712002#open-roles
 - **workato**: Global Account Director | Tokyo, Japan | location: Tokyo, Japan
   https://www.workato.com/careers?gh_jid=8720210002#open-roles
-- **workato**: Partner Sales Manager | Seoul, South Korea | location: Seoul, South Korea
-  https://www.workato.com/careers?gh_jid=8568182002#open-roles
 - **workato**: Partner Sales Manager | Tokyo, Japan | location: Tokyo, Japan
   https://www.workato.com/careers?gh_jid=8627710002#open-roles
+- **workato**: Partner Sales Manager | Seoul, South Korea | location: Seoul, South Korea
+  https://www.workato.com/careers?gh_jid=8568182002#open-roles
 - **workato**: Senior Account Executive | Tokyo, Japan | location: Tokyo, Japan
   https://www.workato.com/careers?gh_jid=8924845002#open-roles
-- **workato**: Senior Embedded Account Executive | Denver, Colorado | location: Denver, Colorado
-  https://www.workato.com/careers?gh_jid=8619377002#open-roles
 - **workato**: Senior Embedded Account Executive | Palo Alto, California | location: Palo Alto, California
   https://www.workato.com/careers?gh_jid=8893688002#open-roles
+- **workato**: Senior Embedded Account Executive | Denver, Colorado | location: Denver, Colorado
+  https://www.workato.com/careers?gh_jid=8619377002#open-roles
 - **wrike**:  Scale Customer Success Manager  | Bangalore | location: Bangalore
   https://job-boards.greenhouse.io/wrike/jobs/4520878005
-- **wrike**: Account Manager L4 | Prague | location: Prague
-  https://job-boards.greenhouse.io/wrike/jobs/4762488005
-- **wrike**: Account Manager L4 | Ireland - Remote | location: Ireland - Remote
-  https://job-boards.greenhouse.io/wrike/jobs/4762490005
 - **wrike**: Account Manager L4  - DACH | Ireland - Remote | location: Ireland - Remote
   https://job-boards.greenhouse.io/wrike/jobs/4692015005
+- **wrike**: Account Manager L4 (Italian) | Prague | location: Prague
+  https://job-boards.greenhouse.io/wrike/jobs/4762488005
+- **wrike**: Account Manager L4 (Italian) | Ireland - Remote | location: Ireland - Remote
+  https://job-boards.greenhouse.io/wrike/jobs/4762490005
 - **wrike**: Account Manager L4 - DACH | Prague | location: Prague
   https://job-boards.greenhouse.io/wrike/jobs/4692007005
 - **wrike**: Customer Success Manager  | Prague | location: Prague
@@ -4812,8 +4792,6 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://job-boards.greenhouse.io/wrike/jobs/4725613005
 - **wrike**: Sr. Partner Manager | Singapore | location: Singapore
   https://job-boards.greenhouse.io/wrike/jobs/4736573005
-- **wrike**: Strategic Account Executive 7 | US - Remote | location: US - Remote
-  https://job-boards.greenhouse.io/wrike/jobs/4652994005
 - **wrike**: Strategic Account Executive 8 | US - Remote | location: US - Remote
   https://job-boards.greenhouse.io/wrike/jobs/4745689005
 - **yext**: Director, Enterprise Sales | London, UK | location: London, UK
@@ -4859,9 +4837,9 @@ Title matched a sales style role but the location rule rejected it. Read these f
 - **zscaler**: Account Executive, Commercial - Tampa | Remote - Florida, USA | location: Remote - Florida, USA
   https://job-boards.greenhouse.io/zscaler/jobs/5312523007
 - **zscaler**: Account Executive, Enterprise | Tokyo, JPN | location: Tokyo, JPN
-  https://job-boards.greenhouse.io/zscaler/jobs/5251772007
-- **zscaler**: Account Executive, Enterprise | Tokyo, JPN | location: Tokyo, JPN
   https://job-boards.greenhouse.io/zscaler/jobs/5233183007
+- **zscaler**: Account Executive, Enterprise | Tokyo, JPN | location: Tokyo, JPN
+  https://job-boards.greenhouse.io/zscaler/jobs/5251772007
 - **zscaler**: Account Executive, Enterprise | Tokyo, JPN | location: Tokyo, JPN
   https://job-boards.greenhouse.io/zscaler/jobs/5251774007
 - **zscaler**: Account Executive, Majors | Mumbai, IND | location: Mumbai, IND
@@ -4869,13 +4847,15 @@ Title matched a sales style role but the location rule rejected it. Read these f
 - **zscaler**: Account Executive, Majors (製造業) | Tokyo, JPN | location: Tokyo, JPN
   https://job-boards.greenhouse.io/zscaler/jobs/5216531007
 - **zscaler**: Account Executive, Majors（製造業） | Tokyo, JPN | location: Tokyo, JPN
-  https://job-boards.greenhouse.io/zscaler/jobs/5164504007
-- **zscaler**: Account Executive, Majors（製造業） | Tokyo, JPN | location: Tokyo, JPN
   https://job-boards.greenhouse.io/zscaler/jobs/5119845007
+- **zscaler**: Account Executive, Majors（製造業） | Tokyo, JPN | location: Tokyo, JPN
+  https://job-boards.greenhouse.io/zscaler/jobs/5164504007
 - **zscaler**: Commercial Account Executive | Melbourne, AUS | location: Melbourne, AUS
   https://job-boards.greenhouse.io/zscaler/jobs/5301465007
-- **zscaler**: Commercial Account Executive  | France - Update Location; Ville de Paris, FRA | location: France - Update Location; Ville de Paris, FRA
+- **zscaler**: Commercial Account Executive  | Ville de Paris, FRA | location: Ville de Paris, FRA
   https://job-boards.greenhouse.io/zscaler/jobs/5296727007
+- **zscaler**: Commercial Account Executive  | France - Update Location | location: France - Update Location
+  https://job-boards.greenhouse.io/zscaler/jobs/5322016007
 - **zscaler**: Commercial Account Executive, UK/I  | City of London Corporation, GBR | location: City of London Corporation, GBR
   https://job-boards.greenhouse.io/zscaler/jobs/5230417007
 - **zscaler**: Key Account Sales Executive, (CAC40 account) | France - Update Location; Ville de Paris, FRA | location: France - Update Location; Ville de Paris, FRA
@@ -4890,23 +4870,23 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://job-boards.greenhouse.io/zscaler/jobs/5261047007
 - **zscaler**: Renewals Account Manager | Remote - Singapore | location: Remote - Singapore
   https://job-boards.greenhouse.io/zscaler/jobs/5284098007
-- **zscaler**: Sales Account Executive - Enterprise | Remote - Arizona, USA; Remote - Colorado, USA | location: Remote - Arizona, USA; Remote - Colorado, USA
-  https://job-boards.greenhouse.io/zscaler/jobs/5290470007
 - **zscaler**: Sales Account Executive - Enterprise | Netherlands - Update Location | location: Netherlands - Update Location
   https://job-boards.greenhouse.io/zscaler/jobs/5291487007
+- **zscaler**: Sales Account Executive - Enterprise | Remote - Arizona, USA; Remote - Colorado, USA | location: Remote - Arizona, USA; Remote - Colorado, USA
+  https://job-boards.greenhouse.io/zscaler/jobs/5290470007
 - **zscaler**: Sales Account Executive - Enterprise  | Remote - USA | location: Remote - USA
   https://job-boards.greenhouse.io/zscaler/jobs/4656399007
-- **zscaler**: Sales Account Executive - Majors | Remote - Arizona, USA | location: Remote - Arizona, USA
-  https://job-boards.greenhouse.io/zscaler/jobs/5316686007
 - **zscaler**: Sales Account Executive - Majors | Remote - USA | location: Remote - USA
   https://job-boards.greenhouse.io/zscaler/jobs/4662814007
-- **zscaler**: Sales Account Executive -Public Sector | Netherlands - Update Location | location: Netherlands - Update Location
+- **zscaler**: Sales Account Executive - Majors | Remote - Arizona, USA | location: Remote - Arizona, USA
+  https://job-boards.greenhouse.io/zscaler/jobs/5316686007
+- **zscaler**: Sales Account Executive -Public Sector | Remote - Netherlands | location: Remote - Netherlands
   https://job-boards.greenhouse.io/zscaler/jobs/5318982007
 - **zscaler**: Sales Account Executive 2 - Enterprise | Remote - Netherlands | location: Remote - Netherlands
   https://job-boards.greenhouse.io/zscaler/jobs/5189009007
 - **zscaler**: Sales Account Executive 2 - Enterprise | Remote - Mexico | location: Remote - Mexico
   https://job-boards.greenhouse.io/zscaler/jobs/5320736007
-- **zscaler**: Sales Account Executive 2 - Enterprise | France - Update Location; Ville de Paris, FRA | location: France - Update Location; Ville de Paris, FRA
+- **zscaler**: Sales Account Executive 2 - Enterprise | Ville de Paris, FRA | location: Ville de Paris, FRA
   https://job-boards.greenhouse.io/zscaler/jobs/5301030007
 - **zscaler**: Sales Account Executive, Enterprise UK | City of London Corporation, GBR | location: City of London Corporation, GBR
   https://job-boards.greenhouse.io/zscaler/jobs/5251674007
