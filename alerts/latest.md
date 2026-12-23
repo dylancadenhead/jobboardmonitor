@@ -1,24 +1,22 @@
-# Board scan 2026-12-22
+# Board scan 2026-12-23
 
-Boards checked: 116 of 121. Postings read: 15529. Title matches kept: 453. New: 7. Closed: 14.
+Boards checked: 116 of 121. Postings read: 15479. Title matches kept: 446. New: 6. Closed: 14.
 
-## New since last run (7)
-- **jfrog**: Strategic Account Executive, New Logo | germany, posted 2026-12-22
-  https://join.jfrog.com/job/?job=8505972&gh_jid=8505972
-- **mollie**: Junior Account Executive - In Person Payments (m/w/d) | Munich, posted 2026-12-21
-  https://jobs.ashbyhq.com/mollie/7faa1fd4-ccfc-4205-9134-a7d49496ee28
-- **purestorage**: Account Director GSI, (Kyndryl) | Remote, Germany, posted 2026-12-21
-  https://job-boards.greenhouse.io/purestorage/jobs/8496502
-- **samsara**: Regional Sales Director, Enterprise Select (Southeast)  | Remote - KY, posted 2026-01-21 (generic remote or EMEA, confirm Spain on the job page)
-  https://www.samsara.com/company/careers/roles/7554866?gh_jid=7554866
-- **samsara**: Regional Sales Director, Enterprise Select (Southeast)  | Remote - TN, posted 2026-01-21 (generic remote or EMEA, confirm Spain on the job page)
-  https://www.samsara.com/company/careers/roles/7554859?gh_jid=7554859
-- **samsara**: Regional Sales Director, Enterprise Select (Southeast)  | Remote - FL, posted 2026-01-21 (generic remote or EMEA, confirm Spain on the job page)
-  https://www.samsara.com/company/careers/roles/7554864?gh_jid=7554864
-- **zscaler**: Sales Account Executive 3 - Majors | Madrid, ESP, posted 2026-12-22
-  https://job-boards.greenhouse.io/zscaler/jobs/5330420007
+## New since last run (6)
+- **clickhouse**: Commercial Account Executive - Switzerland and Austria | Germany (remote), posted 2026-12-22
+  https://jobs.ashbyhq.com/clickhouse/5e4c9ed6-545d-4c18-aaf6-659cf27174ba
+- **clickhouse**: Enterprise Account Executive - Denmark | Denmark (remote), posted 2026-12-22 (generic remote or EMEA, confirm Spain on the job page)
+  https://jobs.ashbyhq.com/clickhouse/16b96ca8-b2a7-4fdb-9e59-f289edcd3a23
+- **datadog**: Major Account Manager | Chile, Remote; Colombia, Remote, posted 2026-12-22 (generic remote or EMEA, confirm Spain on the job page)
+  https://careers.datadoghq.com/detail/8369424/?gh_jid=8369424
+- **qualtrics**: L6-Manager, Customer Success | Remote - Florida, posted 2026-12-22 (generic remote or EMEA, confirm Spain on the job page)
+  https://www.qualtrics.com/careers/us/en/job/8496719?gh_jid=8496719
+- **rubrik**: Channel Sales Manager - NJ/PA | Remote - New Jersey / Philadelphia, PA, posted 2026-12-22 (generic remote or EMEA, confirm Spain on the job page)
+  https://www.rubrik.com/company/careers/departments/job.8382781?gh_jid=8382781
+- **rubrik**: Channel Sales Manager - Nashville, TN / Alabama | Remote - Nashville, TN, posted 2026-12-22 (generic remote or EMEA, confirm Spain on the job page)
+  https://www.rubrik.com/company/careers/departments/job.8382779?gh_jid=8382779
 
-## Still open (446)
+## Still open (440)
 - **1password**: Account Executive Enterprise DACH | Germany (remote), posted 2026-09-29
   https://jobs.ashbyhq.com/1password/17daeab3-9eb2-439c-88d3-91afd8dd2c63
 - **6sense**: Business Solutions Partner - Enterprise AI | Costa Rica, Remote, posted 2026-10-29
@@ -101,10 +99,10 @@ Boards checked: 116 of 121. Postings read: 15529. Title matches kept: 453. New: 
   https://jobs.ashbyhq.com/Ashby/50edd021-cc90-48aa-916a-aead552e4d4f
 - **bitwarden**: Public Sector - Account Executive | Remote, U.S., posted 2026-11-16
   https://bitwarden.com/careers/8202682003/?gh_jid=8202682003
-- **braze**: Account Executive - Open Application | Munich, posted 2026-08-19
-  https://job-boards.greenhouse.io/braze/jobs/8141353
 - **braze**: Account Executive - Open Application | Berlin, posted 2026-08-19
   https://job-boards.greenhouse.io/braze/jobs/8131994
+- **braze**: Account Executive - Open Application | Munich, posted 2026-08-19
+  https://job-boards.greenhouse.io/braze/jobs/8141353
 - **braze**: Account Executive, Enterprise | Berlin, posted 2026-11-17
   https://job-boards.greenhouse.io/braze/jobs/8306114
 - **braze**: Account Executive, Strategic Enterprise | Berlin, posted 2026-12-18
@@ -137,10 +135,10 @@ Boards checked: 116 of 121. Postings read: 15529. Title matches kept: 453. New: 
   https://job-boards.greenhouse.io/canonical/jobs/7440248
 - **celonis**: (Strategic) Account Executive - Retail / CPG | Munich, Germany, posted 2026-10-13
   https://job-boards.greenhouse.io/celonis/jobs/8004218003?gh_jid=8004218003
-- **celonis**: Account Executive - Cross Industries | Zürich, Switzerland, posted 2026-11-18
-  https://job-boards.greenhouse.io/celonis/jobs/8042632003?gh_jid=8042632003
 - **celonis**: Account Executive - Cross Industries | Remote, Switzerland, posted 2026-11-18
   https://job-boards.greenhouse.io/celonis/jobs/8208041003?gh_jid=8208041003
+- **celonis**: Account Executive - Cross Industries | Zürich, Switzerland, posted 2026-11-18
+  https://job-boards.greenhouse.io/celonis/jobs/8042632003?gh_jid=8042632003
 - **celonis**: Account Executive - Public Sector Germany  | Munich, Germany, posted 2026-12-01
   https://job-boards.greenhouse.io/celonis/jobs/8197517003?gh_jid=8197517003
 - **celonis**: Account Executive - Public Sector Germany  | Remote, Germany, Berlin, posted 2026-12-01
@@ -159,10 +157,10 @@ Boards checked: 116 of 121. Postings read: 15529. Title matches kept: 453. New: 
   https://job-boards.greenhouse.io/celonis/jobs/8042640003?gh_jid=8042640003
 - **celonis**: Principal Enterprise Architect | Zürich, Switzerland, posted 2026-11-16
   https://job-boards.greenhouse.io/celonis/jobs/8205462003?gh_jid=8205462003
-- **celonis**: Principal Enterprise Architect - AI & Cloud Integrations | Munich, Germany, posted 2026-09-29
-  https://job-boards.greenhouse.io/celonis/jobs/7800468003?gh_jid=7800468003
 - **celonis**: Principal Enterprise Architect - AI & Cloud Integrations | Madrid, Spain, posted 2026-11-20
   https://job-boards.greenhouse.io/celonis/jobs/8210402003?gh_jid=8210402003
+- **celonis**: Principal Enterprise Architect - AI & Cloud Integrations | Munich, Germany, posted 2026-09-29
+  https://job-boards.greenhouse.io/celonis/jobs/7800468003?gh_jid=7800468003
 - **celonis**: Strategic Account Executive - Manufacturing | Zürich, Switzerland, posted 2026-09-22
   https://job-boards.greenhouse.io/celonis/jobs/7988891003?gh_jid=7988891003
 - **celonis**: Strategic Account Executive - Manufacturing | Remote, Switzerland, posted 2026-09-22
@@ -295,10 +293,10 @@ Boards checked: 116 of 121. Postings read: 15529. Title matches kept: 453. New: 
   https://job-boards.greenhouse.io/gitlab/jobs/8936142002
 - **gitlab**: Strategic Account Executive - Spain  | Remote, Spain, posted 2026-11-11
   https://job-boards.greenhouse.io/gitlab/jobs/8936156002
-- **grafanalabs**: Commercial Account Executive, Growth | Remote | Germany | Germany (Remote), posted 2026-11-17
-  https://job-boards.greenhouse.io/grafanalabs/jobs/6263996004
 - **grafanalabs**: Regional Sales Director, Growth (Germany) | Germany (Remote), posted 2026-12-04
   https://job-boards.greenhouse.io/grafanalabs/jobs/6267105004
+- **harvey**:  Enterprise Customer Success Manager | Dallas (remote), posted 2026-11-02
+  https://jobs.ashbyhq.com/harvey/2aaa1dab-b27a-4f4d-b4ac-ca8886d37411
 - **harvey**: Account Executive, DACH | Munich (remote), posted 2026-10-07
   https://jobs.ashbyhq.com/harvey/c34ee114-fd2d-4507-9888-711397e037bd
 - **harvey**: Account Executive, Enterprise | Dubai (remote), posted 2026-12-09
@@ -327,14 +325,16 @@ Boards checked: 116 of 121. Postings read: 15529. Title matches kept: 453. New: 
   https://job-boards.greenhouse.io/intercom/jobs/8400631
 - **jfrog**: Strategic Account Executive | Remote, Germany, posted 2026-07-16
   https://join.jfrog.com/job/?job=8045681&gh_jid=8045681
+- **jfrog**: Strategic Account Executive, New Logo | germany, posted 2026-12-22
+  https://join.jfrog.com/job/?job=8505972&gh_jid=8505972
 - **jobandtalent**: ES - Account Executive | Barcelona, ES, posted 2026-10-23
   https://jobs.lever.co/jobandtalent/f8e6206c-bca6-40c7-ad95-b1826dccc547
+- **klaviyo**: Account Executive - Medium Enterprise, Southern  | Madrid, ES, posted 2026-12-18
+  https://www.klaviyo.com/careers/jobs/8237785003?gh_jid=8237785003
 - **klaviyo**: Account Executive, Mid Enteprise - Central Europe | Munich, DE, posted 2026-11-16
   https://www.klaviyo.com/careers/jobs/8203993003?gh_jid=8203993003
 - **klaviyo**: Large Enterprise, Account Executive | Munich, DE, posted 2026-10-15
   https://www.klaviyo.com/careers/jobs/8019632003?gh_jid=8019632003
-- **klaviyo**: PIPELINE - Mid-Enterprise Account Executive | Madrid, ES, posted 2026-12-18
-  https://www.klaviyo.com/careers/jobs/8237785003?gh_jid=8237785003
 - **kong**: Commercial Account Executive DACH | Germany (remote), posted 2026-12-09
   https://jobs.ashbyhq.com/kong/2549c2dc-0e37-4c43-bb73-017fa95463c2
 - **kong**: Enterprise Account Executive | Dubai, United Arab Emirates (remote), posted 2026-09-16
@@ -369,18 +369,20 @@ Boards checked: 116 of 121. Postings read: 15529. Title matches kept: 453. New: 
   https://jobs.lever.co/malt/bcfd6974-34a6-4a49-aaf0-6e627a9a3f03
 - **malt**: Key Account Manager - Global Accounts DACH | Munich, posted 2026-10-22
   https://jobs.lever.co/malt/7de2a832-d765-4c8b-9f48-966417a9c227
+- **mollie**: Junior Account Executive - In Person Payments (m/w/d) | Munich, posted 2026-12-21
+  https://jobs.ashbyhq.com/mollie/7faa1fd4-ccfc-4205-9134-a7d49496ee28
 - **mollie**: Partner Manager Digital Agencies - Iberia | Madrid/Barcelona (remote), posted 2026-10-14
   https://jobs.ashbyhq.com/mollie/f383de79-f6d7-4167-8fcf-7bf68913fc80
 - **mongodb**: Account Executive, Growth | Zurich, posted 2025-10-07
   https://www.mongodb.com/careers/job/?gh_jid=7217822
 - **mongodb**: Enterprise Account Executive, AI Natives | Berlin; Frankfurt; Munich, posted 2026-08-31
   https://www.mongodb.com/careers/job/?gh_jid=8147945
-- **mongodb**: Enterprise Account Executive, Growth | Zurich, posted 2025-09-03
-  https://www.mongodb.com/careers/job/?gh_jid=7217805
-- **mongodb**: Enterprise Account Executive, Growth | Frankfurt, posted 2025-04-29
-  https://www.mongodb.com/careers/job/?gh_jid=6848268
 - **mongodb**: Enterprise Account Executive, Growth | Berlin; Frankfurt, posted 2026-05-27
   https://www.mongodb.com/careers/job/?gh_jid=7219021
+- **mongodb**: Enterprise Account Executive, Growth | Frankfurt, posted 2025-04-29
+  https://www.mongodb.com/careers/job/?gh_jid=6848268
+- **mongodb**: Enterprise Account Executive, Growth | Zurich, posted 2025-09-03
+  https://www.mongodb.com/careers/job/?gh_jid=7217805
 - **mongodb**: Strategic Customer Success Manager (Expression Of Interest) | Frankfurt; Munich, posted 2026-09-08
   https://www.mongodb.com/careers/job/?gh_jid=8153218
 - **moss**: (Senior) Account Executive, DACH (f/m/d) | Munich, posted 2026-11-17
@@ -431,8 +433,6 @@ Boards checked: 116 of 121. Postings read: 15529. Title matches kept: 453. New: 
   https://jobs.ashbyhq.com/n8n/00cff9dc-f7fc-4f71-836f-ce68acf5fb71
 - **n8n**: Strategic Account Executive DACH | Germany; Hungary; Portugal; Austria; Slovakia; Czech Republic; United Kingdom; Spain (remote), posted 2026-11-25
   https://jobs.ashbyhq.com/n8n/e38fc9a1-7ad8-4b6e-891e-e6941079c6d4
-- **n8n**: Strategic Customer Success Manager (DACH) - Remote | Germany; Norway; Estonia; Slovenia; Hungary; Portugal; Poland; Austria; Finland; Albania; Slovakia; Ireland; Bulgaria; Denmark; Belgium; Czech Republic; United Kingdom; Croatia; Spain; Greece (remote), posted 2026-12-04
-  https://jobs.ashbyhq.com/n8n/40093b9a-979c-478a-b5b2-dda3860f4b9a
 - **netskope**: Director, Regional Sales  | Switzerland, posted 2026-04-29
   https://www.netskope.com/company/careers/open-positions/?gh_jid=7865634
 - **netskope**: Director, Regional Sales  | Austria, posted 2026-04-29
@@ -449,28 +449,18 @@ Boards checked: 116 of 121. Postings read: 15529. Title matches kept: 453. New: 
   https://jobs.ashbyhq.com/notion/6ba79c2f-1f18-49b6-acaa-53100e105556
 - **okta**: Enterprise Account Executive | Texas Remote, posted 2026-12-03
   https://www.okta.com/company/careers/job-listing/?gh_jid=8439439
-- **okta**: Enterprise Account Executive | Tennessee Remote, posted 2026-06-23
-  https://www.okta.com/company/careers/job-listing/?gh_jid=8022189
 - **okta**: Enterprise Account Executive, West | California Remote, posted 2026-11-13
   https://www.okta.com/company/careers/job-listing/?gh_jid=8354795
 - **okta**: Regional Sales Manager (Bay Area) | California Remote, posted 2026-11-18
   https://www.okta.com/company/careers/job-listing/?gh_jid=8398418
-- **okta**: Senior Manager, Customer Success | Germany, posted 2026-12-11
-  https://www.okta.com/company/careers/job-listing/?gh_jid=8472712
-- **okta**: Strategic Account Executive | Minnesota Remote, posted 2026-10-16
-  https://www.okta.com/company/careers/job-listing/?gh_jid=8289604
 - **okta**: Strategic Account Executive | Texas Remote, posted 2026-11-18
   https://www.okta.com/company/careers/job-listing/?gh_jid=8397952
 - **okta**: Strategic Account Executive | Massachusetts Remote, posted 2026-12-16
   https://www.okta.com/company/careers/job-listing/?gh_jid=8488176
 - **okta**: Strategic Account Executive | Florida Remote, posted 2026-12-16
   https://www.okta.com/company/careers/job-listing/?gh_jid=8496426
-- **okta**: Strategic Account Executive  | California Remote, posted 2026-10-16
-  https://www.okta.com/company/careers/job-listing/?gh_jid=8289576
 - **onetrust**: Account Executive, Enterprise | Munich, Germany, posted 2026-12-01
   https://job-boards.greenhouse.io/onetrust/jobs/8413878
-- **onetrust**: Sales Manager (UKI) | Madrid, Spain, posted 2026-12-14
-  https://job-boards.greenhouse.io/onetrust/jobs/8476629
 - **onetrust**: Senior Sales Manager (DACH) | Madrid, Spain, posted 2026-12-17
   https://job-boards.greenhouse.io/onetrust/jobs/8497821
 - **openai**: Account Director, Digital Native | Seoul, South Korea (remote), posted 2026-08-21
@@ -507,8 +497,6 @@ Boards checked: 116 of 121. Postings read: 15529. Title matches kept: 453. New: 
   https://jobs.ashbyhq.com/openai/125db0ea-d5e1-4c49-bc1a-e6ffc8ea71ff
 - **openai**: Strategic Partnerships Manager, Korea | Seoul, South Korea (remote), posted 2026-10-22
   https://jobs.ashbyhq.com/openai/25c2d971-56b4-43c2-8d17-8e168d45add5
-- **parloa**: Enterprise Account Executive - Turkey | Turkey Remote, posted 2026-03-02
-  https://jobs.ashbyhq.com/parloa/b7e7a010-6b0f-4f74-98ff-c35605c5ea13
 - **parloa**: Senior Enterprise Engagement Manager - CEE | Berlin, posted 2026-08-21
   https://jobs.ashbyhq.com/parloa/712431eb-e8f0-41c8-8170-e141d929f640
 - **parloa**: Senior Partnerships Sales Manager (Eastern Europe) | Germany Remote; Munich; Berlin, posted 2026-10-06
@@ -591,6 +579,8 @@ Boards checked: 116 of 121. Postings read: 15529. Title matches kept: 453. New: 
   https://jobs.ashbyhq.com/pleo/2ae24646-244d-47af-84be-975c184a1db5
 - **pleo**: Customer Success Manager (Nordics) | Copenhagen (remote), posted 2026-12-14
   https://jobs.ashbyhq.com/pleo/b01854dc-24c7-401b-8b04-97a9789265e1
+- **purestorage**: Account Director GSI, (Kyndryl) | Remote, Germany, posted 2026-12-21
+  https://job-boards.greenhouse.io/purestorage/jobs/8496502
 - **purestorage**: Account Director, Global Systems Integrators (Metca) | Remote, UAE, posted 2026-12-18
   https://job-boards.greenhouse.io/purestorage/jobs/8496591
 - **purestorage**: Account Executive,  Executive (San Diego) | Remote, California, posted 2026-12-15
@@ -635,16 +625,12 @@ Boards checked: 116 of 121. Postings read: 15529. Title matches kept: 453. New: 
   https://job-boards.greenhouse.io/purestorage/jobs/8446765
 - **purestorage**: Account Executive, Federal (Intelligence Community) | Remote, Virginia, posted 2026-09-24
   https://job-boards.greenhouse.io/purestorage/jobs/8226648
-- **purestorage**: Account Executive, Higher Education (Rockies) | Remote, Colorado; Remote, Wyoming, posted 2026-10-14
-  https://job-boards.greenhouse.io/purestorage/jobs/8282194
 - **purestorage**: Account Executive, Higher Education (Texas) | Remote, Texas, posted 2026-11-25
   https://job-boards.greenhouse.io/purestorage/jobs/8416917
 - **purestorage**: Account Executive, Portworx (Federal Civilian) | Remote, Maryland; Remote, Virginia; Remote, Washington D.C., posted 2026-12-17
   https://job-boards.greenhouse.io/purestorage/jobs/8487943
 - **purestorage**: Account Executive, SLED (MN/WI) | Remote, Minnesota; Remote, Wisconsin, posted 2026-12-15
   https://job-boards.greenhouse.io/purestorage/jobs/8486310
-- **purestorage**: Account Executive, SLED (TOLA) | Remote, Oklahoma, posted 2026-08-03
-  https://job-boards.greenhouse.io/purestorage/jobs/8103422
 - **purestorage**: Account Executive, Strategic Commercial Accounts (Retail & Consumer Goods) - Spain | Madrid, Spain, posted 2026-12-17
   https://job-boards.greenhouse.io/purestorage/jobs/8402141
 - **purestorage**: Cloud Native Architect, Strategic Accounts (EMEA) | Remote, France; Remote, Germany; Remote, Netherlands; Remote, United Kingdom, posted 2026-11-17
@@ -691,24 +677,24 @@ Boards checked: 116 of 121. Postings read: 15529. Title matches kept: 453. New: 
   https://www.qualtrics.com/careers/us/en/job/8064430?gh_jid=8064430
 - **qualtrics**: Account Executive - Munich | Munich, Germany, posted 2026-04-24
   https://www.qualtrics.com/careers/us/en/job/7843052?gh_jid=7843052
-- **qualtrics**: Enterprise Account Executive, DACH | Germany (Remote), posted 2026-06-09
-  https://www.qualtrics.com/careers/us/en/job/7985713?gh_jid=7985713
 - **qualtrics**: Enterprise Account Executive, DACH | Munich, Germany, posted 2026-06-09
   https://www.qualtrics.com/careers/us/en/job/7992401?gh_jid=7992401
-- **rubrik**: Account Executive, Named - Germany | Stuttgart, Baden-Württemberg, Germany, posted 2026-11-12
-  https://www.rubrik.com/company/careers/departments/job.8382696?gh_jid=8382696
+- **qualtrics**: Enterprise Account Executive, DACH | Germany (Remote), posted 2026-06-09
+  https://www.qualtrics.com/careers/us/en/job/7985713?gh_jid=7985713
 - **rubrik**: Account Executive, Named - Germany | Leipzig, Saxony, Germany, posted 2026-11-12
   https://www.rubrik.com/company/careers/departments/job.8382717?gh_jid=8382717
-- **rubrik**: Account Executive, Named - Germany | Hamburg, Germany, posted 2026-11-12
-  https://www.rubrik.com/company/careers/departments/job.8382716?gh_jid=8382716
-- **rubrik**: Account Executive, Named - Germany | Frankfurt, Hesse, Germany, posted 2026-10-13
-  https://www.rubrik.com/company/careers/departments/job.8105674?gh_jid=8105674
 - **rubrik**: Account Executive, Named - Germany | Munich, Bavaria, Germany, posted 2026-11-12
   https://www.rubrik.com/company/careers/departments/job.8382682?gh_jid=8382682
 - **rubrik**: Account Executive, Named - Germany | Dusseldorf, North Rhine-Westphalia, Germany, posted 2026-11-12
   https://www.rubrik.com/company/careers/departments/job.8382689?gh_jid=8382689
+- **rubrik**: Account Executive, Named - Germany | Stuttgart, Baden-Württemberg, Germany, posted 2026-11-12
+  https://www.rubrik.com/company/careers/departments/job.8382696?gh_jid=8382696
 - **rubrik**: Account Executive, Named - Germany | Berlin, Germany, posted 2026-11-12
   https://www.rubrik.com/company/careers/departments/job.8382713?gh_jid=8382713
+- **rubrik**: Account Executive, Named - Germany | Hamburg, Germany, posted 2026-11-12
+  https://www.rubrik.com/company/careers/departments/job.8382716?gh_jid=8382716
+- **rubrik**: Account Executive, Named - Germany | Frankfurt, Hesse, Germany, posted 2026-10-13
+  https://www.rubrik.com/company/careers/departments/job.8105674?gh_jid=8105674
 - **rubrik**: Account Executive, Product Sales Specialist (SAAS) - DACH | Germany, Remote, posted 2026-11-27
   https://www.rubrik.com/company/careers/departments/job.8365198?gh_jid=8365198
 - **rubrik**: Account Executive, Product Sales Specialist (Unstructured Data) - DACH  | Germany, Remote, posted 2026-11-24
@@ -717,8 +703,6 @@ Boards checked: 116 of 121. Postings read: 15529. Title matches kept: 453. New: 
   https://www.rubrik.com/company/careers/departments/job.8385531?gh_jid=8385531
 - **rubrik**: Account Executive, Sales Specialist (Cloud) - DACH  | Germany, Remote, posted 2026-12-01
   https://www.rubrik.com/company/careers/departments/job.8385801?gh_jid=8385801
-- **rubrik**: Channel Sales Manager - Nashville, TN Region | Remote - Nashville, TN, posted 2026-11-30
-  https://www.rubrik.com/company/careers/departments/job.8382771?gh_jid=8382771
 - **rubrik**: GSI Account Executive - LTM/HCL | Remote - New Jersey, posted 2026-11-24
   https://www.rubrik.com/company/careers/departments/job.8385640?gh_jid=8385640
 - **rubrik**: MSP Account Executive - DACH | Germany, Remote, posted 2026-11-26
@@ -729,14 +713,12 @@ Boards checked: 116 of 121. Postings read: 15529. Title matches kept: 453. New: 
   https://www.samsara.com/company/careers/roles/8162024?gh_jid=8162024
 - **samsara**: Account Executive, Commercial ( West) | Remote - CO; Remote - GA; Remote - UT, posted 2026-10-28
   https://www.samsara.com/company/careers/roles/8331538?gh_jid=8331538
-- **samsara**: Core Account Executive - DACH | Remote - Germany, posted 2026-11-24
-  https://www.samsara.com/company/careers/roles/8395114?gh_jid=8395114
 - **samsara**: Core Enterprise Account Executive MST- Remote | Remote - AZ; Remote - CO; Remote - UT, posted 2026-10-26
   https://www.samsara.com/company/careers/roles/8325428?gh_jid=8325428
-- **samsara**: Core Enterprise Account Executive Midwest | Remote - OH; Remote - OK, posted 2026-10-26
-  https://www.samsara.com/company/careers/roles/8325433?gh_jid=8325433
 - **samsara**: Core Enterprise Account Executive Midwest | Remote - AL, posted 2026-10-26
   https://www.samsara.com/company/careers/roles/8325434?gh_jid=8325434
+- **samsara**: Core Enterprise Account Executive Midwest | Remote - OH; Remote - OK, posted 2026-10-26
+  https://www.samsara.com/company/careers/roles/8325433?gh_jid=8325433
 - **samsara**: Core Enterprise Account Executive PST - Remote | Remote - CA; Remote - NV; Remote - OR; Remote - WA, posted 2026-10-26
   https://www.samsara.com/company/careers/roles/8325427?gh_jid=8325427
 - **samsara**: Core Enterprise Account Executive TOLA  | Remote - TX, posted 2026-10-26
@@ -757,6 +739,12 @@ Boards checked: 116 of 121. Postings read: 15529. Title matches kept: 453. New: 
   https://www.samsara.com/company/careers/roles/8325483?gh_jid=8325483
 - **samsara**: Public Sector Major Account Executive | Remote - AZ; Remote - CA; Remote - NY; Remote - TX, posted 2026-10-26
   https://www.samsara.com/company/careers/roles/8325481?gh_jid=8325481
+- **samsara**: Regional Sales Director, Enterprise Select (Southeast)  | Remote - KY, posted 2026-01-21
+  https://www.samsara.com/company/careers/roles/7554866?gh_jid=7554866
+- **samsara**: Regional Sales Director, Enterprise Select (Southeast)  | Remote - TN, posted 2026-01-21
+  https://www.samsara.com/company/careers/roles/7554859?gh_jid=7554859
+- **samsara**: Regional Sales Director, Enterprise Select (Southeast)  | Remote - FL, posted 2026-01-21
+  https://www.samsara.com/company/careers/roles/7554864?gh_jid=7554864
 - **samsara**: Select Major Account Executive (CST) | Remote - GA; Remote - OH; Remote - TX; Remote - WI, posted 2026-10-26
   https://www.samsara.com/company/careers/roles/8325440?gh_jid=8325440
 - **samsara**: Select Major Account Executive (EST) | Remote - CT; Remote - MA; Remote - NH; Remote - NJ; Remote - NY; Remote - PA; Remote - PA Metro; Remote - RI, posted 2026-06-01
@@ -767,20 +755,20 @@ Boards checked: 116 of 121. Postings read: 15529. Title matches kept: 453. New: 
   https://www.samsara.com/company/careers/roles/8325410?gh_jid=8325410
 - **samsara**: Specialist Seller - Enterprise Select -(AI Products) | Remote - CA; Remote - NC, posted 2026-10-26
   https://www.samsara.com/company/careers/roles/8325411?gh_jid=8325411
-- **samsara**: Specialist Seller, Enterprise Core (AI Products) | Remote - DC, posted 2026-06-04
-  https://www.samsara.com/company/careers/roles/7982336?gh_jid=7982336
 - **samsara**: Specialist Seller, Enterprise Core (AI Products) | Remote - NY, posted 2026-06-04
   https://www.samsara.com/company/careers/roles/7982331?gh_jid=7982331
-- **samsara**: Specialist Seller, Enterprise Core (Tracking Label) | Remote - AZ; Remote - NY; Remote - TX, posted 2026-10-26
-  https://www.samsara.com/company/careers/roles/8325407?gh_jid=8325407
+- **samsara**: Specialist Seller, Enterprise Core (AI Products) | Remote - DC, posted 2026-06-04
+  https://www.samsara.com/company/careers/roles/7982336?gh_jid=7982336
 - **samsara**: Specialist Seller, Enterprise Core (Tracking Label) | Remote - CA; Remote - NC, posted 2026-10-26
   https://www.samsara.com/company/careers/roles/8325409?gh_jid=8325409
+- **samsara**: Specialist Seller, Enterprise Core (Tracking Label) | Remote - AZ; Remote - NY; Remote - TX, posted 2026-10-26
+  https://www.samsara.com/company/careers/roles/8325407?gh_jid=8325407
 - **samsara**: Sr. Customer Success Strategy Manager, New Products | Remote - SF Bay Area, posted 2026-10-20
   https://www.samsara.com/company/careers/roles/8300580?gh_jid=8300580
-- **samsara**: Sr. Manager, Enterprise Customer Success - Select | Remote - AZ; Remote - FL; Remote - GA; Remote - PA; Remote - TX, posted 2026-12-15
-  https://www.samsara.com/company/careers/roles/8384752?gh_jid=8384752
 - **samsara**: Sr. Manager, Enterprise Customer Success - Select | Remote - AZ; Remote - FL; Remote - GA; Remote - PA; Remote - TX, posted 2026-03-11
   https://www.samsara.com/company/careers/roles/7702368?gh_jid=7702368
+- **samsara**: Sr. Manager, Enterprise Customer Success - Select | Remote - AZ; Remote - FL; Remote - GA; Remote - PA; Remote - TX, posted 2026-12-15
+  https://www.samsara.com/company/careers/roles/8384752?gh_jid=8384752
 - **samsara**: Strategic Customer Success Manager - US Public Sector | Remote - AZ; Remote - Dallas; Remote - FL; Remote - GA; Remote - Houston; Remote - PA; Remote - TX, posted 2026-09-24
   https://www.samsara.com/company/careers/roles/8220469?gh_jid=8220469
 - **sierra**: Enterprise Sales Director, Spain | Madrid, posted 2026-04-28
@@ -841,8 +829,6 @@ Boards checked: 116 of 121. Postings read: 15529. Title matches kept: 453. New: 
   https://sumup.com/careers/positions/8905233002?gh_jid=8905233002
 - **sumup**: Team Lead Account Manager - German Market | Barcelona, Barcelona, Spain, posted 2026-04-23
   https://sumup.com/careers/positions/8520346002?gh_jid=8520346002
-- **sumup**: Team Lead Account Manager - High Value Merchants | Barcelona, Barcelona, Spain, posted 2026-12-02
-  https://sumup.com/careers/positions/8968296002?gh_jid=8968296002
 - **supabase**:  Account Executive (German-Speaking) | Remote, EMEA; Europe, posted 2026-08-26
   https://jobs.ashbyhq.com/supabase/a069c886-1107-408e-88b4-e1aa8d33d4bc
 - **supabase**: Account Executive (ASEAN) | Remote, Global, posted 2026-11-10
@@ -879,8 +865,6 @@ Boards checked: 116 of 121. Postings read: 15529. Title matches kept: 453. New: 
   https://jobs.ashbyhq.com/vanta/ffc75064-fbdc-4cd1-bf0e-a4ace20dce81
 - **vanta**: Account Executive, Enterprise | Remote U.S., posted 2026-09-21
   https://jobs.ashbyhq.com/vanta/ef741fff-829e-4a9b-bca3-932f414db957
-- **vanta**: Account Executive, Federal | Remote U.S., posted 2026-10-26
-  https://jobs.ashbyhq.com/vanta/cecaa30a-37a2-42aa-980e-ca44db8fdb34
 - **vercel**:  Majors Account Executive, DACH | Remote - Germany, posted 2026-04-10
   https://job-boards.greenhouse.io/vercel/jobs/5848322004
 - **vercel**: Account Executive, Commercial | Remote - Germany, posted 2026-10-22
@@ -907,40 +891,42 @@ Boards checked: 116 of 121. Postings read: 15529. Title matches kept: 453. New: 
   https://job-boards.greenhouse.io/zscaler/jobs/5312757007
 - **zscaler**: Sales Account Executive  Enterprise- Expansion | Remote - Germany, posted 2026-12-01
   https://job-boards.greenhouse.io/zscaler/jobs/5301028007
-- **zscaler**: Senior Partner Sales Specialist | Remote - Indonesia, posted 2026-12-07
-  https://job-boards.greenhouse.io/zscaler/jobs/5314631007
+- **zscaler**: Sales Account Executive 3 - Majors | Madrid, ESP, posted 2026-12-22
+  https://job-boards.greenhouse.io/zscaler/jobs/5330420007
 - **zscaler**: Senior Partner Sales Specialist | Remote - Thailand, posted 2026-12-02
   https://job-boards.greenhouse.io/zscaler/jobs/5312088007
+- **zscaler**: Senior Partner Sales Specialist | Remote - Indonesia, posted 2026-12-07
+  https://job-boards.greenhouse.io/zscaler/jobs/5314631007
 
 ## Closed since last run (14)
-- **airwallex**: Account Executive, Outbound Team 1, SME & Growth, CN | CN - Hangzhou; CN - Wenzhou; CN - Fuzhou; CN - Yiwu; CN - Ningbo; CN - Zhengzhou; CN - Xiamen (remote), posted 2025-03-10
-  https://jobs.ashbyhq.com/airwallex/9a87615c-17d7-4b94-b2ad-fb1e72c74e74
-- **anaplan**: Enterprise Account Executive, FSI | Munich, Germany, posted 2026-07-17
-  https://job-boards.greenhouse.io/anaplan/jobs/8486398002
-- **anaplan**: Enterprise Account Executive, Switzerland | Zurich, Switzerland, posted 2026-12-08
-  https://job-boards.greenhouse.io/anaplan/jobs/8968030002
-- **databricks**: Strategic Core Account Executive - Automotive | Baden-Württemberg, Germany, posted 2026-10-22
-  https://databricks.com/company/careers/open-positions/job?gh_jid=8903089002
-- **databricks**: Strategic Core Account Executive - Automotive/OEM | Munich, Germany, posted 2026-07-30
-  https://databricks.com/company/careers/open-positions/job?gh_jid=8656210002
-- **databricks**: Strategic Enterprise Account Executive | Remote - Ohio, posted 2026-12-07
-  https://databricks.com/company/careers/open-positions/job?gh_jid=8956726002
-- **elastic**: Public Sector Account Executive | Austria, posted 2026-11-03
-  https://jobs.elastic.co/jobs?gh_jid=8336443&gh_jid=8336443
-- **elevenlabs**: Enterprise Account Executive - Chile | Chile; Argentina (remote), posted 2026-09-22
-  https://jobs.ashbyhq.com/ElevenLabs/91dd600a-d0dd-4a75-a53d-f59aa9855626
-- **n8n**: Enterprise Sales Leader, DACH | Germany; Austria (remote), posted 2026-11-25
-  https://jobs.ashbyhq.com/n8n/5daace5d-cc5c-49f0-92cf-bd3bbe5dc4e6
-- **onetrust**: Manager Enterprise and Strategic - Iberia  | Madrid, Spain, posted 2026-11-18
-  https://job-boards.greenhouse.io/onetrust/jobs/8330585
-- **openai**: Greenfield Startups, Account Director | Bangalore - Remote, posted 2026-11-24
-  https://jobs.ashbyhq.com/openai/c233b365-dcda-4104-b6c1-793cf20c2b1b
-- **vanta**: Account Executive, LatAm (Brazil) | Remote U.S., posted 2026-11-12
-  https://jobs.ashbyhq.com/vanta/ec34a1ac-787a-4799-84ee-c22d8e239ba5
-- **zscaler**: Commercial Account Executive  | Remote - South Africa, posted 2026-10-07
-  https://job-boards.greenhouse.io/zscaler/jobs/5243580007
-- **zscaler**: Regional Director, Enterprise | Remote - Germany, posted 2026-09-15
-  https://job-boards.greenhouse.io/zscaler/jobs/5231506007
+- **grafanalabs**: Commercial Account Executive, Growth | Remote | Germany | Germany (Remote), posted 2026-11-17
+  https://job-boards.greenhouse.io/grafanalabs/jobs/6263996004
+- **n8n**: Strategic Customer Success Manager (DACH) - Remote | Germany; Norway; Estonia; Slovenia; Hungary; Portugal; Poland; Austria; Finland; Albania; Slovakia; Ireland; Bulgaria; Denmark; Belgium; Czech Republic; United Kingdom; Croatia; Spain; Greece (remote), posted 2026-12-04
+  https://jobs.ashbyhq.com/n8n/40093b9a-979c-478a-b5b2-dda3860f4b9a
+- **okta**: Enterprise Account Executive | Tennessee Remote, posted 2026-06-23
+  https://www.okta.com/company/careers/job-listing/?gh_jid=8022189
+- **okta**: Senior Manager, Customer Success | Germany, posted 2026-12-11
+  https://www.okta.com/company/careers/job-listing/?gh_jid=8472712
+- **okta**: Strategic Account Executive | Minnesota Remote, posted 2026-10-16
+  https://www.okta.com/company/careers/job-listing/?gh_jid=8289604
+- **okta**: Strategic Account Executive  | California Remote, posted 2026-10-16
+  https://www.okta.com/company/careers/job-listing/?gh_jid=8289576
+- **onetrust**: Sales Manager (UKI) | Madrid, Spain, posted 2026-12-14
+  https://job-boards.greenhouse.io/onetrust/jobs/8476629
+- **parloa**: Enterprise Account Executive - Turkey | Turkey Remote, posted 2026-03-02
+  https://jobs.ashbyhq.com/parloa/b7e7a010-6b0f-4f74-98ff-c35605c5ea13
+- **purestorage**: Account Executive, Higher Education (Rockies) | Remote, Colorado; Remote, Wyoming, posted 2026-10-14
+  https://job-boards.greenhouse.io/purestorage/jobs/8282194
+- **purestorage**: Account Executive, SLED (TOLA) | Remote, Oklahoma, posted 2026-08-03
+  https://job-boards.greenhouse.io/purestorage/jobs/8103422
+- **rubrik**: Channel Sales Manager - Nashville, TN Region | Remote - Nashville, TN, posted 2026-11-30
+  https://www.rubrik.com/company/careers/departments/job.8382771?gh_jid=8382771
+- **samsara**: Core Account Executive - DACH | Remote - Germany, posted 2026-11-24
+  https://www.samsara.com/company/careers/roles/8395114?gh_jid=8395114
+- **sumup**: Team Lead Account Manager - High Value Merchants | Barcelona, Barcelona, Spain, posted 2026-12-02
+  https://sumup.com/careers/positions/8968296002?gh_jid=8968296002
+- **vanta**: Account Executive, Federal | Remote U.S., posted 2026-10-26
+  https://jobs.ashbyhq.com/vanta/cecaa30a-37a2-42aa-980e-ca44db8fdb34
 
 ## Boards that failed (5)
 - greenhouse/parloa: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/
