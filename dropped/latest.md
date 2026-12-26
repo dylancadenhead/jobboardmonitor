@@ -1,4 +1,4 @@
-# Dropped on location 2026-12-25
+# Dropped on location 2026-12-26
 
 Title matched a sales style role but the location rule rejected it. Read these for near misses (for example a role that allows remote Spain).
 
@@ -34,20 +34,20 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://job-boards.greenhouse.io/adyen/jobs/8145128
 - **adyen**: Account Manager (Affirmative Action for Black Community) | São Paulo | location: São Paulo
   https://job-boards.greenhouse.io/adyen/jobs/7128210
-- **adyen**: Enterprise Account Manager | Stockholm | location: Stockholm
-  https://job-boards.greenhouse.io/adyen/jobs/8145968
-- **adyen**: Enterprise Account Manager | San Francisco | location: San Francisco
-  https://job-boards.greenhouse.io/adyen/jobs/6762094
+- **adyen**: Enterprise Account Manager | São Paulo | location: São Paulo
+  https://job-boards.greenhouse.io/adyen/jobs/7095302
+- **adyen**: Enterprise Account Manager | Tokyo | location: Tokyo
+  https://job-boards.greenhouse.io/adyen/jobs/8284254
 - **adyen**: Enterprise Account Manager | Amsterdam | location: Amsterdam
   https://job-boards.greenhouse.io/adyen/jobs/6762133
 - **adyen**: Enterprise Account Manager | New York | location: New York
   https://job-boards.greenhouse.io/adyen/jobs/6762275
-- **adyen**: Enterprise Account Manager | São Paulo | location: São Paulo
-  https://job-boards.greenhouse.io/adyen/jobs/7095302
+- **adyen**: Enterprise Account Manager | Stockholm | location: Stockholm
+  https://job-boards.greenhouse.io/adyen/jobs/8145968
 - **adyen**: Enterprise Account Manager | Sydney | location: Sydney
   https://job-boards.greenhouse.io/adyen/jobs/8410886
-- **adyen**: Enterprise Account Manager | Tokyo | location: Tokyo
-  https://job-boards.greenhouse.io/adyen/jobs/8284254
+- **adyen**: Enterprise Account Manager | San Francisco | location: San Francisco
+  https://job-boards.greenhouse.io/adyen/jobs/6762094
 - **adyen**: Enterprise Account Manager | Paris | location: Paris
   https://job-boards.greenhouse.io/adyen/jobs/8213260
 - **adyen**: Enterprise Account Manager, Adyen for Platforms | New York | location: New York
@@ -614,34 +614,34 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://bitwarden.com/careers/7820709003/?gh_jid=7820709003
 - **braze**:  Account Executive, Retail Scale | Austin | location: Austin
   https://job-boards.greenhouse.io/braze/jobs/8097434
-- **braze**: Account Executive - Open Application | Paris | location: Paris
-  https://job-boards.greenhouse.io/braze/jobs/8131999
 - **braze**: Account Executive - Open Application | New York City | location: New York City
   https://job-boards.greenhouse.io/braze/jobs/7954008
+- **braze**: Account Executive - Open Application | Paris | location: Paris
+  https://job-boards.greenhouse.io/braze/jobs/8131999
 - **braze**: Account Executive - Open Application | London | location: London
   https://job-boards.greenhouse.io/braze/jobs/8131983
 - **braze**: Account Executive, Emerging Enterprise | London | location: London
   https://job-boards.greenhouse.io/braze/jobs/8170786
 - **braze**: Account Executive, Emerging Enterprise | London | location: London
   https://job-boards.greenhouse.io/braze/jobs/8469637
-- **braze**: Account Executive, Enterprise | London | location: London
-  https://job-boards.greenhouse.io/braze/jobs/8186090
 - **braze**: Account Executive, Enterprise | Austin | location: Austin
   https://job-boards.greenhouse.io/braze/jobs/8079491
 - **braze**: Account Executive, Enterprise | Chicago | location: Chicago
   https://job-boards.greenhouse.io/braze/jobs/8079476
-- **braze**: Account Executive, Enterprise | Tokyo | location: Tokyo
-  https://job-boards.greenhouse.io/braze/jobs/7984560
 - **braze**: Account Executive, Enterprise | San Francisco | location: San Francisco
   https://job-boards.greenhouse.io/braze/jobs/8079453
+- **braze**: Account Executive, Enterprise | London | location: London
+  https://job-boards.greenhouse.io/braze/jobs/8186090
 - **braze**: Account Executive, Enterprise | New York City | location: New York City
   https://job-boards.greenhouse.io/braze/jobs/8072802
+- **braze**: Account Executive, Enterprise | Tokyo | location: Tokyo
+  https://job-boards.greenhouse.io/braze/jobs/7984560
 - **braze**: Account Executive, Enterprise (South Africa Market) | Paris | location: Paris
   https://job-boards.greenhouse.io/braze/jobs/8147280
-- **braze**: Account Executive, Enterprise - Financial Services | Sydney | location: Sydney
-  https://job-boards.greenhouse.io/braze/jobs/8284843
 - **braze**: Account Executive, Enterprise - Financial Services | Remote - Australia | location: Remote - Australia
   https://job-boards.greenhouse.io/braze/jobs/8415902
+- **braze**: Account Executive, Enterprise - Financial Services | Sydney | location: Sydney
+  https://job-boards.greenhouse.io/braze/jobs/8284843
 - **braze**: Account Executive, Retail Scale | New York City | location: New York City
   https://job-boards.greenhouse.io/braze/jobs/8097447
 - **braze**: Account Executive, Retail Scale | San Francisco | location: San Francisco
@@ -656,40 +656,34 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://job-boards.greenhouse.io/braze/jobs/8079466
 - **braze**: Account Executive, Scale - Mexico and Central America | Mexico | location: Mexico
   https://job-boards.greenhouse.io/braze/jobs/8336954
+- **braze**: Account Executive, Scale, MEGS | San Francisco | location: San Francisco
+  https://job-boards.greenhouse.io/braze/jobs/8180540
 - **braze**: Account Executive, Scale, MEGS | New York City | location: New York City
   https://job-boards.greenhouse.io/braze/jobs/8180534
 - **braze**: Account Executive, Scale, MEGS | Chicago | location: Chicago
   https://job-boards.greenhouse.io/braze/jobs/8157337
-- **braze**: Account Executive, Scale, MEGS | San Francisco | location: San Francisco
-  https://job-boards.greenhouse.io/braze/jobs/8180540
 - **braze**: Account Executive, Scale, MEGS | Austin | location: Austin
   https://job-boards.greenhouse.io/braze/jobs/8180530
 - **braze**: Account Executive, Strategic Enterprise | London | location: London
   https://job-boards.greenhouse.io/braze/jobs/8442870
-- **braze**: Account Manager, Emerging Enterprise | Austin | location: Austin
-  https://job-boards.greenhouse.io/braze/jobs/8212006
-- **braze**: Account Manager, Emerging Enterprise | Chicago | location: Chicago
-  https://job-boards.greenhouse.io/braze/jobs/8209139
 - **braze**: Account Manager, Emerging Enterprise | New York City | location: New York City
   https://job-boards.greenhouse.io/braze/jobs/8211991
+- **braze**: Account Manager, Emerging Enterprise | Austin | location: Austin
+  https://job-boards.greenhouse.io/braze/jobs/8212006
 - **braze**: Account Manager, Emerging Enterprise | San Francisco | location: San Francisco
   https://job-boards.greenhouse.io/braze/jobs/8212005
+- **braze**: Account Manager, Emerging Enterprise | Chicago | location: Chicago
+  https://job-boards.greenhouse.io/braze/jobs/8209139
 - **braze**: Account Manager, Enterprise - Open Application | London | location: London
   https://job-boards.greenhouse.io/braze/jobs/8438237
-- **braze**: Account Manager, Strategic | New York City | location: New York City
-  https://job-boards.greenhouse.io/braze/jobs/8122074
-- **braze**: Account Manager, Strategic | Los Angeles | location: Los Angeles
-  https://job-boards.greenhouse.io/braze/jobs/8439193
-- **braze**: Account Manager, Strategic | Indianapolis | location: Indianapolis
-  https://job-boards.greenhouse.io/braze/jobs/8439189
-- **braze**: Account Manager, Strategic | Dallas | location: Dallas
-  https://job-boards.greenhouse.io/braze/jobs/8439188
 - **braze**: Account Manager, Strategic | San Francisco | location: San Francisco
   https://job-boards.greenhouse.io/braze/jobs/8439169
-- **braze**: Account Manager, Strategic | Washington, D.C. | location: Washington, D.C.
-  https://job-boards.greenhouse.io/braze/jobs/8439198
 - **braze**: Account Manager, Strategic | Boston | location: Boston
   https://job-boards.greenhouse.io/braze/jobs/8439187
+- **braze**: Account Manager, Strategic | Indianapolis | location: Indianapolis
+  https://job-boards.greenhouse.io/braze/jobs/8439189
+- **braze**: Account Manager, Strategic | Los Angeles | location: Los Angeles
+  https://job-boards.greenhouse.io/braze/jobs/8439193
 - **braze**: Account Manager, Strategic | Atlanta | location: Atlanta
   https://job-boards.greenhouse.io/braze/jobs/8439182
 - **braze**: Account Manager, Strategic | Chicago | location: Chicago
@@ -698,28 +692,34 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://job-boards.greenhouse.io/braze/jobs/8439197
 - **braze**: Account Manager, Strategic | Austin | location: Austin
   https://job-boards.greenhouse.io/braze/jobs/8439172
+- **braze**: Account Manager, Strategic | Washington, D.C. | location: Washington, D.C.
+  https://job-boards.greenhouse.io/braze/jobs/8439198
+- **braze**: Account Manager, Strategic | Dallas | location: Dallas
+  https://job-boards.greenhouse.io/braze/jobs/8439188
+- **braze**: Account Manager, Strategic | New York City | location: New York City
+  https://job-boards.greenhouse.io/braze/jobs/8122074
 - **braze**: Account Manager, Strategic | Portland | location: Portland
   https://job-boards.greenhouse.io/braze/jobs/8448373
-- **braze**: Customer Account Executive, Strategic Enterprise | San Francisco | location: San Francisco
-  https://job-boards.greenhouse.io/braze/jobs/8285499
 - **braze**: Customer Account Executive, Strategic Enterprise | Austin | location: Austin
   https://job-boards.greenhouse.io/braze/jobs/8285481
+- **braze**: Customer Account Executive, Strategic Enterprise | Chicago | location: Chicago
+  https://job-boards.greenhouse.io/braze/jobs/8407769
+- **braze**: Customer Account Executive, Strategic Enterprise | San Francisco | location: San Francisco
+  https://job-boards.greenhouse.io/braze/jobs/8285499
 - **braze**: Customer Account Executive, Strategic Enterprise | New York City | location: New York City
   https://job-boards.greenhouse.io/braze/jobs/8285494
 - **braze**: Customer Account Executive, Strategic Enterprise | Austin | location: Austin
   https://job-boards.greenhouse.io/braze/jobs/8386157
 - **braze**: Customer Account Executive, Strategic Enterprise | Chicago | location: Chicago
-  https://job-boards.greenhouse.io/braze/jobs/8407769
-- **braze**: Customer Account Executive, Strategic Enterprise | Chicago | location: Chicago
   https://job-boards.greenhouse.io/braze/jobs/8146089
 - **braze**: Customer Success Manager I, Scale | Bucharest | location: Bucharest
   https://job-boards.greenhouse.io/braze/jobs/8484670
+- **braze**: Director, Customer Success, Enterprise | New York City | location: New York City
+  https://job-boards.greenhouse.io/braze/jobs/8164546
 - **braze**: Director, Customer Success, Enterprise | Chicago | location: Chicago
   https://job-boards.greenhouse.io/braze/jobs/8164569
 - **braze**: Director, Customer Success, Enterprise | Austin | location: Austin
   https://job-boards.greenhouse.io/braze/jobs/8164560
-- **braze**: Director, Customer Success, Enterprise | New York City | location: New York City
-  https://job-boards.greenhouse.io/braze/jobs/8164546
 - **braze**: Director, Customer Success, Enterprise | San Francisco | location: San Francisco
   https://job-boards.greenhouse.io/braze/jobs/8162066
 - **braze**: Enterprise Account Executive | London | location: London
@@ -736,90 +736,90 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://job-boards.greenhouse.io/braze/jobs/8286853
 - **braze**: Partner Account Director: Deloitte | Austin | location: Austin
   https://job-boards.greenhouse.io/braze/jobs/8122380
-- **braze**: Partner Account Director: Deloitte | New York City | location: New York City
-  https://job-boards.greenhouse.io/braze/jobs/8110410
 - **braze**: Partner Account Director: Deloitte | Chicago | location: Chicago
   https://job-boards.greenhouse.io/braze/jobs/8122381
+- **braze**: Partner Account Director: Deloitte | New York City | location: New York City
+  https://job-boards.greenhouse.io/braze/jobs/8110410
 - **braze**: Partner Sales Director, Industry | Chicago | location: Chicago
   https://job-boards.greenhouse.io/braze/jobs/8406499
 - **braze**: Partner Sales Director, Industry | San Francisco | location: San Francisco
   https://job-boards.greenhouse.io/braze/jobs/8406496
-- **braze**: Partner Sales Director, Industry | New York City | location: New York City
-  https://job-boards.greenhouse.io/braze/jobs/8402433
 - **braze**: Partner Sales Director, Industry | Austin | location: Austin
   https://job-boards.greenhouse.io/braze/jobs/8406504
-- **braze**: Partner Sales Manager, Venture Capital | San Francisco | location: San Francisco
-  https://job-boards.greenhouse.io/braze/jobs/8350801
-- **braze**: Partner Sales Manager, Venture Capital | New York City | location: New York City
-  https://job-boards.greenhouse.io/braze/jobs/8350782
-- **braze**: Partner Sales Manager, Venture Capital | Austin | location: Austin
-  https://job-boards.greenhouse.io/braze/jobs/8324642
+- **braze**: Partner Sales Director, Industry | New York City | location: New York City
+  https://job-boards.greenhouse.io/braze/jobs/8402433
 - **braze**: Partner Sales Manager, Venture Capital | Chicago | location: Chicago
   https://job-boards.greenhouse.io/braze/jobs/8350806
-- **braze**: Principal I, Strategic AI Sales | Austin | location: Austin
-  https://job-boards.greenhouse.io/braze/jobs/8509840
-- **braze**: Principal I, Strategic AI Sales | Washington, D.C. | location: Washington, D.C.
-  https://job-boards.greenhouse.io/braze/jobs/8509898
+- **braze**: Partner Sales Manager, Venture Capital | Austin | location: Austin
+  https://job-boards.greenhouse.io/braze/jobs/8324642
+- **braze**: Partner Sales Manager, Venture Capital | New York City | location: New York City
+  https://job-boards.greenhouse.io/braze/jobs/8350782
+- **braze**: Partner Sales Manager, Venture Capital | San Francisco | location: San Francisco
+  https://job-boards.greenhouse.io/braze/jobs/8350801
 - **braze**: Principal I, Strategic AI Sales | Seattle | location: Seattle
   https://job-boards.greenhouse.io/braze/jobs/8509897
-- **braze**: Principal I, Strategic AI Sales | Portland | location: Portland
-  https://job-boards.greenhouse.io/braze/jobs/8509896
-- **braze**: Principal I, Strategic AI Sales | Los Angeles | location: Los Angeles
-  https://job-boards.greenhouse.io/braze/jobs/8509893
-- **braze**: Principal I, Strategic AI Sales | Indianapolis | location: Indianapolis
-  https://job-boards.greenhouse.io/braze/jobs/8509892
-- **braze**: Principal I, Strategic AI Sales | Denver | location: Denver
-  https://job-boards.greenhouse.io/braze/jobs/8509890
-- **braze**: Principal I, Strategic AI Sales | Dallas | location: Dallas
-  https://job-boards.greenhouse.io/braze/jobs/8509853
-- **braze**: Principal I, Strategic AI Sales | Boston | location: Boston
-  https://job-boards.greenhouse.io/braze/jobs/8509852
-- **braze**: Principal I, Strategic AI Sales | Atlanta | location: Atlanta
-  https://job-boards.greenhouse.io/braze/jobs/8509850
-- **braze**: Principal I, Strategic AI Sales | Chicago | location: Chicago
-  https://job-boards.greenhouse.io/braze/jobs/8509843
-- **braze**: Principal I, Strategic AI Sales | San Francisco | location: San Francisco
-  https://job-boards.greenhouse.io/braze/jobs/8509837
 - **braze**: Principal I, Strategic AI Sales | New York City | location: New York City
   https://job-boards.greenhouse.io/braze/jobs/8509505
-- **braze**: Sales Director, Emerging Enterprise | New York City | location: New York City
-  https://job-boards.greenhouse.io/braze/jobs/8498887
+- **braze**: Principal I, Strategic AI Sales | San Francisco | location: San Francisco
+  https://job-boards.greenhouse.io/braze/jobs/8509837
+- **braze**: Principal I, Strategic AI Sales | Austin | location: Austin
+  https://job-boards.greenhouse.io/braze/jobs/8509840
+- **braze**: Principal I, Strategic AI Sales | Chicago | location: Chicago
+  https://job-boards.greenhouse.io/braze/jobs/8509843
+- **braze**: Principal I, Strategic AI Sales | Atlanta | location: Atlanta
+  https://job-boards.greenhouse.io/braze/jobs/8509850
+- **braze**: Principal I, Strategic AI Sales | Boston | location: Boston
+  https://job-boards.greenhouse.io/braze/jobs/8509852
+- **braze**: Principal I, Strategic AI Sales | Dallas | location: Dallas
+  https://job-boards.greenhouse.io/braze/jobs/8509853
+- **braze**: Principal I, Strategic AI Sales | Denver | location: Denver
+  https://job-boards.greenhouse.io/braze/jobs/8509890
+- **braze**: Principal I, Strategic AI Sales | Indianapolis | location: Indianapolis
+  https://job-boards.greenhouse.io/braze/jobs/8509892
+- **braze**: Principal I, Strategic AI Sales | Los Angeles | location: Los Angeles
+  https://job-boards.greenhouse.io/braze/jobs/8509893
+- **braze**: Principal I, Strategic AI Sales | Portland | location: Portland
+  https://job-boards.greenhouse.io/braze/jobs/8509896
+- **braze**: Principal I, Strategic AI Sales | Washington, D.C. | location: Washington, D.C.
+  https://job-boards.greenhouse.io/braze/jobs/8509898
 - **braze**: Sales Director, Emerging Enterprise | San Francisco | location: San Francisco
   https://job-boards.greenhouse.io/braze/jobs/8509603
+- **braze**: Sales Director, Emerging Enterprise | New York City | location: New York City
+  https://job-boards.greenhouse.io/braze/jobs/8498887
 - **braze**: Sales Director, Emerging Enterprise | Chicago | location: Chicago
   https://job-boards.greenhouse.io/braze/jobs/8509600
-- **braze**: Senior Account Executive, Strategic Enterprise MEGS | Chicago | location: Chicago
-  https://job-boards.greenhouse.io/braze/jobs/8171477
 - **braze**: Senior Account Executive, Strategic Enterprise MEGS | Austin | location: Austin
   https://job-boards.greenhouse.io/braze/jobs/8171470
-- **braze**: Senior Account Executive, Strategic Enterprise MEGS | San Francisco | location: San Francisco
-  https://job-boards.greenhouse.io/braze/jobs/8171465
+- **braze**: Senior Account Executive, Strategic Enterprise MEGS | Chicago | location: Chicago
+  https://job-boards.greenhouse.io/braze/jobs/8171477
 - **braze**: Senior Account Executive, Strategic Enterprise MEGS | New York City | location: New York City
   https://job-boards.greenhouse.io/braze/jobs/8140005
+- **braze**: Senior Account Executive, Strategic Enterprise MEGS | San Francisco | location: San Francisco
+  https://job-boards.greenhouse.io/braze/jobs/8171465
 - **braze**: Senior Customer Success Manager | Tokyo | location: Tokyo
   https://job-boards.greenhouse.io/braze/jobs/8327012
 - **braze**: Senior Customer Success Manager, Enterprise | New York City | location: New York City
   https://job-boards.greenhouse.io/braze/jobs/8394001
-- **braze**: Senior Customer Success Manager, Enterprise | San Francisco | location: San Francisco
-  https://job-boards.greenhouse.io/braze/jobs/8407568
 - **braze**: Senior Customer Success Manager, Enterprise | Chicago | location: Chicago
   https://job-boards.greenhouse.io/braze/jobs/8407572
+- **braze**: Senior Customer Success Manager, Enterprise | San Francisco | location: San Francisco
+  https://job-boards.greenhouse.io/braze/jobs/8407568
 - **braze**: Senior Customer Success Manager, Enterprise | Sydney | location: Sydney
   https://job-boards.greenhouse.io/braze/jobs/8417915
 - **braze**: Senior Customer Success Manager, Enterprise | Austin | location: Austin
   https://job-boards.greenhouse.io/braze/jobs/8407570
-- **braze**: Senior Partner Account Director - Technology Partnerships - AWS | Chicago | location: Chicago
-  https://job-boards.greenhouse.io/braze/jobs/8145903
-- **braze**: Senior Partner Account Director - Technology Partnerships - AWS | New York City | location: New York City
-  https://job-boards.greenhouse.io/braze/jobs/8115092
 - **braze**: Senior Partner Account Director - Technology Partnerships - AWS | Seattle | location: Seattle
   https://job-boards.greenhouse.io/braze/jobs/8329145
-- **braze**: Senior Partner Account Director - Technology Partnerships - AWS | Denver | location: Denver
-  https://job-boards.greenhouse.io/braze/jobs/8331540
+- **braze**: Senior Partner Account Director - Technology Partnerships - AWS | Chicago | location: Chicago
+  https://job-boards.greenhouse.io/braze/jobs/8145903
 - **braze**: Senior Partner Account Director - Technology Partnerships - AWS | San Francisco | location: San Francisco
   https://job-boards.greenhouse.io/braze/jobs/8145908
 - **braze**: Senior Partner Account Director - Technology Partnerships - AWS | Austin | location: Austin
   https://job-boards.greenhouse.io/braze/jobs/8145911
+- **braze**: Senior Partner Account Director - Technology Partnerships - AWS | Denver | location: Denver
+  https://job-boards.greenhouse.io/braze/jobs/8331540
+- **braze**: Senior Partner Account Director - Technology Partnerships - AWS | New York City | location: New York City
+  https://job-boards.greenhouse.io/braze/jobs/8115092
 - **braze**: Sr. Customer Account Executive, Mexico and Central America | Mexico City | location: Mexico City
   https://job-boards.greenhouse.io/braze/jobs/8365280
 - **braze**: Support Account Manager | Sydney | location: Sydney
@@ -2404,10 +2404,10 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://www.kaseya.com/careers/jobs/id/6285367004/?gh_jid=6285367004
 - **kaseya**: Strategic Account Manager | Miami, FL | location: Miami, FL
   https://www.kaseya.com/careers/jobs/id/6232136004/?gh_jid=6232136004
-- **klaviyo**: Account Executive, Mid-Enterprise | Denver, CO | location: Denver, CO
-  https://www.klaviyo.com/careers/jobs/7624149003?gh_jid=7624149003
 - **klaviyo**: Account Executive, Mid-Enterprise | Boston, MA | location: Boston, MA
   https://www.klaviyo.com/careers/jobs/7624146003?gh_jid=7624146003
+- **klaviyo**: Account Executive, Mid-Enterprise | Denver, CO | location: Denver, CO
+  https://www.klaviyo.com/careers/jobs/7624149003?gh_jid=7624149003
 - **klaviyo**: Account Executive, Northern Europe - Mid Enterprise | London, UK | location: London, UK
   https://www.klaviyo.com/careers/jobs/8002960003?gh_jid=8002960003
 - **klaviyo**: Account Executive- Mid Enterprise  | Singapore | location: Singapore
@@ -2426,40 +2426,40 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://www.klaviyo.com/careers/jobs/8215627003?gh_jid=8215627003
 - **klaviyo**: Customer Growth Account Executive, Commercial | Denver, CO | location: Denver, CO
   https://www.klaviyo.com/careers/jobs/7583995003?gh_jid=7583995003
-- **klaviyo**: Customer Growth Account Executive, Commercial | Boston, MA | location: Boston, MA
-  https://www.klaviyo.com/careers/jobs/7583994003?gh_jid=7583994003
 - **klaviyo**: Customer Growth Account Executive, Commercial | San Francisco, CA | location: San Francisco, CA
   https://www.klaviyo.com/careers/jobs/8221807003?gh_jid=8221807003
+- **klaviyo**: Customer Growth Account Executive, Commercial | Boston, MA | location: Boston, MA
+  https://www.klaviyo.com/careers/jobs/7583994003?gh_jid=7583994003
 - **klaviyo**: Customer Success Manager | Boston, MA | location: Boston, MA
   https://www.klaviyo.com/careers/jobs/8229963003?gh_jid=8229963003
 - **klaviyo**: Customer Success Manager, At Scale | Boston, MA | location: Boston, MA
   https://www.klaviyo.com/careers/jobs/8229492003?gh_jid=8229492003
 - **klaviyo**: Director, Mid-Enterprise Partnerships | San Francisco, CA | location: San Francisco, CA
   https://www.klaviyo.com/careers/jobs/7710023003?gh_jid=7710023003
-- **klaviyo**: Director, Mid-Enterprise Partnerships | Denver, CO | location: Denver, CO
-  https://www.klaviyo.com/careers/jobs/7710022003?gh_jid=7710022003
 - **klaviyo**: Director, Mid-Enterprise Partnerships | Boston, MA | location: Boston, MA
   https://www.klaviyo.com/careers/jobs/7709950003?gh_jid=7709950003
+- **klaviyo**: Director, Mid-Enterprise Partnerships | Denver, CO | location: Denver, CO
+  https://www.klaviyo.com/careers/jobs/7710022003?gh_jid=7710022003
 - **klaviyo**: Large Enterprise AE Manager, Hospitality - West | Denver, CO; Los Angeles, CA; San Francisco, CA | location: Denver, CO; Los Angeles, CA; San Francisco, CA
   https://www.klaviyo.com/careers/jobs/8229634003?gh_jid=8229634003
-- **klaviyo**: Large Enterprise Account Executive | Paris, FR | location: Paris, FR
-  https://www.klaviyo.com/careers/jobs/8215625003?gh_jid=8215625003
 - **klaviyo**: Large Enterprise Account Executive | London, UK | location: London, UK
   https://www.klaviyo.com/careers/jobs/8036117003?gh_jid=8036117003
+- **klaviyo**: Large Enterprise Account Executive | Paris, FR | location: Paris, FR
+  https://www.klaviyo.com/careers/jobs/8215625003?gh_jid=8215625003
 - **klaviyo**: Large Enterprise Account Executive, Hospitality | Chicago, IL; Los Angeles, CA; New York, NY | location: Chicago, IL; Los Angeles, CA; New York, NY
   https://www.klaviyo.com/careers/jobs/8242018003?gh_jid=8242018003
-- **klaviyo**: Large Enterprise Sales Manager | San Francisco, CA | location: San Francisco, CA
-  https://www.klaviyo.com/careers/jobs/8004318003?gh_jid=8004318003
 - **klaviyo**: Large Enterprise Sales Manager | Denver, CO | location: Denver, CO
   https://www.klaviyo.com/careers/jobs/8009591003?gh_jid=8009591003
+- **klaviyo**: Large Enterprise Sales Manager | San Francisco, CA | location: San Francisco, CA
+  https://www.klaviyo.com/careers/jobs/8004318003?gh_jid=8004318003
 - **klaviyo**: Large Enterprise Sales Manager | Los Angeles, CA | location: Los Angeles, CA
   https://www.klaviyo.com/careers/jobs/8009596003?gh_jid=8009596003
 - **klaviyo**: Medium Enterprise Sales Manager - Southern | Paris, FR | location: Paris, FR
   https://www.klaviyo.com/careers/jobs/8232637003?gh_jid=8232637003
-- **klaviyo**: Mid Enterprise Account Executive | Paris, FR | location: Paris, FR
-  https://www.klaviyo.com/careers/jobs/8215622003?gh_jid=8215622003
 - **klaviyo**: Mid Enterprise Account Executive | Sydney, AU | location: Sydney, AU
   https://www.klaviyo.com/careers/jobs/8034555003?gh_jid=8034555003
+- **klaviyo**: Mid Enterprise Account Executive | Paris, FR | location: Paris, FR
+  https://www.klaviyo.com/careers/jobs/8215622003?gh_jid=8215622003
 - **klaviyo**: Partner Account Manager, Commercial | Sydney, AU | location: Sydney, AU
   https://www.klaviyo.com/careers/jobs/8009594003?gh_jid=8009594003
 - **klaviyo**: Partner Account Manager, Mid Enterprise - Japanese Speaker | Singapore | location: Singapore
@@ -2636,14 +2636,6 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://jobs.lever.co/malt/6aba436f-f77e-4f2a-9bf5-cb899c199736
 - **malt**: VP Product Enterprise & Freelance Management System | Paris | location: Paris
   https://jobs.lever.co/malt/8535db49-c626-4e10-8fe0-b8507267f10a
-- **miro**: Expression of Interest: Enterprise & Strategic Account Executive | Austin | location: Austin
-  https://jobs.ashbyhq.com/miro/652d9608-66b6-48a2-91a3-8c206347896b
-- **miro**: Strategic Account Executive | Tokyo | location: Tokyo
-  https://jobs.ashbyhq.com/miro/9044dc63-bc57-4432-a775-7305e39469b7
-- **miro**: Strategic Account Executive | Tokyo | location: Tokyo
-  https://jobs.ashbyhq.com/miro/d26cbe9b-bc43-4291-8801-a97649fcdf42
-- **miro**: Strategic Account Executive, LATAM (Spanish) | Austin | location: Austin
-  https://jobs.ashbyhq.com/miro/25b08eef-eee9-4096-bf4b-ccb2faf584af
 - **modal**: Account Executive | APAC | location: APAC
   https://jobs.ashbyhq.com/modal/71b9ac77-5daf-4a9e-8a84-7e949d103fd5
 - **modal**: Account Executive  | New York | location: New York
@@ -3460,6 +3452,8 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://job-boards.greenhouse.io/purestorage/jobs/8027636
 - **purestorage**: Strategic Account Executive -  (ストラテジック営業部 社会インフラ担当/ハイタッチセールス) | Tokyo, Japan | location: Tokyo, Japan
   https://job-boards.greenhouse.io/purestorage/jobs/7464039
+- **purestorage**: Strategic Account Executive - Manufacturing（ストラテジック営業部 製造業担当） | Tokyo, Japan | location: Tokyo, Japan
+  https://job-boards.greenhouse.io/purestorage/jobs/8492781
 - **purestorage**: Strategic Enterprise Deals Manager | Chicago, Illinois; New York, New York; Raleigh, North Carolina; Santa Clara, California | location: Chicago, Illinois; New York, New York; Raleigh, North Caroli
   https://job-boards.greenhouse.io/purestorage/jobs/8458535
 - **purestorage**: Territory Account Executive - Wisconsin | Chicago, Illinois; Remote, Wisconsin | location: Chicago, Illinois; Remote, Wisconsin
@@ -3692,6 +3686,8 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://www.samsara.com/company/careers/roles/7679100?gh_jid=7679100
 - **samsara**: Core Enterprise Account Executive TOLA | Remote - LA; Remote - US | location: Remote - LA; Remote - US
   https://www.samsara.com/company/careers/roles/7679053?gh_jid=7679053
+- **samsara**: Customer Success Account Manager | Remote - Mexico | location: Remote - Mexico
+  https://www.samsara.com/company/careers/roles/8311584?gh_jid=8311584
 - **samsara**: Customer Success Account Manager - Basic | Remote - US | location: Remote - US
   https://www.samsara.com/company/careers/roles/8282629?gh_jid=8282629
 - **samsara**: Customer Success Account Manager - Digital | Remote - US | location: Remote - US
@@ -3704,10 +3700,10 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://www.samsara.com/company/careers/roles/8415782?gh_jid=8415782
 - **samsara**: Digital Customer Success Manager, AI & Automation | Remote - Austin; Remote - CA; Remote - Chicago; Remote - Dallas; Remote - Houston; Remote - Seattle | location: Remote - Austin; Remote - CA; Remote - Chicago; Remote - Dal
   https://www.samsara.com/company/careers/roles/8306612?gh_jid=8306612
-- **samsara**: Enterprise Account Executive | Remote - TX; Remote - US | location: Remote - TX; Remote - US
-  https://www.samsara.com/company/careers/roles/8170578?gh_jid=8170578
 - **samsara**: Enterprise Account Executive | San Francisco, CA, United States | location: San Francisco, CA, United States
   https://www.samsara.com/company/careers/roles/8042135?gh_jid=8042135
+- **samsara**: Enterprise Account Executive | Remote - TX; Remote - US | location: Remote - TX; Remote - US
+  https://www.samsara.com/company/careers/roles/8170578?gh_jid=8170578
 - **samsara**: Enterprise Core Account Executive - Public Sector | Remote - US | location: Remote - US
   https://www.samsara.com/company/careers/roles/7423809?gh_jid=7423809
 - **samsara**: Enterprise Core Account Executive, UK | London - UK2; London, England, United Kingdom | location: London - UK2; London, England, United Kingdom
@@ -4270,98 +4266,96 @@ Title matched a sales style role but the location rule rejected it. Read these f
   https://stripe.com/jobs/search?gh_jid=8053933
 - **stripe**: Strategy & Transformation Advisor (Enterprise Commerce Architecture) | San Francisco or Seattle | location: San Francisco or Seattle
   https://stripe.com/jobs/search?gh_jid=8139711
-- **sumup**: Account Executive | London, England, United Kingdom | location: London, England, United Kingdom
-  https://sumup.com/careers/positions/8097315002?gh_jid=8097315002
 - **sumup**: Business Development Manager - North Dublin/Meath | Dublin, Dublin, Ireland | location: Dublin, Dublin, Ireland
   https://sumup.com/careers/positions/8785724002?gh_jid=8785724002
 - **sumup**: Customer Success Management Manager - LATAM | Santiago, Chile | location: Santiago, Chile
   https://sumup.com/careers/positions/8908730002?gh_jid=8908730002
-- **sumup**: Field Sales Executive | Exeter, England, United Kingdom | location: Exeter, England, United Kingdom
-  https://sumup.com/careers/positions/8958573002?gh_jid=8958573002
-- **sumup**: Field Sales Executive | Edinburgh, Scotland, United Kingdom | location: Edinburgh, Scotland, United Kingdom
-  https://sumup.com/careers/positions/7785918002?gh_jid=7785918002
-- **sumup**: Field Sales Executive | Cardiff, Wales, United Kingdom | location: Cardiff, Wales, United Kingdom
-  https://sumup.com/careers/positions/7786541002?gh_jid=7786541002
-- **sumup**: Field Sales Executive | Belfast, Northern Ireland, United Kingdom | location: Belfast, Northern Ireland, United Kingdom
-  https://sumup.com/careers/positions/7786542002?gh_jid=7786542002
-- **sumup**: Field Sales Executive | Colchester, England, United Kingdom | location: Colchester, England, United Kingdom
-  https://sumup.com/careers/positions/7786771002?gh_jid=7786771002
-- **sumup**: Field Sales Executive | Norwich, England, United Kingdom | location: Norwich, England, United Kingdom
-  https://sumup.com/careers/positions/7810133002?gh_jid=7810133002
-- **sumup**: Field Sales Executive | Peterborough, England, United Kingdom | location: Peterborough, England, United Kingdom
-  https://sumup.com/careers/positions/7810136002?gh_jid=7810136002
-- **sumup**: Field Sales Executive | Ipswich, England, United Kingdom | location: Ipswich, England, United Kingdom
-  https://sumup.com/careers/positions/7810142002?gh_jid=7810142002
-- **sumup**: Field Sales Executive | Stevenage, England, United Kingdom | location: Stevenage, England, United Kingdom
-  https://sumup.com/careers/positions/7810145002?gh_jid=7810145002
-- **sumup**: Field Sales Executive | Southend-on-Sea, England, United Kingdom | location: Southend-on-Sea, England, United Kingdom
-  https://sumup.com/careers/positions/7810159002?gh_jid=7810159002
-- **sumup**: Field Sales Executive | Chelmsford, England, United Kingdom | location: Chelmsford, England, United Kingdom
-  https://sumup.com/careers/positions/7810182002?gh_jid=7810182002
-- **sumup**: Field Sales Executive | St Albans, England, United Kingdom | location: St Albans, England, United Kingdom
-  https://sumup.com/careers/positions/8209155002?gh_jid=8209155002
-- **sumup**: Field Sales Executive | Luton, England, United Kingdom | location: Luton, England, United Kingdom
-  https://sumup.com/careers/positions/8209162002?gh_jid=8209162002
 - **sumup**: Field Sales Executive | Enfield, England, United Kingdom | location: Enfield, England, United Kingdom
   https://sumup.com/careers/positions/8209165002?gh_jid=8209165002
-- **sumup**: Field Sales Executive | Guildford, England, United Kingdom | location: Guildford, England, United Kingdom
-  https://sumup.com/careers/positions/8209186002?gh_jid=8209186002
-- **sumup**: Field Sales Executive | Northampton, England, United Kingdom | location: Northampton, England, United Kingdom
-  https://sumup.com/careers/positions/8209216002?gh_jid=8209216002
-- **sumup**: Field Sales Executive | Swansea, Wales, United Kingdom | location: Swansea, Wales, United Kingdom
-  https://sumup.com/careers/positions/8209409002?gh_jid=8209409002
-- **sumup**: Field Sales Executive | Hemel Hempstead, England, United Kingdom | location: Hemel Hempstead, England, United Kingdom
-  https://sumup.com/careers/positions/8221929002?gh_jid=8221929002
-- **sumup**: Field Sales Executive | Coventry, England, United Kingdom | location: Coventry, England, United Kingdom
-  https://sumup.com/careers/positions/8381301002?gh_jid=8381301002
-- **sumup**: Field Sales Executive | Sheffield, England, United Kingdom | location: Sheffield, England, United Kingdom
-  https://sumup.com/careers/positions/8456529002?gh_jid=8456529002
-- **sumup**: Field Sales Executive | Leeds, England, United Kingdom | location: Leeds, England, United Kingdom
-  https://sumup.com/careers/positions/8456531002?gh_jid=8456531002
-- **sumup**: Field Sales Executive | York, England, United Kingdom | location: York, England, United Kingdom
-  https://sumup.com/careers/positions/8456534002?gh_jid=8456534002
-- **sumup**: Field Sales Executive | Bradford, England, United Kingdom | location: Bradford, England, United Kingdom
-  https://sumup.com/careers/positions/8456536002?gh_jid=8456536002
-- **sumup**: Field Sales Executive | Derby, England, United Kingdom | location: Derby, England, United Kingdom
-  https://sumup.com/careers/positions/8456541002?gh_jid=8456541002
-- **sumup**: Field Sales Executive | Nottingham, England, United Kingdom | location: Nottingham, England, United Kingdom
-  https://sumup.com/careers/positions/8456554002?gh_jid=8456554002
-- **sumup**: Field Sales Executive | Sheffield, England, United Kingdom | location: Sheffield, England, United Kingdom
-  https://sumup.com/careers/positions/8456566002?gh_jid=8456566002
-- **sumup**: Field Sales Executive | Oxford, England, United Kingdom | location: Oxford, England, United Kingdom
-  https://sumup.com/careers/positions/8493810002?gh_jid=8493810002
-- **sumup**: Field Sales Executive | Cambridge, England, United Kingdom | location: Cambridge, England, United Kingdom
-  https://sumup.com/careers/positions/8526376002?gh_jid=8526376002
-- **sumup**: Field Sales Executive | Worcester, England, United Kingdom | location: Worcester, England, United Kingdom
-  https://sumup.com/careers/positions/8542561002?gh_jid=8542561002
-- **sumup**: Field Sales Executive | Twickenham, England, United Kingdom | location: Twickenham, England, United Kingdom
-  https://sumup.com/careers/positions/8638015002?gh_jid=8638015002
-- **sumup**: Field Sales Executive | Portsmouth, England, United Kingdom | location: Portsmouth, England, United Kingdom
-  https://sumup.com/careers/positions/8638021002?gh_jid=8638021002
-- **sumup**: Field Sales Executive | Southampton, England, United Kingdom | location: Southampton, England, United Kingdom
-  https://sumup.com/careers/positions/8638023002?gh_jid=8638023002
 - **sumup**: Field Sales Executive | Bristol, England, United Kingdom | location: Bristol, England, United Kingdom
   https://sumup.com/careers/positions/8638039002?gh_jid=8638039002
-- **sumup**: Field Sales Executive | Redhill, England, United Kingdom | location: Redhill, England, United Kingdom
-  https://sumup.com/careers/positions/8644570002?gh_jid=8644570002
+- **sumup**: Field Sales Executive | Southampton, England, United Kingdom | location: Southampton, England, United Kingdom
+  https://sumup.com/careers/positions/8638023002?gh_jid=8638023002
+- **sumup**: Field Sales Executive | Portsmouth, England, United Kingdom | location: Portsmouth, England, United Kingdom
+  https://sumup.com/careers/positions/8638021002?gh_jid=8638021002
+- **sumup**: Field Sales Executive | Twickenham, England, United Kingdom | location: Twickenham, England, United Kingdom
+  https://sumup.com/careers/positions/8638015002?gh_jid=8638015002
+- **sumup**: Field Sales Executive | Worcester, England, United Kingdom | location: Worcester, England, United Kingdom
+  https://sumup.com/careers/positions/8542561002?gh_jid=8542561002
+- **sumup**: Field Sales Executive | Cambridge, England, United Kingdom | location: Cambridge, England, United Kingdom
+  https://sumup.com/careers/positions/8526376002?gh_jid=8526376002
+- **sumup**: Field Sales Executive | Oxford, England, United Kingdom | location: Oxford, England, United Kingdom
+  https://sumup.com/careers/positions/8493810002?gh_jid=8493810002
+- **sumup**: Field Sales Executive | Sheffield, England, United Kingdom | location: Sheffield, England, United Kingdom
+  https://sumup.com/careers/positions/8456566002?gh_jid=8456566002
+- **sumup**: Field Sales Executive | Nottingham, England, United Kingdom | location: Nottingham, England, United Kingdom
+  https://sumup.com/careers/positions/8456554002?gh_jid=8456554002
+- **sumup**: Field Sales Executive | Derby, England, United Kingdom | location: Derby, England, United Kingdom
+  https://sumup.com/careers/positions/8456541002?gh_jid=8456541002
+- **sumup**: Field Sales Executive | Bradford, England, United Kingdom | location: Bradford, England, United Kingdom
+  https://sumup.com/careers/positions/8456536002?gh_jid=8456536002
+- **sumup**: Field Sales Executive | York, England, United Kingdom | location: York, England, United Kingdom
+  https://sumup.com/careers/positions/8456534002?gh_jid=8456534002
+- **sumup**: Field Sales Executive | Leeds, England, United Kingdom | location: Leeds, England, United Kingdom
+  https://sumup.com/careers/positions/8456531002?gh_jid=8456531002
+- **sumup**: Field Sales Executive | Sheffield, England, United Kingdom | location: Sheffield, England, United Kingdom
+  https://sumup.com/careers/positions/8456529002?gh_jid=8456529002
+- **sumup**: Field Sales Executive | Coventry, England, United Kingdom | location: Coventry, England, United Kingdom
+  https://sumup.com/careers/positions/8381301002?gh_jid=8381301002
+- **sumup**: Field Sales Executive | Exeter, England, United Kingdom | location: Exeter, England, United Kingdom
+  https://sumup.com/careers/positions/8958573002?gh_jid=8958573002
 - **sumup**: Field Sales Executive | Bournemouth, England, United Kingdom | location: Bournemouth, England, United Kingdom
   https://sumup.com/careers/positions/8958575002?gh_jid=8958575002
-- **sumup**: Field Sales Executive  | Stirling, Scotland, United Kingdom | location: Stirling, Scotland, United Kingdom
-  https://sumup.com/careers/positions/8973948002?gh_jid=8973948002
-- **sumup**: Field Sales Executive  | Glasgow, Scotland, United Kingdom | location: Glasgow, Scotland, United Kingdom
-  https://sumup.com/careers/positions/8441337002?gh_jid=8441337002
-- **sumup**: Field Sales Executive  | Romford, England, United Kingdom | location: Romford, England, United Kingdom
-  https://sumup.com/careers/positions/8981069002?gh_jid=8981069002
-- **sumup**: Field Sales Executive  | Newcastle upon Tyne, England, United Kingdom | location: Newcastle upon Tyne, England, United Kingdom
-  https://sumup.com/careers/positions/8905985002?gh_jid=8905985002
-- **sumup**: Field Sales Executive  | Middlesbrough, England, United Kingdom | location: Middlesbrough, England, United Kingdom
-  https://sumup.com/careers/positions/8902360002?gh_jid=8902360002
-- **sumup**: Field Sales Executive  | London, England, United Kingdom | location: London, England, United Kingdom
-  https://sumup.com/careers/positions/8493802002?gh_jid=8493802002
+- **sumup**: Field Sales Executive | Hemel Hempstead, England, United Kingdom | location: Hemel Hempstead, England, United Kingdom
+  https://sumup.com/careers/positions/8221929002?gh_jid=8221929002
+- **sumup**: Field Sales Executive | Swansea, Wales, United Kingdom | location: Swansea, Wales, United Kingdom
+  https://sumup.com/careers/positions/8209409002?gh_jid=8209409002
+- **sumup**: Field Sales Executive | Northampton, England, United Kingdom | location: Northampton, England, United Kingdom
+  https://sumup.com/careers/positions/8209216002?gh_jid=8209216002
+- **sumup**: Field Sales Executive | Guildford, England, United Kingdom | location: Guildford, England, United Kingdom
+  https://sumup.com/careers/positions/8209186002?gh_jid=8209186002
+- **sumup**: Field Sales Executive | Redhill, England, United Kingdom | location: Redhill, England, United Kingdom
+  https://sumup.com/careers/positions/8644570002?gh_jid=8644570002
+- **sumup**: Field Sales Executive | Luton, England, United Kingdom | location: Luton, England, United Kingdom
+  https://sumup.com/careers/positions/8209162002?gh_jid=8209162002
+- **sumup**: Field Sales Executive | St Albans, England, United Kingdom | location: St Albans, England, United Kingdom
+  https://sumup.com/careers/positions/8209155002?gh_jid=8209155002
+- **sumup**: Field Sales Executive | Chelmsford, England, United Kingdom | location: Chelmsford, England, United Kingdom
+  https://sumup.com/careers/positions/7810182002?gh_jid=7810182002
+- **sumup**: Field Sales Executive | Southend-on-Sea, England, United Kingdom | location: Southend-on-Sea, England, United Kingdom
+  https://sumup.com/careers/positions/7810159002?gh_jid=7810159002
+- **sumup**: Field Sales Executive | Stevenage, England, United Kingdom | location: Stevenage, England, United Kingdom
+  https://sumup.com/careers/positions/7810145002?gh_jid=7810145002
+- **sumup**: Field Sales Executive | Ipswich, England, United Kingdom | location: Ipswich, England, United Kingdom
+  https://sumup.com/careers/positions/7810142002?gh_jid=7810142002
+- **sumup**: Field Sales Executive | Peterborough, England, United Kingdom | location: Peterborough, England, United Kingdom
+  https://sumup.com/careers/positions/7810136002?gh_jid=7810136002
+- **sumup**: Field Sales Executive | Norwich, England, United Kingdom | location: Norwich, England, United Kingdom
+  https://sumup.com/careers/positions/7810133002?gh_jid=7810133002
+- **sumup**: Field Sales Executive | Colchester, England, United Kingdom | location: Colchester, England, United Kingdom
+  https://sumup.com/careers/positions/7786771002?gh_jid=7786771002
+- **sumup**: Field Sales Executive | Belfast, Northern Ireland, United Kingdom | location: Belfast, Northern Ireland, United Kingdom
+  https://sumup.com/careers/positions/7786542002?gh_jid=7786542002
+- **sumup**: Field Sales Executive | Cardiff, Wales, United Kingdom | location: Cardiff, Wales, United Kingdom
+  https://sumup.com/careers/positions/7786541002?gh_jid=7786541002
+- **sumup**: Field Sales Executive | Edinburgh, Scotland, United Kingdom | location: Edinburgh, Scotland, United Kingdom
+  https://sumup.com/careers/positions/7785918002?gh_jid=7785918002
 - **sumup**: Field Sales Executive  | Durham, England, United Kingdom | location: Durham, England, United Kingdom
   https://sumup.com/careers/positions/8905986002?gh_jid=8905986002
 - **sumup**: Field Sales Executive  | Harrow, England, United Kingdom | location: Harrow, England, United Kingdom
   https://sumup.com/careers/positions/8981073002?gh_jid=8981073002
+- **sumup**: Field Sales Executive  | Romford, England, United Kingdom | location: Romford, England, United Kingdom
+  https://sumup.com/careers/positions/8981069002?gh_jid=8981069002
+- **sumup**: Field Sales Executive  | London, England, United Kingdom | location: London, England, United Kingdom
+  https://sumup.com/careers/positions/8493802002?gh_jid=8493802002
+- **sumup**: Field Sales Executive  | Stirling, Scotland, United Kingdom | location: Stirling, Scotland, United Kingdom
+  https://sumup.com/careers/positions/8973948002?gh_jid=8973948002
+- **sumup**: Field Sales Executive  | Glasgow, Scotland, United Kingdom | location: Glasgow, Scotland, United Kingdom
+  https://sumup.com/careers/positions/8441337002?gh_jid=8441337002
+- **sumup**: Field Sales Executive  | Middlesbrough, England, United Kingdom | location: Middlesbrough, England, United Kingdom
+  https://sumup.com/careers/positions/8902360002?gh_jid=8902360002
+- **sumup**: Field Sales Executive  | Newcastle upon Tyne, England, United Kingdom | location: Newcastle upon Tyne, England, United Kingdom
+  https://sumup.com/careers/positions/8905985002?gh_jid=8905985002
 - **sumup**: Inbound Sales Executive (Televentas) | Santiago, Chile | location: Santiago, Chile
   https://sumup.com/careers/positions/8605625002?gh_jid=8605625002
 - **supabase**: Account Executive (AU, NZ) | Remote, APAC | location: Remote, APAC
