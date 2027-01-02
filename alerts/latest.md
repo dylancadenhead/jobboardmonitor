@@ -1,6 +1,6 @@
-# Board scan 2027-01-01
+# Board scan 2027-01-02
 
-Boards checked: 116 of 121. Postings read: 15169. Title matches kept: 432. New: 0. Closed: 1.
+Boards checked: 116 of 121. Postings read: 15169. Title matches kept: 432. New: 0. Closed: 0.
 
 ## New since last run (0)
 - none
@@ -690,18 +690,18 @@ Boards checked: 116 of 121. Postings read: 15169. Title matches kept: 432. New: 
   https://www.rubrik.com/company/careers/departments/job.8365152?gh_jid=8365152
 - **runpod**: Account Manager EMEA | Remote - EMEA, posted 2026-11-13
   https://jobs.ashbyhq.com/runpod/30c9e970-5511-477c-8785-d7a5360f0ce7
-- **samsara**: Account Executive, Commercial ( West) | Remote - AZ; Remote - CA, posted 2026-09-03
-  https://www.samsara.com/company/careers/roles/8162024?gh_jid=8162024
 - **samsara**: Account Executive, Commercial ( West) | Remote - CO; Remote - GA; Remote - UT, posted 2026-10-28
   https://www.samsara.com/company/careers/roles/8331538?gh_jid=8331538
+- **samsara**: Account Executive, Commercial ( West) | Remote - AZ; Remote - CA, posted 2026-09-03
+  https://www.samsara.com/company/careers/roles/8162024?gh_jid=8162024
 - **samsara**: Core Account Executive - DACH | Remote - Germany, posted 2026-11-24
   https://www.samsara.com/company/careers/roles/8395114?gh_jid=8395114
 - **samsara**: Core Enterprise Account Executive MST- Remote | Remote - AZ; Remote - CO; Remote - UT, posted 2026-10-26
   https://www.samsara.com/company/careers/roles/8325428?gh_jid=8325428
-- **samsara**: Core Enterprise Account Executive Midwest | Remote - OH; Remote - OK, posted 2026-10-26
-  https://www.samsara.com/company/careers/roles/8325433?gh_jid=8325433
 - **samsara**: Core Enterprise Account Executive Midwest | Remote - AL, posted 2026-10-26
   https://www.samsara.com/company/careers/roles/8325434?gh_jid=8325434
+- **samsara**: Core Enterprise Account Executive Midwest | Remote - OH; Remote - OK, posted 2026-10-26
+  https://www.samsara.com/company/careers/roles/8325433?gh_jid=8325433
 - **samsara**: Core Enterprise Account Executive PST - Remote | Remote - CA; Remote - NV; Remote - OR; Remote - WA, posted 2026-10-26
   https://www.samsara.com/company/careers/roles/8325427?gh_jid=8325427
 - **samsara**: Core Enterprise Account Executive TOLA  | Remote - TX, posted 2026-10-26
@@ -720,18 +720,18 @@ Boards checked: 116 of 121. Postings read: 15169. Title matches kept: 432. New: 
   https://www.samsara.com/company/careers/roles/8325481?gh_jid=8325481
 - **samsara**: Public Sector Major Account Executive | Remote - CA; Remote - FL; Remote - OH; Remote - TX, posted 2026-10-26
   https://www.samsara.com/company/careers/roles/8325483?gh_jid=8325483
-- **samsara**: Regional Sales Director, Enterprise Select (Southeast)  | Remote - TN, posted 2026-01-21
-  https://www.samsara.com/company/careers/roles/7554859?gh_jid=7554859
 - **samsara**: Regional Sales Director, Enterprise Select (Southeast)  | Remote - KY, posted 2026-01-21
   https://www.samsara.com/company/careers/roles/7554866?gh_jid=7554866
 - **samsara**: Regional Sales Director, Enterprise Select (Southeast)  | Remote - FL, posted 2026-01-21
   https://www.samsara.com/company/careers/roles/7554864?gh_jid=7554864
+- **samsara**: Regional Sales Director, Enterprise Select (Southeast)  | Remote - TN, posted 2026-01-21
+  https://www.samsara.com/company/careers/roles/7554859?gh_jid=7554859
 - **samsara**: Select Major Account Executive (CST) | Remote - GA; Remote - OH; Remote - TX; Remote - WI, posted 2026-10-26
   https://www.samsara.com/company/careers/roles/8325440?gh_jid=8325440
-- **samsara**: Select Major Account Executive (EST) | Remote - CT; Remote - MA; Remote - NH; Remote - NJ; Remote - NY; Remote - PA; Remote - PA Metro; Remote - RI, posted 2026-06-01
-  https://www.samsara.com/company/careers/roles/7663706?gh_jid=7663706
 - **samsara**: Select Major Account Executive (EST) | Remote - DE; Remote - MA; Remote - MD; Remote - NJ; Remote - NY; Remote - PA; Remote - RI, posted 2026-10-28
   https://www.samsara.com/company/careers/roles/8332757?gh_jid=8332757
+- **samsara**: Select Major Account Executive (EST) | Remote - CT; Remote - MA; Remote - NH; Remote - NJ; Remote - NY; Remote - PA; Remote - PA Metro; Remote - RI, posted 2026-06-01
+  https://www.samsara.com/company/careers/roles/7663706?gh_jid=7663706
 - **samsara**: Specialist Seller - Enterprise Select - (AI Products) | Remote - CA; Remote - NY; Remote - OH; Remote - TX, posted 2026-10-26
   https://www.samsara.com/company/careers/roles/8325410?gh_jid=8325410
 - **samsara**: Specialist Seller - Enterprise Select -(AI Products) | Remote - CA; Remote - NC, posted 2026-10-26
@@ -740,10 +740,10 @@ Boards checked: 116 of 121. Postings read: 15169. Title matches kept: 432. New: 
   https://www.samsara.com/company/careers/roles/7982336?gh_jid=7982336
 - **samsara**: Specialist Seller, Enterprise Core (AI Products) | Remote - NY, posted 2026-06-04
   https://www.samsara.com/company/careers/roles/7982331?gh_jid=7982331
-- **samsara**: Specialist Seller, Enterprise Core (Tracking Label) | Remote - AZ; Remote - NY; Remote - TX, posted 2026-10-26
-  https://www.samsara.com/company/careers/roles/8325407?gh_jid=8325407
 - **samsara**: Specialist Seller, Enterprise Core (Tracking Label) | Remote - CA; Remote - NC, posted 2026-10-26
   https://www.samsara.com/company/careers/roles/8325409?gh_jid=8325409
+- **samsara**: Specialist Seller, Enterprise Core (Tracking Label) | Remote - AZ; Remote - NY; Remote - TX, posted 2026-10-26
+  https://www.samsara.com/company/careers/roles/8325407?gh_jid=8325407
 - **samsara**: Sr. Customer Success Strategy Manager, New Products | Remote - SF Bay Area, posted 2026-10-20
   https://www.samsara.com/company/careers/roles/8300580?gh_jid=8300580
 - **samsara**: Sr. Manager, Enterprise Customer Success - Select | Remote - AZ; Remote - FL; Remote - GA; Remote - PA; Remote - TX, posted 2026-12-15
@@ -866,14 +866,13 @@ Boards checked: 116 of 121. Postings read: 15169. Title matches kept: 432. New: 
   https://job-boards.greenhouse.io/zscaler/jobs/5301028007
 - **zscaler**: Sales Account Executive 3 - Majors | Madrid, ESP, posted 2026-12-22
   https://job-boards.greenhouse.io/zscaler/jobs/5330420007
-- **zscaler**: Senior Partner Sales Specialist | Remote - Thailand, posted 2026-12-02
-  https://job-boards.greenhouse.io/zscaler/jobs/5312088007
 - **zscaler**: Senior Partner Sales Specialist | Remote - Indonesia, posted 2026-12-07
   https://job-boards.greenhouse.io/zscaler/jobs/5314631007
+- **zscaler**: Senior Partner Sales Specialist | Remote - Thailand, posted 2026-12-02
+  https://job-boards.greenhouse.io/zscaler/jobs/5312088007
 
-## Closed since last run (1)
-- **netskope**: Regional Sales Manager - Financial Services  | Germany, posted 2026-09-07
-  https://www.netskope.com/company/careers/open-positions/?gh_jid=8184843
+## Closed since last run (0)
+- none
 
 ## Boards that failed (5)
 - greenhouse/parloa: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/
